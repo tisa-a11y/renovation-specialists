@@ -1,0 +1,23 @@
+{
+  "collection_time": null,
+  "audience": null,
+  "canonical_destination": null,
+  "files": [
+    {
+      "title": null,
+      "original_sources": [],
+      "issue_or_revision": null,
+      "source_status": "unresolved",
+      "measurement_status": null,
+      "source_sha256": null,
+      "source_size": null,
+      "pdf_pages": null,
+      "reading_copy": null,
+      "remote_url": null,
+      "copy_hash_match": null,
+      "remote_content_match": null,
+      "qualifying_decisions": []
+    }
+  ],
+  "bounded_search_gaps": []
+}

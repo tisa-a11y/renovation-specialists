@@ -1,0 +1,488 @@
+{
+  "schema_version": "2.0.0",
+  "pack_id": "walls-floors-and-finishes.drywall-edwardian-plaster-and-acoustics",
+  "suite_id": "walls-floors-and-finishes",
+  "subspec_id": "drywall-edwardian-plaster-and-acoustics",
+  "jurisdiction_baseline": "2025 California Title 24 with 2025 San Francisco amendments; operative January 1, 2026. Research checked November 30, 2026. Confirm permit vesting and approved existing-building scope. CBC/CEBC govern R-2; CRC is not a blanket substitute. Workmanship targets below are recommendations, not invented code limits.",
+  "building_archetype": "1900-1930 SF Victorian/Edwardian flats: full-dimension rough Douglas fir, wood lath with three-coat lime/gypsum plaster varying 3/4-1-1/8 in, balloon cavities, cast-iron stacks, stacked-flat acoustic flanking, marine fog and seismic movement. Existing thickness alone establishes no fire rating.",
+  "primary_sources": [
+    {
+      "authority": "2025 California Building Code, Title 24 Part 2; ICC indexed adopted text",
+      "section": "1206.2 and 1206.3; https://codes.iccsafe.org/content/CABC2025P1/chapter-12-interior-environment",
+      "verified_rule": "Within scope, airborne laboratory STC >=50 (ASTM E90) or field NNIC >=45 (E336); impact laboratory IIC >=50 (E492) or field NISR >=45 (E1007). Check existing-repair applicability and nonhabitable-space impact exception. Maintain penetration performance; component ratings cannot be added."
+    },
+    {
+      "authority": "2025 San Francisco Building Code; adopted amendments, Ordinance 231-25",
+      "section": "106A.2 item 10; https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-92027",
+      "verified_rule": "Minor interior plaster/wallboard repairs are exempt only outside fire-resistive assemblies. Identify the separation before declaring a small patch exempt; preserve required inspection access."
+    },
+    {
+      "authority": "California HCD, 2025 CALGreen, Title 24 Part 11",
+      "section": "4.505.3; residential checklist page 12; https://www.hcd.ca.gov/sites/default/files/docs/building-standards/CALGreen/hcd-shl-625c.pdf",
+      "verified_rule": "Check framing moisture before enclosure. This checklist is not a gypsum moisture chart: do not invent a universal 15-percent plaster painting threshold from a wood-meter reading."
+    },
+    {
+      "authority": "Gypsum Association, AWCI, CISCA, DWFC and PCA",
+      "section": "GA-214-2026 sections III and IV, Levels 4 and 5; https://pabcogypsum.com/cms/resources/media/2026/11/GA214_2026_Levels_of_Finish_for_Gypsum_Panel_Products.pdf",
+      "verified_rule": "Level 5 adds full-surface treatment to prescribed joint finishing for critical light, dark or non-flat decoration. Specify a painted mock-up. No universal 1/16-in skim thickness is prescribed; finish specification is distinct from statutory minimum."
+    },
+    {
+      "authority": "Gypsum Association, published application standard; historical public edition identified",
+      "section": "GA-216-2010 sections 4.3.1-4.3.2; https://www.gypsum.org/wp-content/uploads/2011/11/GA-216-2010.pdf",
+      "verified_rule": "This public historical edition specifies >=50 F from 48 hours before joint treatment until dry; mechanical panel installation >=40 F. Check the adopted edition and current product instructions before use."
+    },
+    {
+      "authority": "Gypsum Association",
+      "section": "GA-600-2024 Fire Resistance and Sound Control Design Manual, system selection; https://gypsumpublications.com/product/fire-resistance-and-sound-control-design-manual-ga-600-2024/",
+      "verified_rule": "Fire and sound ratings belong to complete systems. Obtain the selected design for layers, framing, fasteners and joints. Public catalog access verifies manual scope only; it does not verify any chosen assembly or fastening schedule."
+    },
+    {
+      "authority": "United States Environmental Protection Agency",
+      "section": "40 CFR 745 Subpart E; minor repair and maintenance limits; https://www.epa.gov/sites/production/files/2015-06/documents/sbcomplianceguide.pdf",
+      "verified_rule": "Covered paid pre-1978 paint disturbance requires RRP compliance. Minor-work limits are 6 sq ft per room inside and 20 outside; demolition and prohibited practices do not qualify."
+    },
+    {
+      "authority": "Cal/OSHA, California Title 8",
+      "section": "1532.1(b), (c), (d), (e); https://www.dir.ca.gov/title8/1532_1.html",
+      "verified_rule": "Lead action level 2 micrograms/m3 and PEL 10 micrograms/m3 are 8-hour TWAs. Trigger tasks require interim protection and assessment; a respirator alone proves no compliance."
+    },
+    {
+      "authority": "Cal/OSHA, California Title 8",
+      "section": "1529(k) identification and 1529(g) methods; https://www.dir.ca.gov/title8/1529.html",
+      "verified_rule": "Identify suspect surfacing and thermal insulation before disturbance. Pre-1981 presumptions and rebuttal are material-specific; visual inspection cannot certify asbestos absence."
+    },
+    {
+      "authority": "Cal/OSHA, California Title 8",
+      "section": "1532.3(b), (c), (d), (f); https://www.dir.ca.gov/title8/1532_3.html",
+      "verified_rule": "Silica action level 25 micrograms/m3 and PEL 50 micrograms/m3 are 8-hour TWAs. Apply the matching Table 1 control or assess exposure; avoid dry sweeping where compliant alternatives are feasible."
+    }
+  ],
+  "field_physics_and_edwardian_traps": [
+    {
+      "trap_id": "PLASTER_KEYS",
+      "hazard": "Loose overhead plaster can fall beyond the cut.",
+      "physics": "Brittle keys break behind flexible lath while the painted face looks intact.",
+      "pro_mitigation": "Exclude the area, support unstable material and isolate small cuts; washers alone do not constitute a ceiling support design.",
+      "tolerance": "0 unsupported moving ceiling areas; attachment layout requires a repair-specific detail."
+    },
+    {
+      "trap_id": "THICKNESS_DRIFT",
+      "hazard": "A patch buries retained casing reveal.",
+      "physics": "Lath/plaster varies 3/4-1-1/8 in; a single edge depth misses local buildup.",
+      "pro_mitigation": "Survey every edge/support; subtract actual board and measured finish, then install continuous permitted furring.",
+      "tolerance": "Measure to 1/32 in; proposed finished tie-in lip <=1/32 in, subject to the accepted sample."
+    },
+    {
+      "trap_id": "FULL_DIMENSION_DF",
+      "hazard": "Irregular rough framing twists the new board.",
+      "physics": "Full 2-in lumber differs from modern 1-1/2-in stock; nail heads create point supports.",
+      "pro_mitigation": "Measure actual members, locate services and set a laser plane; do not plane structural wood for cosmetic flatness.",
+      "tolerance": "Survey face offsets to 1/16 in; 0 unauthorized structural cuts or utility strikes."
+    },
+    {
+      "trap_id": "BALLOON_FLANK",
+      "hazard": "Smoke and speech bypass a finished face patch.",
+      "physics": "Balloon bays and furred spaces connect floors and attic through concealed stack paths.",
+      "pro_mitigation": "Trace cavity boundaries; install the approved fireblocking or rated-penetration detail and photograph before insulation.",
+      "tolerance": "0 open paths at required barriers; material thickness and sealant depth follow the approved detail."
+    },
+    {
+      "trap_id": "CAST_IRON_HUB",
+      "hazard": "Drain hubs press against the lining.",
+      "physics": "Cast-iron hubs exceed barrel diameter and transmit flush vibration through rigid contact.",
+      "pro_mitigation": "Measure maximum envelope; inspect during plumbing tests and provide isolated supports and listed penetration treatment.",
+      "tolerance": "0 unintended pipe-to-board contact; annulus and sealant depth match the selected listing."
+    },
+    {
+      "trap_id": "ACOUSTIC_SHORT",
+      "hazard": "Resilient ceiling becomes rigidly bridged.",
+      "physics": "Face screws, trim or fixtures can bypass the channel spring; STC loss is not a universal fixed number.",
+      "pro_mitigation": "Mark joist lines, verify screw reach on a sample, and independently support heavy attachments.",
+      "tolerance": "0 unintended bridges; channel orientation and fasteners match the tested assembly."
+    },
+    {
+      "trap_id": "MARINE_FOG_CURE",
+      "hazard": "Wet compound is sealed beneath paint.",
+      "physics": "Fog reduces evaporation; setting compound can be hard while still carrying mixing water.",
+      "pro_mitigation": "Log conditions; use approved thin lifts and material-specific dryness checks before coating.",
+      "tolerance": "Meet current product limits throughout drying; 0 soft or wet cores at representative checks."
+    },
+    {
+      "trap_id": "SEISMIC_JOINT",
+      "hazard": "A repaired crack repeatedly opens.",
+      "physics": "Seismic racking and seasonal wood movement concentrate strain at stiff patches and openings.",
+      "pro_mitigation": "Monitor dated crack gauges, repair causes and use the specified supported seam or movement joint.",
+      "tolerance": "Record change to 1/64 in; continuing movement triggers diagnosis before cosmetic release."
+    },
+    {
+      "trap_id": "RATING_MASS_LOSS",
+      "hazard": "Removing plaster weakens separation performance.",
+      "physics": "Mass, damping and attachment change; a Type X label is not a complete fire rating.",
+      "pro_mitigation": "Inventory layers and obtain an accepted repair or tested replacement system before removal.",
+      "tolerance": "100% of specified assembly components documented; 0 inferred hours or STC from thickness."
+    },
+    {
+      "trap_id": "CROOKED_CORNERS",
+      "hazard": "Straight work exposes tapered corners.",
+      "physics": "Settled framing and hand plaster can be locally flat but globally out of plumb.",
+      "pro_mitigation": "Survey a grid; choose retained control edges and agree taper locations before furring.",
+      "tolerance": "Proposed new-plane target <=1/8 in under 6-ft straightedge; retained historic planes use the agreed sample."
+    }
+  ],
+  "diagnostic_decision_trees": [
+    {
+      "question_class": "Repair classification before disturbing a separation",
+      "required_inputs": [
+        "occupancy and permit scope",
+        "wall/ceiling relationship to adjacent dwellings or stairs",
+        "existing layer survey",
+        "approved assembly or repair detail"
+      ],
+      "branches": [
+        "IF a required rated separation is affected -> THEN use its permitted repair and inspection path.",
+        "IF rating is unknown at dwelling/common-space separation -> THEN retain and obtain determination.",
+        "IF confirmed nonrated, dry and stable -> THEN local repair may proceed; calculator checks geometry only."
+      ],
+      "calculator_ref": "skills/trade-drywall-plaster/scripts/board_shim_and_stc_assembly_calc.py"
+    },
+    {
+      "question_class": "Furring arithmetic with a measured finish build",
+      "required_inputs": [
+        "minimum and maximum framing-to-face depth in inches",
+        "actual board thickness",
+        "finish mock-up thickness",
+        "available casing reveal"
+      ],
+      "branches": [
+        "IF depth minus board minus measured finish <0 -> THEN redesign; never omit required rated layers.",
+        "IF >=0 -> THEN map supported shims at every framing point.",
+        "IF calculator uses 0.0625-in skim -> THEN independently substitute measured finish; no standard fixes skim at that value."
+      ],
+      "calculator_ref": "skills/trade-drywall-plaster/scripts/board_shim_and_stc_assembly_calc.py"
+    },
+    {
+      "question_class": "Loose plaster versus stable surface cracking",
+      "required_inputs": [
+        "movement under gentle professional assessment",
+        "key and lath attachment observations",
+        "water-source status",
+        "historic finish significance"
+      ],
+      "branches": [
+        "IF overhead plaster moves or sags -> THEN exclude and stabilize before cuts.",
+        "IF water continues -> THEN fix source and dry before repair.",
+        "IF attachment is stable and crack inactive -> THEN compatible local repair; ELSE investigate movement."
+      ],
+      "calculator_ref": "skills/trade-drywall-plaster/scripts/board_shim_and_stc_assembly_calc.py"
+    },
+    {
+      "question_class": "Acoustic assembly acceptance",
+      "required_inputs": [
+        "tested wall or floor-ceiling design",
+        "actual joist/stud spacing and cavity depth",
+        "fastener/clip layout",
+        "penetration and flanking survey",
+        "required laboratory or field metric"
+      ],
+      "branches": [
+        "IF only estimated_assembly_stc exists -> THEN compliance is UNVERIFIED; additive constants are not test evidence.",
+        "IF every component matches accepted tested design -> THEN use its documented result within approved scope.",
+        "IF field verification is required -> THEN use ASTM E336 NNIC or E1007 NISR; a phone comparison is diagnostic only."
+      ],
+      "calculator_ref": "skills/trade-drywall-plaster/scripts/board_shim_and_stc_assembly_calc.py"
+    },
+    {
+      "question_class": "Finish and drying release",
+      "required_inputs": [
+        "chosen color and sheen",
+        "occupied lighting direction",
+        "mock-up acceptance",
+        "substrate and air temperature/RH log",
+        "joint-core dryness"
+      ],
+      "branches": [
+        "IF substrate is wet or outside product limits -> THEN hold coating and control drying.",
+        "IF critical light, dark or non-flat finish -> THEN detail enhanced finish and coated sample.",
+        "IF dry work matches sample in occupied light -> THEN release; a grazing lamp alone is not contractual acceptance."
+      ],
+      "calculator_ref": "skills/trade-drywall-plaster/scripts/board_shim_and_stc_assembly_calc.py"
+    }
+  ],
+  "oem_category_physics": [
+    "Gypsum panels differ in density, core and facing. A lightweight board is not automatically interchangeable with the Type X product in a tested assembly. Store flat and dry and follow its span/orientation limits.",
+    "Resilient channels work as springs only with correct orientation, spacing and screw reach. Extra fasteners or heavy loads alter stiffness; face screws must not bridge to framing.",
+    "Isolation clips have system-specific tributary load limits. Additional board layers and fixtures require a load check; provide dedicated support without clamping the isolated skin.",
+    "Paper and mesh tape require compatible compounds. Tape provides tensile continuity; insufficient bedding produces bubbles. Remove failed tape rather than hiding it with thicker finish.",
+    "Setting compound gains hardness chemically but retains mixing water. Control water ratio, pot life and lift thickness; do not retemper setting material or contaminate a fresh batch with hardened crystals.",
+    "Ready-mixed compound loses water and shrinks. Deep pockets dry slowly under marine fog; allow each coat to dry through before sanding or coating. Surface color alone is not a moisture test.",
+    "Historic lime-rich and gypsum-rich plasters need compatible strength and suction. Prove bonding preparation on a sample; a hard cement-rich patch can damage a soft retained edge.",
+    "Acoustic sealant closes air leaks; firestop works only within its listing. Match penetrant, wall, annulus, backing and sealant depth. Red color alone proves nothing."
+  ],
+  "bilingual_field_terms": [
+    {
+      "en": "wood lath",
+      "es_mx": "listón de madera para yeso"
+    },
+    {
+      "en": "plaster key",
+      "es_mx": "anclaje de yeso detrás del listón"
+    },
+    {
+      "en": "scratch coat",
+      "es_mx": "capa de agarre rayada"
+    },
+    {
+      "en": "brown coat",
+      "es_mx": "capa de relleno"
+    },
+    {
+      "en": "finish coat",
+      "es_mx": "capa de acabado"
+    },
+    {
+      "en": "gypsum board",
+      "es_mx": "panel de yeso / tablaroca"
+    },
+    {
+      "en": "tapered edge",
+      "es_mx": "borde rebajado"
+    },
+    {
+      "en": "butt joint",
+      "es_mx": "junta a tope"
+    },
+    {
+      "en": "joint tape",
+      "es_mx": "cinta para juntas"
+    },
+    {
+      "en": "paper tape",
+      "es_mx": "cinta de papel"
+    },
+    {
+      "en": "mesh tape",
+      "es_mx": "cinta de malla"
+    },
+    {
+      "en": "joint compound",
+      "es_mx": "pasta para juntas"
+    },
+    {
+      "en": "setting compound",
+      "es_mx": "pasta de fraguado"
+    },
+    {
+      "en": "skim coat",
+      "es_mx": "capa fina en toda la superficie"
+    },
+    {
+      "en": "furring strip",
+      "es_mx": "listón de nivelación"
+    },
+    {
+      "en": "shim",
+      "es_mx": "calza"
+    },
+    {
+      "en": "plumb",
+      "es_mx": "a plomo"
+    },
+    {
+      "en": "level datum",
+      "es_mx": "línea de nivel de referencia"
+    },
+    {
+      "en": "straightedge",
+      "es_mx": "regla de aluminio"
+    },
+    {
+      "en": "raking light",
+      "es_mx": "luz rasante"
+    },
+    {
+      "en": "corner bead",
+      "es_mx": "esquinero"
+    },
+    {
+      "en": "control joint",
+      "es_mx": "junta de control"
+    },
+    {
+      "en": "resilient channel",
+      "es_mx": "canal resiliente acústico"
+    },
+    {
+      "en": "isolation clip",
+      "es_mx": "clip de aislamiento acústico"
+    },
+    {
+      "en": "sound leak",
+      "es_mx": "fuga de sonido"
+    },
+    {
+      "en": "fireblocking",
+      "es_mx": "bloqueo cortafuego de cavidad"
+    },
+    {
+      "en": "firestop sealant",
+      "es_mx": "sellador cortafuego"
+    },
+    {
+      "en": "mineral wool",
+      "es_mx": "lana mineral"
+    }
+  ],
+  "generalist_tool_and_consumable_kit": {
+    "tools": [
+      "Verified cross-line laser, target and tripod.",
+      "6-ft and 24-in straightedges; 1/32-in tapered feeler gauge.",
+      "Tape and caliper for framing-to-face depths.",
+      "Depth-stop drywall screw gun; tune on a matching coupon.",
+      "Shrouded oscillating cutter and HEPA extraction.",
+      "Rated board lift and stable overhead work platform.",
+      "4-, 6-, 10- and 12-in knives, pan and finishing trowel.",
+      "Graduated pail, clean paddle and separate setting-compound bucket.",
+      "Thermohygrometer and material-specific moisture meter.",
+      "Diffuse and adjustable raking worklights."
+    ],
+    "consumables_and_fasteners": [
+      "1/2-in or 5/8-in board; designation/layers from accepted assembly.",
+      "No. 6 Type W, 1-1/4-in and 1-5/8-in sample screws; final wood engagement and spacing per design.",
+      "No. 6 Type S, 1-in or 1-1/4-in sample screws; verify steel engagement and no rear bridge.",
+      "2-in nominal paper tape with compatible taping and setting compounds.",
+      "1/8-, 1/4- and 3/8-in stable plywood furring stock where assembly permits.",
+      "Plaster washers and corrosion-resistant screws sized to surveyed support depth; not standalone ceiling restraint.",
+      "Specified acoustic sealant and backer rod; separate listed firestop where required.",
+      "Compatible corner bead and control-joint trim.",
+      "6-mil poly, sealed entry and waste containers under hazard plan.",
+      "120-180 grit sanding media for dry compound, with extraction."
+    ],
+    "ppe_and_safety": [
+      "Exposure-selected fit-tested respirator; medical clearance and P100 filters where required.",
+      "Impact-rated glasses; overhead dust/face protection as assessed.",
+      "Cut-resistant handling gloves and chemical-compatible finishing gloves.",
+      "Hearing protection for powered cutting and extraction.",
+      "Rated platform with locked wheels and required guardrails.",
+      "Hazard containment, hygiene and clean waste route before disturbing historic layers."
+    ]
+  },
+  "step_by_step_field_procedures": [
+    {
+      "procedure_id": "SURVEY_AND_HOLD",
+      "title": "Survey the retained wall and set a repair boundary",
+      "steps": [
+        "1. Confirm hazards, permit scope and separation status; mark required pre-cover inspections.",
+        "2. Set one protected laser benchmark and photograph the intact wall with scale.",
+        "3. Measure framing-to-face at each edge/support to 1/32 in; include lath in the correct datum.",
+        "4. Map loose areas, pipes and hubs; transfer no-cut/no-screw zones to a dimensioned sketch.",
+        "5. Dry-fit board/finish sample against casing reveal; resolve negative shim values and stabilize loose overhead edges."
+      ],
+      "visual_qa_cue": "Depth grid, layer cross-section, hazard boundary and retained datum are visible together."
+    },
+    {
+      "procedure_id": "CONTROLLED_OPENING",
+      "title": "Open a small area without shaking neighboring plaster",
+      "steps": [
+        "1. Establish documented dust containment and waste route; verify extraction.",
+        "2. Support vulnerable overhead material with a designed broad bearing pad; do not force a sag upward.",
+        "3. Mark perimeter and limit blade reach to measured layers, clear of services.",
+        "4. Isolate the edge with low-vibration cuts; support each small piece before final release.",
+        "5. Inspect keys, lath and framing, photograph layers, seal debris and revise boundary if adjacent material is unsound."
+      ],
+      "visual_qa_cue": "The retained edge remains supported without fresh radiating cracks."
+    },
+    {
+      "procedure_id": "FURRING_AND_BOARD",
+      "title": "Set a flush replacement plane",
+      "steps": [
+        "1. Compute shim = framing-to-face minus actual board minus measured finish.",
+        "2. Run the catalog calculator; reconcile its fixed 1/16-in skim and exclude STC output from compliance.",
+        "3. Install permitted continuous furring; check each support with laser/straightedge.",
+        "4. Dry-fit without forcing; maintain design edge support, seam layout and cutouts.",
+        "5. Tune depth stop on a coupon; follow assembly fasteners and spacing, preserve paper and correct damaged heads before taping."
+      ],
+      "visual_qa_cue": "Board rests on supports with intact face paper."
+    },
+    {
+      "procedure_id": "ISOLATED_CEILING",
+      "title": "Build and verify an isolated lining",
+      "steps": [
+        "1. Bring the tested design to the workface and confirm framing, layers and supported load.",
+        "2. Transfer joist lines to perimeter marks; lay out clips/channel to specified spacing.",
+        "3. Install orientation and fasteners exactly; inspect rear clearance on a sample.",
+        "4. Fit insulation and complete fireblocking/penetration inspections before board.",
+        "5. Install face screws without bridges; independently support fixtures and inspect trim/perimeter before closing."
+      ],
+      "visual_qa_cue": "No face screw enters a joist, no trim clamps the isolated skin, and the documented assembly matches the installed layer count."
+    },
+    {
+      "procedure_id": "JOINT_AND_FINISH",
+      "title": "Complete the selected finish system",
+      "steps": [
+        "1. Approve a representative coated sample under intended occupied lighting.",
+        "2. Remove dust, seal damaged paper compatibly and prefill only within product limits.",
+        "3. Embed compatible tape without bubbles and apply the specified separate coats.",
+        "4. Provide full-surface treatment where scheduled; correct framing rather than hiding it under thick mud.",
+        "5. Dry, sand ridges with extraction, prime, repair defects and compare final surface with the accepted sample."
+      ],
+      "visual_qa_cue": "No tape bubbles, torn paper, exposed fasteners or abrupt patch lip."
+    },
+    {
+      "procedure_id": "DRYING_AND_CLOSEOUT",
+      "title": "Release the assembly for coating and occupancy",
+      "steps": [
+        "1. Log air/surface temperature and RH; maintain current product drying limits.",
+        "2. Check deep fills and cool walls using material-specific methods and record meter scale.",
+        "3. Verify required rough and board/fastener inspections before hiding evidence.",
+        "4. Read back installed labels, layers, joints, penetrations and perimeter against accepted design.",
+        "5. Complete hazard cleaning verification; record finish release and any unverified acoustic result separately."
+      ],
+      "visual_qa_cue": "A signed field sheet identifies the actual assembly, environmental release, inspection dates and finish sample."
+    }
+  ],
+  "common_diy_and_generalist_mistakes": [
+    {
+      "mistake": "Using the calculator estimated STC as a certification.",
+      "consequence": "Its fixed additive points ignore framing, air leaks, flanking and test conditions.",
+      "master_craft_fix": "Use it only for measured shim arithmetic and finish screening; obtain a matching tested design or actual compliant acoustic test."
+    },
+    {
+      "mistake": "Treating all 5/8-in Type X sheets as interchangeable rated ceilings.",
+      "consequence": "A product label is substituted for a complete tested assembly.",
+      "master_craft_fix": "Identify the design and match every listed component, penetration and attachment; document approved deviations before closure."
+    },
+    {
+      "mistake": "Screwing board hard against bowed framing.",
+      "consequence": "The sheet stores stress, paper tears and joints crack when movement releases.",
+      "master_craft_fix": "Straighten the support plane with permitted continuous furring; use depth-stop installation on a sample."
+    },
+    {
+      "mistake": "Applying deep ready-mixed compound in one lift.",
+      "consequence": "Surface drying hides a wet shrinking core that cracks or blisters under paint.",
+      "master_craft_fix": "Prefill with the compatible material and thickness, then dry each finish coat under controlled conditions."
+    },
+    {
+      "mistake": "Breaking out lath with a hammer next to sound plaster.",
+      "consequence": "Vibration fractures hidden keys and enlarges the unstable ceiling area.",
+      "master_craft_fix": "Support and isolate the boundary before small controlled cuts; reassess adjacent attachment as work proceeds."
+    },
+    {
+      "mistake": "Packing acoustic sealant or general foam into a rated pipe opening.",
+      "consequence": "The penetration lacks the required tested fire performance and may rigidly couple the pipe.",
+      "master_craft_fix": "Choose the penetrant-specific listing with proper annulus, backing and sealant depth; inspect before concealment."
+    }
+  ],
+  "inspection_pass_criteria": [
+    "Separation, permit edition and repair route are identified; SF minor-repair exemption is not applied to rated work.",
+    "Actual required rough and staged lining inspections passed before concealment; photographs supplement inspections.",
+    "Installed labels, layers, supports, fastening and joints match accepted design; no hourly rating inferred from board alone.",
+    "Rated penetrations match listed construction, annulus, backing and sealant depths without foam substitutions.",
+    "Isolated lining has no unintended screw, trim or fixture bridges; cavity insulation matches the design.",
+    "Survey and furring reconcile with retained trim; proposed abrupt tie-in lip <=1/32 in or accepted sample requirement.",
+    "Fasteners meet schedule and engage sound support with intact paper; torn heads have compliant corrective fasteners.",
+    "Environmental and material-specific dryness records support coating release; no active water source remains.",
+    "Hazard controls, waste handling and applicable cleaning verification are complete before reopening occupied areas.",
+    "Finish matches agreed painted sample; required sound acceptance uses qualifying STC/NNIC or IIC/NISR evidence, not calculator estimates.",
+    "Required cleanouts, boxes and service access remain operable; trim does not clamp specified movement joints."
+  ]
+}

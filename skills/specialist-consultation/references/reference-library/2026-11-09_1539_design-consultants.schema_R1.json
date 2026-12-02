@@ -1,0 +1,221 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Portable adapted existing dormant design consultation catalog",
+  "description": "Author: 🎨 the active project Interior Design, Codex, the owner's account, local MacBook session <session_id>. Created 2026-11-09 15:39 PT. Text schema only; no runtime registration.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "author",
+    "created_at",
+    "revision",
+    "purpose",
+    "runtime_registration",
+    "reference_library",
+    "brief_template",
+    "readiness_schema",
+    "schema_file",
+    "common_required_reads",
+    "common_rules",
+    "consultants"
+  ],
+  "properties": {
+    "author": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runtime_registration": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reference_library": {
+      "type": "string",
+      "minLength": 1
+    },
+    "brief_template": {
+      "type": "string",
+      "minLength": 1
+    },
+    "readiness_schema": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_file": {
+      "type": "string"
+    },
+    "common_required_reads": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "common_rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "consultants": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "symbol",
+          "name",
+          "status",
+          "reports_to",
+          "triggers",
+          "required_inputs",
+          "required_skills",
+          "source_ids",
+          "method",
+          "deliverables",
+          "acceptance_checks",
+          "coordinate_with",
+          "scope_limits"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "symbol": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "const": "dormant_draft_consultation_definition"
+          },
+          "reports_to": {
+            "type": "string",
+            "minLength": 1
+          },
+          "triggers": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required_inputs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required_skills": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^skills/.+/SKILL\\.md$"
+            }
+          },
+          "source_ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "enum": [
+                "R01",
+                "R02",
+                "R03",
+                "R04",
+                "R05",
+                "R06",
+                "R07",
+                "R08",
+                "R09",
+                "R10",
+                "R11"
+              ]
+            }
+          },
+          "method": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "deliverables": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "acceptance_checks": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "coordinate_with": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "scope_limits": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "native_binding": {
+            "type": "null"
+          },
+          "context_loaded": {
+            "const": "unverified_per_question"
+          },
+          "checked_for_this_question": {
+            "const": "unverified"
+          },
+          "profile_available": {
+            "type": "boolean"
+          },
+          "skill_available": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

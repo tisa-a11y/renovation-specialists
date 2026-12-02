@@ -1,0 +1,6 @@
+interface:
+  display_name: "Appliance Install Crosscheck"
+  short_description: "Look up exact make-and-model installation manuals and..."
+  default_prompt: "Use $appliance-install-crosscheck, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
+policy:
+  allow_implicit_invocation: true

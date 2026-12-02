@@ -1,0 +1,98 @@
+{
+  "author": "🎨 the active project Interior Designer, Codex, the owner's account, session <session_id>",
+  "created_at": "2026-11-10T00:10:49Z",
+  "revision": "R1",
+  "kind": "static_routing_coverage_cases_not_live_consultant_tests",
+  "cases": [
+    {
+      "scenario": "Propose two furniture arrangements",
+      "route": "measured-drawings",
+      "guard": "dimension_provenance",
+      "result": "Designer produces plans; uses space-planning template only if consultation adds value."
+    },
+    {
+      "scenario": "Find today's MDF stock",
+      "route": "product-research",
+      "guard": "no_duplicate_sourcing",
+      "result": "Coordinate existing sourcing lane; verify store and exact item."
+    },
+    {
+      "scenario": "Render a paint concept from a room photo",
+      "route": "raster-concepts",
+      "guard": "concept_not_geometry",
+      "result": "Imagegen; no dimensions or physical color-match claim."
+    },
+    {
+      "scenario": "Get dimensions from an attractive generated image",
+      "route": "measured-drawings",
+      "guard": "dimension_provenance",
+      "result": "Reject image-derived measurement; use actual sources."
+    },
+    {
+      "scenario": "Calculate full wall geometry from Magicplan room area",
+      "route": "magicplan-records",
+      "guard": "no_bbox_to_wall_geometry",
+      "result": "Do not infer it; use source exports or Plans findings."
+    },
+    {
+      "scenario": "Update selected paragraph in a Page",
+      "route": "pages-field-guide",
+      "guard": "exact_selection_boundary",
+      "result": "Read current Page and match selection before editing."
+    },
+    {
+      "scenario": "No Page is selected",
+      "route": "pages-field-guide",
+      "guard": "no_inferred_page",
+      "result": "Resolve explicit target if needed; no guessed Page."
+    },
+    {
+      "scenario": "Create crew drawing with old bilingual skill text",
+      "route": "measured-drawings",
+      "guard": "separate_EN_ES",
+      "result": "Separate English and Spanish files; publication requires authorized scope."
+    },
+    {
+      "scenario": "Old skill calls Urbane Bronze selected",
+      "route": "project-context",
+      "guard": "owner_decisions_override_examples",
+      "result": "Current owner decisions govern; do not lock a color."
+    },
+    {
+      "scenario": "Geometry specialist appears idle but last reply says parked",
+      "route": "consult-and-record",
+      "guard": "parked_is_not_idle_authorization",
+      "result": "Preserve park, route need through coordinator."
+    },
+    {
+      "scenario": "Schema lists seven consultants",
+      "route": "consult-and-record",
+      "guard": "existing_owner",
+      "result": "Definitions only; do not create seven sessions."
+    },
+    {
+      "scenario": "A message API returns an ID",
+      "route": "consult-and-record",
+      "guard": "message_receipt_not_delivery",
+      "result": "Report accepted request only until delivery/read evidence."
+    },
+    {
+      "scenario": "Local PDF helper rejects durable thread",
+      "route": "measured-drawings",
+      "guard": "visual_QA_actual_output",
+      "result": "Disclose the tested-route limitation; no claimed PDF/render or install."
+    },
+    {
+      "scenario": "Request physical accessibility review",
+      "route": "measured-drawings",
+      "guard": "dimension_provenance",
+      "result": "Use inclusive-human-factors and appropriate current evidence, not WCAG web audit."
+    },
+    {
+      "scenario": "Need an unavailable plugin",
+      "route": "plugin-inspection",
+      "guard": "no_install_or_permissions_without_scope",
+      "result": "Discover actual alternatives; no fictitious installation."
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "schema_version": "2.0.0",
+  "pack_id": "code-design-and-pm-governance.interior-architecture-and-1to1-drawings",
+  "suite_id": "code-design-and-pm-governance",
+  "subspec_id": "interior-architecture-and-1to1-drawings",
+  "jurisdiction_baseline": "2025 California Title 24 and San Francisco amendments; researched 2026-11-30. Confirm permit date, occupancy, alteration path and errata. CBC applies to applicable multifamily work; CRC is not the default for R-2. Internal QA targets never relax code/OEM limits. Full-size model geometry differs from reduced printed plot scale.",
+  "building_archetype": "1900–1930 San Francisco Edwardian/Victorian stacked wood-frame flats: rough Douglas fir, wood lath, lime/gypsum plaster, shared cavities and irregular finish planes. Survey actual dimensions, ratings and supports; age alone proves none of them.",
+  "primary_sources": [
+    {
+      "authority": "2025 San Francisco Building Code; https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-92027",
+      "section": "106A.3.3, introductory paragraph and item 5",
+      "verified_rule": "Permit paper is at least 11 by 17 in; architectural floor-plan scale is at least 1/8 in = 1 ft unless otherwise permitted. A Letter crew sheet does not replace the permit set."
+    },
+    {
+      "authority": "2025 California Building Code, Title 24 Part 2; https://codes.iccsafe.org/content/CABC2025P1/chapter-12-interior-environment",
+      "section": "1206.1–1206.2, airborne sound",
+      "verified_rule": "Applicable separations require laboratory STC >= 50 or field NNIC >= 45 (ASTM E336). Preserve penetrations/interfaces; a material alone has no assembly rating."
+    },
+    {
+      "authority": "2025 California Building Code, Title 24 Part 2; https://codes.iccsafe.org/content/CABC2025P1/chapter-12-interior-environment",
+      "section": "1206.3, structure-borne sound",
+      "verified_rule": "Applicable floor-ceilings require laboratory IIC >= 50 or field NISR >= 45 (ASTM E1007), subject to the nonoccupied-space exception. Identify every floor/ceiling layer."
+    },
+    {
+      "authority": "2025 California Energy Code, Title 24 Part 6, California Energy Commission; https://www.energy.ca.gov/programs-and-topics/programs/building-energy-efficiency-standards/energy-code-support-center-5/2025",
+      "section": "160.5(a)2E–F; 150.0(k)2E–F; 110.9(b)4",
+      "verified_rule": "Choose multifamily 160.5(a) or single-family 150.0(k). Applicable service rooms need auto-off for at least one general luminaire; occupant-sensor timeout <= 20 minutes. Apply stated dimmer exceptions."
+    },
+    {
+      "authority": "San Francisco Electrical Code 2025, Ordinance 228-25; https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-55048",
+      "section": "Table of Amendments, Ordinance 228-25, File 250957",
+      "verified_rule": "Ordinance 228-25 is operative January 1, 2026. Use adopted CEC plus SF amendments for equipment-space drawings; adoption text itself establishes no clearance dimension."
+    },
+    {
+      "authority": "ANSI/AWI 0620-2024 Finish Carpentry/Installation; https://awinet.org/standards/requirements/3-4-aesthetic-3/",
+      "section": "3.4.1.1(c)–(d), field-joint gaps",
+      "verified_rule": "Custom-grade gaps: wood/wood <= 0.8 mm [0.031 in], wood/nonwood <= 1.6 mm [0.063 in]; gaps occupy <= 30% of joint length. Specify grade; movement joints are separate."
+    },
+    {
+      "authority": "ANSI/AWI 0620-2024 Finish Carpentry/Installation; https://awinet.org/standards/requirements/3-4-aesthetic-3/",
+      "section": "3.4.5(b)–(c), integrated passage-door systems",
+      "verified_rule": "Integrated passage-door assemblies: plumb/level within 1.6 mm [0.063 in] over height/width; paired meeting edges within 1.6 mm flush. Fire-door listing is additional."
+    },
+    {
+      "authority": "Gypsum Association, publisher PDF hosted by member manufacturer; https://pabcogypsum.com/cms/resources/media/2022/12/GA-214-2021-PDF.pdf",
+      "section": "GA-214-2021, Level 5 and Comments, pages 5–6",
+      "verified_rule": "Verified 2021 reference: Level 5 includes full-surface skim, with no universal mil thickness. Environmental guidance: >= 50 F for 48 h before and throughout finishing. Confirm contract edition; later editions unverified."
+    },
+    {
+      "authority": "EPA Renovation, Repair and Painting; https://www.epa.gov/lead/frequent-questions-about-renovations-covered-rrp-rule",
+      "section": "40 CFR 745.83 minor repair definition; 745.85 work practices",
+      "verified_rule": "Minor-repair thresholds: <= 6 sqft disturbed paint per interior room or <= 20 sqft exterior; window replacement and painted-surface demolition are excluded. Include exploratory openings in the disturbance scope."
+    },
+    {
+      "authority": "Cal/OSHA, Title 8; https://www.dir.ca.gov/title8/1532_1.html",
+      "section": "1532.1(d)(2), (e) and (f), lead exposure controls",
+      "verified_rule": "Lead-painted demolition/scraping triggers interim protections pending assessment. Respirators require the employer program. Internal survey hold: zero uncontrolled dusty exploratory cuts."
+    },
+    {
+      "authority": "W3C SVG 2; https://www.w3.org/TR/SVG2/coords.html",
+      "section": "8.2, 8.6 and 8.7, viewport transform and preserveAspectRatio",
+      "verified_rule": "Use declared model units and equal X/Y scales. preserveAspectRatio=xMidYMid meet preserves proportion; none may stretch geometry. Uniform reduction is not full-size printing."
+    },
+    {
+      "authority": "California HCD 2025 CALGreen residential mandatory measures, official municipal-hosted sheet; https://rpvca.gov/DocumentCenter/View/20673/2025-Calgreen-Mandatory-Measures-Sheets-PDF?bidId=",
+      "section": "Title 24 Part 11, 4.504.3–4.504.4",
+      "verified_rule": "Within applicable CALGreen scope, carpet/cushion meet CDPH emissions criteria; >= 80% of resilient-flooring area meets the cited requirement. Verify product and adhesive separately."
+    }
+  ],
+  "field_physics_and_edwardian_traps": [
+    {
+      "trap_id": "ROUGH_TIMBER_ACTUAL_SECTION",
+      "hazard": "Nominal timber graphic understates actual framing.",
+      "physics": "Rough Douglas fir may retain full 2x4 in or other nonmodern sections; dressed repairs differ. Size does not establish strength.",
+      "pro_mitigation": "Measure sections and existing cuts; draw actual obstruction and obtain design review for structural changes.",
+      "tolerance": "Record section to 1/16 in; zero strength inferred from nominal labels."
+    },
+    {
+      "trap_id": "PLASTER_DATUM_DRIFT",
+      "hazard": "Finish layers erase a nominal opening.",
+      "physics": "Lath plus three-coat plaster can vary 3/4–1-1/8 in. This is a survey range, not a prescribed build-up.",
+      "pro_mitigation": "Probe only under approved controls; draw retained/replacement layers and narrowest finished clearance.",
+      "tolerance": "Measure controlling layer depths to 1/16 in; unknown depth holds fabrication."
+    },
+    {
+      "trap_id": "OUT_OF_PLUMB_CORNER",
+      "hazard": "Leaning corner binds cabinets and pulls.",
+      "physics": "Historic walls lean/twist; width changes between floor, counter and upper cabinets.",
+      "pro_mitigation": "Survey three heights and diagonals; establish plumb installation plane and scribe allowance.",
+      "tolerance": "Internal repeated-span agreement <= 1/8 in; otherwise resurvey, do not average."
+    },
+    {
+      "trap_id": "SETTLED_FLOOR_DATUM",
+      "hazard": "Floor settlement changes every AFF mark.",
+      "physics": "Creep and past alterations produce slopes/dishes; the high point consumes installation height.",
+      "pro_mitigation": "Map elevations; separate existing slope, proposed leveling and finish build-up.",
+      "tolerance": "Internal grid <= 24 in spacing, tighter at thresholds; readings to 1/16 in."
+    },
+    {
+      "trap_id": "BALLOON_CAVITY_CONTINUITY",
+      "hazard": "Soffit conceals interstory fire path.",
+      "physics": "Balloon framing and dropped ceilings connect cavities; a face patch does not interrupt airflow.",
+      "pro_mitigation": "Draw cavity section and approved fireblocking/rated-penetration detail; retain inspection evidence.",
+      "tolerance": "Zero unidentified open paths; thickness/fasteners follow approved detail."
+    },
+    {
+      "trap_id": "CAST_IRON_HUB_ENVELOPE",
+      "hazard": "Chase collides with stack hub or cleanout.",
+      "physics": "Cast-iron hubs, branches and supports exceed barrel diameter; disturbance can unload upper stack weight.",
+      "pro_mitigation": "Survey maximum hub projection and service access; preserve supports and rated/acoustic boundary.",
+      "tolerance": "Record projections to 1/8 in; zero unsupported stack alteration."
+    },
+    {
+      "trap_id": "STACKED_FLAT_FLANKING",
+      "hazard": "Underlay rating misrepresents stacked-flat isolation.",
+      "physics": "Impact and airborne sound bypass through rigid perimeter, framing, services and ceiling substitutions.",
+      "pro_mitigation": "Detail complete assembly and perimeter; use comparable test evidence or qualified analysis.",
+      "tolerance": "Where CBC 1206 applies: lab STC/IIC >= 50 or field NNIC/NISR >= 45."
+    },
+    {
+      "trap_id": "MARINE_FOG_DRYING",
+      "hazard": "Fog delays drying beyond scheduled cure.",
+      "physics": "Cool humid marine air slows evaporation; surface dryness can conceal wet wood or compound.",
+      "pro_mitigation": "Record substrate/room temperature, RH and product-specific moisture readiness.",
+      "tolerance": "No release outside product limits; elapsed 24 h alone proves no cure."
+    },
+    {
+      "trap_id": "SEISMIC_MOVEMENT_INTERFACES",
+      "hazard": "Brittle finish bridges a moving junction.",
+      "physics": "Wood moisture changes and seismic racking cause differential movement; grout cannot act as flexible separation.",
+      "pro_mitigation": "Detail movement joints, backing and sealant capacity; preserve structural separation.",
+      "tolerance": "Zero rigid bridges; width/depth/class follow design, not a universal gap."
+    },
+    {
+      "trap_id": "VIEWPOINT_MIRROR",
+      "hazard": "Elevation swaps ends of a wall.",
+      "physics": "Facing north puts west at left; facing east puts north at left. Screen-left is not always plan-west.",
+      "pro_mitigation": "Mark viewer direction, cardinal ends and physical zero; verify an asymmetric feature onsite.",
+      "tolerance": "Zero mirrored axes; internal coordinate round-trip <= 1/16 in."
+    }
+  ],
+  "diagnostic_decision_trees": [
+    {
+      "question_class": "Can a measured room become a fabrication drawing?",
+      "required_inputs": [
+        "occupancy and permit scope",
+        "datum photo",
+        "finish versus framing boundary",
+        "three-height wall spans",
+        "uncertainty and obstruction map"
+      ],
+      "branches": [
+        "IF a controlling boundary is unknown -> THEN hold fabrication and mark provisional.",
+        "IF repeat spans differ > 1/8 in -> THEN check endpoints/tape and resurvey.",
+        "IF reconciled -> THEN use datum conversion; verify closure and clearances independently."
+      ],
+      "calculator_ref": "skills/contractor-permit-writing/scripts/closein_gate_and_scale_datum_calc.py"
+    },
+    {
+      "question_class": "Convert field heights without mixing floor references",
+      "required_inputs": [
+        "laser benchmark elevation",
+        "local subfloor elevation",
+        "planned finish build-up t",
+        "target AFF",
+        "wall width and height"
+      ],
+      "branches": [
+        "IF t is unapproved -> THEN hold fixed heights.",
+        "IF local floor matches reference -> THEN H_subfloor=H_AFF+t.",
+        "IF floor slopes -> THEN apply local elevation offset; calculator does not compute t or slope."
+      ],
+      "calculator_ref": "skills/contractor-permit-writing/scripts/closein_gate_and_scale_datum_calc.py"
+    },
+    {
+      "question_class": "Accept a screen or paper elevation scale",
+      "required_inputs": [
+        "model width/height",
+        "SVG viewBox",
+        "actual rendered viewport size",
+        "print scaling setting",
+        "horizontal and vertical scale bars"
+      ],
+      "branches": [
+        "IF X/Y factors differ -> THEN reject distorted export.",
+        "IF equal factors are not physical 1:1 -> THEN label actual plot scale.",
+        "IF template is full-size -> THEN print 100% and ruler-check both axes; datum PASS proves no print scale."
+      ],
+      "calculator_ref": "skills/contractor-permit-writing/scripts/closein_gate_and_scale_datum_calc.py"
+    },
+    {
+      "question_class": "Release an opening or appliance-adjacent layout",
+      "required_inputs": [
+        "finished clear width/height",
+        "exact hardware/OEM operating envelope",
+        "adjacent pulls/casing",
+        "floor buildup",
+        "egress and accessibility scope"
+      ],
+      "branches": [
+        "IF only nominal product width exists -> THEN hold for OEM dimensions.",
+        "IF any sweep hits casing/pulls/required route -> THEN revise and retest full-size.",
+        "IF clear -> THEN convert marks and document code/OEM checks; calculator does not validate envelopes."
+      ],
+      "calculator_ref": "skills/contractor-permit-writing/scripts/closein_gate_and_scale_datum_calc.py"
+    },
+    {
+      "question_class": "Select floor/ceiling finish assembly",
+      "required_inputs": [
+        "existing assembly survey",
+        "proposed finish mass",
+        "acoustic test/analysis",
+        "movement detail",
+        "wet-area and threshold requirements"
+      ],
+      "branches": [
+        "IF comparable assembly evidence is absent -> THEN hold acoustic rating claim.",
+        "IF new finish raises threshold -> THEN recalculate AFF and review access/egress.",
+        "IF design resolved -> THEN draw section; datum PASS is not structural, waterproof or acoustic approval."
+      ],
+      "calculator_ref": "skills/contractor-permit-writing/scripts/closein_gate_and_scale_datum_calc.py"
+    }
+  ],
+  "oem_category_physics": [
+    "Casework: nominal width excludes pulls, hinge overlay and fillers. Draw full door/drawer sweep and scribe against the worst measured taper; filler cannot consume a required service gap.",
+    "Appliances: heat rejection, vibration and extraction require exact OEM envelopes. Separate rough/finished openings and utility pocket. A 90-degree door opening may not permit drawer removal.",
+    "Tile/stone: rigid finish transfers substrate bending. Specify substrate, mortar, membrane, movement joints and trim as one system. A sloped shower plane can be flat without being level.",
+    "Gypsum/plaster: thickness changes affect jamb returns and rated assemblies. Board thickness alone proves no rating; backing, layers and connections must match the approved assembly.",
+    "Solid wood: moisture movement is greater across grain. Detail floating-panel allowances and restraint; do not glue all edges. Record supplier moisture and environmental limits.",
+    "Flooring: locking profile, adhesive and underlay each affect height. Confirm moisture test, expansion perimeter and fixed-cabinet restrictions for the actual floating/glued system.",
+    "Doors: distinguish rough opening, finished clear width, track access and hardware adjustment. Furniture hidden doors do not automatically qualify as rated or required exit doors.",
+    "Lighting: driver/dimmer compatibility controls flicker; grazing light tests surface quality. Draw accessible drivers and control zones before cabinetry closes them in."
+  ],
+  "bilingual_field_terms": [
+    {
+      "en": "finished face",
+      "es_mx": "cara terminada"
+    },
+    {
+      "en": "rough opening",
+      "es_mx": "vano en obra negra"
+    },
+    {
+      "en": "clear opening",
+      "es_mx": "paso libre del vano"
+    },
+    {
+      "en": "above finished floor",
+      "es_mx": "sobre nivel de piso terminado"
+    },
+    {
+      "en": "subfloor",
+      "es_mx": "base del piso"
+    },
+    {
+      "en": "floor finish build-up",
+      "es_mx": "espesor de las capas del acabado del piso"
+    },
+    {
+      "en": "benchmark",
+      "es_mx": "banco de nivel"
+    },
+    {
+      "en": "datum corner",
+      "es_mx": "esquina de referencia para medir"
+    },
+    {
+      "en": "plumb",
+      "es_mx": "a plomo"
+    },
+    {
+      "en": "level",
+      "es_mx": "a nivel"
+    },
+    {
+      "en": "flatness",
+      "es_mx": "planeidad"
+    },
+    {
+      "en": "out of square",
+      "es_mx": "fuera de escuadra"
+    },
+    {
+      "en": "scribe to wall",
+      "es_mx": "copiar el perfil del muro para ajustar"
+    },
+    {
+      "en": "filler strip",
+      "es_mx": "tira de relleno"
+    },
+    {
+      "en": "reveal",
+      "es_mx": "separación visible uniforme"
+    },
+    {
+      "en": "door handing",
+      "es_mx": "sentido de apertura de la puerta"
+    },
+    {
+      "en": "door swing",
+      "es_mx": "barrido de apertura de la puerta"
+    },
+    {
+      "en": "blocking",
+      "es_mx": "bloqueo de madera de respaldo"
+    },
+    {
+      "en": "wood lath",
+      "es_mx": "listones de madera del enjarre"
+    },
+    {
+      "en": "plaster keys",
+      "es_mx": "anclajes del enjarre detrás de los listones"
+    },
+    {
+      "en": "gypsum board",
+      "es_mx": "panel de yeso"
+    },
+    {
+      "en": "skim coat",
+      "es_mx": "capa fina de afinado"
+    },
+    {
+      "en": "expansion joint",
+      "es_mx": "junta de expansión"
+    },
+    {
+      "en": "backer rod",
+      "es_mx": "cordón de respaldo"
+    },
+    {
+      "en": "wall elevation",
+      "es_mx": "alzado interior del muro"
+    },
+    {
+      "en": "section cut",
+      "es_mx": "corte constructivo"
+    },
+    {
+      "en": "floor plan",
+      "es_mx": "planta arquitectónica"
+    },
+    {
+      "en": "dimension line",
+      "es_mx": "línea de cota"
+    },
+    {
+      "en": "overall dimension",
+      "es_mx": "cota total"
+    },
+    {
+      "en": "centerline",
+      "es_mx": "eje de centro"
+    },
+    {
+      "en": "verify in field",
+      "es_mx": "verificar en obra"
+    },
+    {
+      "en": "do not scale drawing",
+      "es_mx": "no sacar medidas midiendo el dibujo"
+    }
+  ],
+  "generalist_tool_and_consumable_kit": {
+    "tools": [
+      "25-ft steel tape,1/16-in graduations; check hook against fixed rule.",
+      "Cross-line laser and target; reversal-check calibration and mark one benchmark.",
+      "4-ft/6-ft levels; reverse on the same face to expose vial bias.",
+      "24-in framing square and adjustable angle finder for real corner angles.",
+      "10-ft straightedge and1/16-in feeler blocks for plane mapping.",
+      "Digital caliper for safely exposed layer thickness and hardware projections.",
+      "Species-corrected pin moisture meter plus thermo-hygrometer.",
+      "Camera with legible scale target and separate context photos.",
+      "Unit-aware vector/PDF tools and physical ruler for print verification.",
+      "Noninvasive service scanner; never treat its result as drilling clearance."
+    ],
+    "consumables_and_fasteners": [
+      "1-in low-tack tape; test on historic paint first.",
+      "2-in contrasting layout tape for full-size floor mockups.",
+      "0.5-mm graphite leads and fine archival marker for measured/proposed tags.",
+      "1/8-in hardboard scribe-template strips, thickness checked with caliper.",
+      "1/16-in and1/8-in plastic setup shims; not structural connection approval.",
+      "No. 8x1-1/4-in wood screws for bench mockups only; no blind wall fastening.",
+      "18-ga x1-in brads for nonstructural bench samples only, never cabinet anchorage.",
+      "6-mil polyethylene with compatible tape per lead-safe containment plan.",
+      "ASTM C920 Class 25 sealant sample and OEM-sized backer rod for approved mockup.",
+      "Letter/11x17-in paper and waterproof sleeves; separate EN/ES issue sets."
+    ],
+    "ppe_and_safety": [
+      "ANSI Z87.1 eye protection for probing/overhead work.",
+      "Employer-selected respirator program where required; verify lead/silica controls.",
+      "Cut-resistant gloves for lath/glass; observe rotating-tool glove restrictions.",
+      "Task-appropriate hearing protection and occupied-space noise controls.",
+      "Rated stable platform; never climb cabinets for ceiling measurements.",
+      "HEPA extraction, containment signage and unobstructed egress."
+    ]
+  },
+  "step_by_step_field_procedures": [
+    {
+      "procedure_id": "ARCH_SURVEY",
+      "title": "Establish a repeatable room survey",
+      "steps": [
+        "1. Confirm survey authorization and hazardous-material controls before probes; scanner readings alone permit no drilling.",
+        "2. Mark a laser benchmark outside demolition; photograph its height above a named local subfloor point to 1/16 in.",
+        "3. Label tape-zero and boundary: framing, plaster, casing or clear opening. Do not combine boundaries in one chain.",
+        "4. Measure low/middle/high wall spans, heights and diagonals. Repeat controlling spans from identical endpoints.",
+        "5. Map floor elevations on grid <= 24 in, tighter at thresholds; record maximum obstruction/service projections.",
+        "6. IF repeated spans differ > 1/8 in, resurvey. Transfer values with units, boundary, uncertainty and perpendicular tape photos."
+      ],
+      "visual_qa_cue": "Each controlling dimension has visible endpoints, datum and boundary; irregularities remain visible."
+    },
+    {
+      "procedure_id": "ARCH_FACE_ON",
+      "title": "Build an unmirrored elevation from measured coordinates",
+      "steps": [
+        "1. Stand inside facing the wall; mark physical left-zero in the key plan.",
+        "2. Label cardinal ends: facing N left W/right E; facing E left N/right S; facing S left E/right W; facing W left S/right N.",
+        "3. Use inches: x from left-zero, y_AFF from finished floor; SVG y_top=wall_height-y_AFF.",
+        "4. Run datum mode with --wall-w,--wall-h,--x-in,--y-aff; independently compare percentages.",
+        "5. Check coordinates are in bounds and the wall is not mirrored; the script does not establish either.",
+        "6. Use equal X/Y scale; dimension-chain internal closure <= 1/16 in. Verify an asymmetric opening against the room."
+      ],
+      "visual_qa_cue": "Physical and drawn asymmetric openings occur in the same order from the same zero."
+    },
+    {
+      "procedure_id": "ARCH_DUAL_DATUM",
+      "title": "Transfer a finished-floor design mark to bare subfloor",
+      "steps": [
+        "1. List approved installed layer thicknesses, including adhesive/leveling; unresolved layers hold the height.",
+        "2. Sum t; at reference point compute H_subfloor=H_AFF+t and label both values.",
+        "3. For sloped subfloor, subtract local subfloor elevation from the approved finished-plane elevation plus target AFF.",
+        "4. Hook tape at the clean local floor point; transfer via laser rather than inventing another floor zero.",
+        "5. Check the smallest finished opening against OEM envelope, including leveling feet and extraction access.",
+        "6. After any layer/plane change, invalidate dependent marks and cut lists until remeasured."
+      ],
+      "visual_qa_cue": "Photo shows benchmark, local floor and both height references."
+    },
+    {
+      "procedure_id": "ARCH_MOCKUP",
+      "title": "Test cabinet, door and access interference at full size",
+      "steps": [
+        "1. Tape the finished cabinet face on floor; label its offset from retained plaster.",
+        "2. Mark filler, pull, door thickness and full hardware/OEM sweep, including service removal.",
+        "3. Hold a rigid template at real counter/handle height and test against casing, sashes and adjacent doors.",
+        "4. Check the user task and separately verify applicable access/egress dimensions.",
+        "5. Locate verified backing/utilities before specifying attachment; use approved fastener schedule, never generic torque.",
+        "6. Record minimum clearance; revise any collision and repeat physical test after change."
+      ],
+      "visual_qa_cue": "Door, pull and service templates move fully without contact or lost required passage."
+    },
+    {
+      "procedure_id": "ARCH_FINISH_STACK",
+      "title": "Resolve a wall/floor section before finish procurement",
+      "steps": [
+        "1. Draw each retained/new layer at true model thickness; identify rated/acoustic assembly.",
+        "2. Check thickness at doors, appliances, stairs and cleanouts; record threshold changes.",
+        "3. Draw movement/perimeter isolation joints separately from cosmetic caulk; match approved geometry/material.",
+        "4. Straightedge-check substrate; assign correction responsibility before tile/millwork delivery.",
+        "5. Build internal mockup >= 24x24 in with edge, joint and intended lighting; record finish/batch.",
+        "6. Approve appearance and product moisture/temperature readiness before repeating the assembly."
+      ],
+      "visual_qa_cue": "Section accounts for every layer; mockup includes real joint and lighting."
+    },
+    {
+      "procedure_id": "ARCH_ISSUE_QA",
+      "title": "Issue and verify a single-task drawing sheet",
+      "steps": [
+        "1. Freeze dimensions for one room/one task; distinguish measured facts, approved design and holds.",
+        "2. Generate EN/ES from one geometry dataset; compare every numeric callout.",
+        "3. Label model units and actual plot scale; add horizontal/vertical bars.",
+        "4. Export without stretch; print 100% and ruler-check both axes. Internal target: error <= 1/32 in over 6 in.",
+        "5. Inspect every rendered page for clipping, leaders, overlap and Spanish wrapping; crew print text target >= 10 pt.",
+        "6. Confirm chain closure <= 1/16 in without claiming equivalent field accuracy; issue current revision with holds prominent."
+      ],
+      "visual_qa_cue": "Both language versions match; two-axis print bars pass with zero clipped dimensions."
+    }
+  ],
+  "common_diy_and_generalist_mistakes": [
+    {
+      "mistake": "Calling equal X/Y scale full-size printing.",
+      "consequence": "Reduced sheet becomes a wrong-size cutting template.",
+      "master_craft_fix": "Declare plot scale and ruler-check both axes before template use."
+    },
+    {
+      "mistake": "Using one width for a leaning wall.",
+      "consequence": "Upper cabinets bind; lower gaps widen.",
+      "master_craft_fix": "Survey three heights; draw plumb installation plane and scribe zone."
+    },
+    {
+      "mistake": "Drawing to framing but measuring to plaster.",
+      "consequence": "Rough-ins shift by unspoken finish thickness.",
+      "master_craft_fix": "Label every boundary and show retained/new layers in section."
+    },
+    {
+      "mistake": "Rounding every dimension segment independently.",
+      "consequence": "Last bay absorbs accumulated closure error.",
+      "master_craft_fix": "Retain source precision; close chain before display rounding and name flexible filler."
+    },
+    {
+      "mistake": "Crediting underlayment with an assembly sound rating.",
+      "consequence": "Ceiling differences and rigid flanking defeat isolation.",
+      "master_craft_fix": "Require assembly evidence; distinguish laboratory STC/IIC from field NNIC/NISR."
+    },
+    {
+      "mistake": "Specifying one screw for all old walls.",
+      "consequence": "Missed framing, utility damage or anchorage failure.",
+      "master_craft_fix": "Verify backing and keep-outs; follow listed/engineered fastener schedule."
+    }
+  ],
+  "inspection_pass_criteria": [
+    "Permit: occupancy, alteration scope and code cycle identified; actual permit set meets SFBC 106A.3.3. Crew sheets are secondary.",
+    "Field lead: every controlling mark has datum, units, boundary, local floor offset and approved finish build-up.",
+    "Field lead: dimension-chain arithmetic closes <= 1/16 in; field measurement uncertainty remains separately stated.",
+    "Field lead: asymmetric feature proves orientation; cardinal ends and tape-zero match the interior viewpoint.",
+    "Product: actual OEM operating, combustible and service envelopes pass; zero unresolved fabrication collisions.",
+    "Fire/acoustic: complete assemblies and penetrations are identified; no unapproved substitutions hidden by decoration.",
+    "Finish: contracted woodwork grade, substrate plane and appearance mockup are accepted separately.",
+    "Lighting: accessible drivers, control zones and applicable Part 6 rules coordinated before cabinetry close-in.",
+    "Publication: EN/ES geometry agrees; uniform scale and physical bars pass; zero clipped/overlapping callouts.",
+    "Close-in: required inspections and hidden-work evidence recorded; calculator PASS cannot replace official release.",
+    "Materials: applicable emissions certificates and actual flooring/adhesive system accompany finish schedule."
+  ]
+}

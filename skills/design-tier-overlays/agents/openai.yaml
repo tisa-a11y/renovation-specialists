@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design Tier Overlays"
+  short_description: "Use when any renovation scope, bid, schedule or selection..."
+  default_prompt: "Use $design-tier-overlays, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
+policy:
+  allow_implicit_invocation: true

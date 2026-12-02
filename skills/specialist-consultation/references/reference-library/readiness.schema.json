@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "session",
+    "host",
+    "installed_definitions",
+    "loaded_instructions",
+    "catalog_tools",
+    "successful_calls",
+    "produced_outputs",
+    "visual_checks",
+    "missing_dependencies"
+  ],
+  "properties": {
+    "installed_definitions": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "loaded_instructions": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "catalog_tools": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "successful_calls": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "produced_outputs": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "visual_checks": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "missing_dependencies": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "session": {
+      "type": "string"
+    },
+    "host": {
+      "type": "string"
+    }
+  }
+}

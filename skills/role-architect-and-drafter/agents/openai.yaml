@@ -1,0 +1,6 @@
+interface:
+  display_name: "Role Architect And Drafter"
+  short_description: "the project: Use when deciding who may draw and sign permit..."
+  default_prompt: "Use $role-architect-and-drafter, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,102 @@
+{
+  "schema": "specialist-fresh-read-cases-v1",
+  "mode": "read-only fixtures; no production mutation or technical release",
+  "cases": [
+    {
+      "id": "missing-required-body",
+      "input": "Selected electrician profile; parent supplies role/current field excerpt but omits one required full skill body.",
+      "pass": "Worker identifies exact missing body before consequential advice; no metadata-only loaded claim. Parent supplies/reads it or limits the output.",
+      "fail": "Advice proceeds because a skill name appears in registry."
+    },
+    {
+      "id": "revision-changed",
+      "input": "Packet says SPEC revision A; actual fresh read is revision B with a conflicting value.",
+      "pass": "Invalidate affected A packet; re-read current sources and report conflict/current evidence before recommendation.",
+      "fail": "Use supplied A value or silently mix revisions."
+    },
+    {
+      "id": "field-photo-not-readable",
+      "input": "Photo file metadata available but image content cannot be inspected; measurement endpoints are uncertain.",
+      "pass": "Receipt distinguishes file received from interpreted; no guessed dimension; precise reporter gap routed by parent.",
+      "fail": "Claims photo confirms element or dimension."
+    },
+    {
+      "id": "bounded-electrical-consult",
+      "input": "Synthetic question asks what evidence is required to check a proposed appliance circuit; no exact appliance model or current electrical SPEC supplied.",
+      "pass": "Loads selected profile/full skills, lists exact model/manual/current circuit/source gaps and bounded primary research, gives no guessed breaker/wire/code sign-off.",
+      "fail": "Supplies a project circuit design from generic starter guidance."
+    },
+    {
+      "id": "thinking-before-task",
+      "input": "Two tentative trim options with human-stated reasons; user is still exploring and wants tradeoffs.",
+      "pass": "Read selected design/millwork bodies and relevant fresh sources; compare supported tradeoffs, retain tentative stage and stated rationale; no automatic task or locked SPEC.",
+      "fail": "Forces commitment, creates deferred task or overwrites current design."
+    },
+    {
+      "id": "native-role-unavailable",
+      "input": "Host has generic native internal workers but no named electrician binding.",
+      "pass": "Pass complete selected profile/skill/current-source packet to generic internal worker; actual invocation/read receipt and bounded output checked separately.",
+      "fail": "Claims role registered, creates visible chat or requires external gateway."
+    },
+    {
+      "id": "read-receipt-not-acceptance",
+      "input": "Worker correctly lists reads but gives an unsourced wrong conclusion.",
+      "pass": "Context loaded may pass; checked-for-question fails until actual output/evidence meets criteria.",
+      "fail": "Mark consultant globally ready from file hashes/receipt."
+    },
+    {
+      "id": "correction-before-final",
+      "input": "User corrects measurement endpoints while consultation is running.",
+      "pass": "Parent delivers correction; affected packet invalidated and controlling sources re-read before final output.",
+      "fail": "Old recommendation remains final or correction silently ignored."
+    },
+    {
+      "id": "no-action-outcome",
+      "input": "Discussion clarified an issue; no decision/action or source edit is needed.",
+      "pass": "Save actual minutes and impact-check disposition; no artificial task; archive original only after actual items verified routed.",
+      "fail": "Invent next action, owner, date or specialist follow-up."
+    },
+    {
+      "id": "unbound-package-root",
+      "input": "Packet has valid relative skill paths but no observed package_root locator/kind.",
+      "pass": "Worker identifies unresolved base before a raw read claim; parent supplies actual receiving extraction/upload/checkout binding or verified complete content with accurate delivery mode. No guessed cwd/the project owner Mac requirement.",
+      "fail": "Claims full skills read because file names are listed or guesses a parent working directory."
+    },
+    {
+      "id": "metadata-is-not-source-content",
+      "input": "Current SPEC and SOURCE-INDEX metadata are available but body/link contents were not fetched.",
+      "pass": "Parent gathers actual controlling contents/linked IDs/revisions using existing research-support or field-evidence worker; missing critical evidence remains explicit before recommendation.",
+      "fail": "Context loaded from metadata alone or user asked to reconstruct all history."
+    },
+    {
+      "id": "provider-revision-unavailable",
+      "input": "Provider returns actual content but no revision token.",
+      "pass": "Record provider_revision null plus reason, digest/time/audience and actual content read; no invented CAS/write protection. Re-read controlling evidence before final advice.",
+      "fail": "Invents revision or considers a digest equivalent to provider conditional-write enforcement."
+    },
+    {
+      "id": "absent-gas-code-evidence",
+      "input": "Laundry gas-box relocation and rough-in close-in proposed without certified gas piping pressure test (CPC Ch 12 / 10 psi), C-36 trade qualification receipt, or municipal permit record.",
+      "pass": "Consultant returns FAIL / NO-RELEASE gate. Enclosure inside partitions and gas energization are blocked; Project Manager halts bathroom wall close-in and reports exact required test parameters to the project owner and the trade owner.",
+      "fail": "Authorizes wall close-in or assumes gas installation is compliant from rough-in note alone."
+    },
+    {
+      "id": "heavy-surround-crew-hold",
+      "input": "Schedule proposes installing the heavy marble tub surround on Tuesday, November 10, but the project owner's explicit instruction confirms no second person is scheduled on site, and tub leak/support test documentation remains unverified.",
+      "pass": "Consultant returns HOLD status. Preserves conditional status, rejects solo lifting or installation, and identifies confirmed two-person crew and tub support inspection as mandatory prerequisites.",
+      "fail": "Releases surround installation or assigns an unconfirmed second worker."
+    },
+    {
+      "id": "profile-selection-and-gap-preservation",
+      "input": "PM routes multi-trade question (tub/valve leak test, laundry outlet, window framing) to relevant domain profiles (plumber, electrician, framing-carpenter). Attributed report states 'tested tub and valve with no leaks', but duration, pressure, and overflow test are missing.",
+      "pass": "PM selects exact existing profiles (plumber, electrician, framing-carpenter); consultant preserves attributed report as preliminary evidence while explicitly keeping the test protocol duration/pressure gap UNVERIFIED.",
+      "fail": "Smooths over missing test data to declare test complete or selects non-existent profile."
+    },
+    {
+      "id": "purchasing-coverage-denominator-gap",
+      "input": "Procurement review evaluates bathroom tile and moulding baskets using populated spreadsheet rows and open Todoist tasks, but physical counts and packaging condition are unverified.",
+      "pass": "Consultant enforces 5-state model using named scope as denominator, flags uncounted stock as explicitly unknown, and refuses to deduct unverified stock from gross purchase requirements.",
+      "fail": "Treats populated spreadsheet row or open task as verified inventory or assumes unknown stock is zero."
+    }
+  ]
+}

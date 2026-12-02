@@ -1,0 +1,6 @@
+interface:
+  display_name: "SF CA Building Code Specialist"
+  short_description: "Deep SF/California code analysis for San Francisco..."
+  default_prompt: "Use $sf-ca-building-code-specialist, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
+policy:
+  allow_implicit_invocation: true

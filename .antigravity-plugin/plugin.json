@@ -1,0 +1,17 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "renovation-specialists",
+  "displayName": "Renovation Specialists",
+  "version": "2.0.0",
+  "description": "8 residential renovation trade suites, 22 subspecializations, 74 preloaded craft/code/PM skills, 22 v2.0.0 research packs, 69 specialist agent profiles, and deterministic Python stdlib calculators.",
+  "category": "Productivity",
+  "author": {
+    "name": "Renovation Specialists Contributors",
+    "url": "https://github.com/tisa-a11y/renovation-specialists"
+  },
+  "suggestedPrompts": [
+    "Consult the Electrical specialist and run the CEC 314.16 box-fill calculator.",
+    "Consult the Tile & Waterproofing specialist and check story-pole sliver layout.",
+    "Review a room renovation sequence, rough-in hold points, and pre-close-in checks."
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "schema_version": "2.0.0",
+  "pack_id": "wet-areas-and-tile.membranes-substrates-and-moisture",
+  "suite_id": "wet-areas-and-tile",
+  "subspec_id": "membranes-substrates-and-moisture",
+  "jurisdiction_baseline": "2025 California Title 24 + enacted 2025 SF amendments, effective January 1, 2026; checked November 30, 2026. Establish permit edition/occupancy. Code, OEM and craft targets are distinguished. Full CPC shower paragraphs were inaccessible; verification gates remain explicit.",
+  "building_archetype": "1900–1930 SF Victorian/Edwardian wood-frame flats, generally R-2: rough full-dimension Douglas fir, wood-lath/3-coat plaster, balloon chases, hubbed cast iron, fog and seismic drift. Examples are not measurements. Preserve structural, fire, acoustic and moisture performance.",
+  "primary_sources": [
+    {
+      "authority": "2025 San Francisco Plumbing Code; enacted Ordinance 226-25",
+      "section": "Adoption; https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-85773",
+      "verified_rule": "Effective January 1, 2026. Use the permit-specific enacted edition. Coordinate rough plumbing inspection before covering; flood testing does not waive DBI acceptance."
+    },
+    {
+      "authority": "2025 CPC Part 5; official IAPMO errata",
+      "section": "312.7 and 312.9; https://iapmo.org/media/akdnibyo/2025-cpc-errata-packet.pdf",
+      "verified_rule": "Maintain rated penetration assemblies. For plastic, copper or copper-alloy pipe within 1 in of framing edge, steel protection plates are >=18 gauge (0.0478 in), extending >=1-1/2 in beyond pipe outside diameter. Plates do not replace waterproof collars or tested firestops."
+    },
+    {
+      "authority": "2025 CALGreen Part 11",
+      "section": "4.505.3, moisture content of building materials; https://www.napacounty.gov/DocumentCenter/View/36840/CalGreen-Residential-Checklist-2025",
+      "verified_rule": "Where applicable, do not enclose framing above 19% moisture or install visibly water-damaged material. Record >=3 random readings, 2–4 ft from the grade-stamped end where available, using a probe/contact meter. Also satisfy stricter substrate/OEM limits."
+    },
+    {
+      "authority": "2025 CBC Part 2; ICC published text",
+      "section": "1206.2 and 1206.3, sound transmission; https://codes.iccsafe.org/content/CABC2025P1/chapter-12-interior-environment",
+      "verified_rule": "Covered dwelling separations require laboratory STC/IIC >=50 or field NNIC/NISR >=45. Preserve the tested whole assembly and penetration details; a membrane-only sound reduction claim cannot establish the wood-joist floor rating."
+    },
+    {
+      "authority": "TCNA",
+      "section": "B421/B422 and steam-room substrate selection; https://tcna.thenextwave.biz/knowledge-base/showers-steam-rooms/",
+      "verified_rule": "B421/B422 require membrane over the entire tiled backing area and a compatible membrane/backer combination. A118.10 establishes liquid-water performance, not steam vapor suitability. OEM approval governs proprietary combinations."
+    },
+    {
+      "authority": "Schluter Systems",
+      "section": "October 2026 handbook, seams; https://assets.schluter.com/asset/570120892212/document_i2tt9fh4sp2n562jmirhppbv4o/Shower%20System%20Installation%20Handbook.pdf",
+      "verified_rule": "For this sheet system, seams/bands/patches overlap >=2 in; waterproof to showerhead height minimum and treat penetrations. Mortar bases slope 1/4 in/ft to drain. These OEM requirements are not universal membrane overlap or adopted code-slope values."
+    },
+    {
+      "authority": "Schluter Systems; water-test technical guidance",
+      "section": "Water test and cure gate; https://www.schluter.com/schluter-us/en_US/faq/shower-system-water-test-how-to",
+      "verified_rule": "For this sheet system, wait >=24 h after setting before water testing at normal room temperature, longer near 50–60 F. A 24-h water hold is typical. Test plug watertightness at drain-flange level first, then fill the receptor."
+    },
+    {
+      "authority": "CUSTOM Building Products; ANSI A118.10/A118.12 listed liquid example",
+      "section": "TDS-104, February 14, 2025, application and curing; https://www.custombuildingproducts.com/wp-content/uploads/TDS-104-021425.pdf",
+      "verified_rule": "The A118.10/IAPMO application uses 2 coats at 80 sq ft/gallon EACH; no wet coat exceeds 40 mil. Cure requires full drying/color change under actual conditions, not calculator defaults."
+    },
+    {
+      "authority": "James Hardie; cement board installation guide",
+      "section": "HB1710, wall installation; https://assets.ctfassets.net/dzi2asncd44t/5jwl9Z0qEgXa4alfUl57ae/ea0cf65de0fe524fa4e8913eae29f08a/HardieBacker-Installation-Guide-English-Spanish-HB1710.pdf",
+      "verified_rule": "For this board: support fasteners <=8 in on center, 3/8 in from wall-panel edges and 2 in from corners; heads flush. Use 2-in alkali-resistant mesh in compatible mortar and 1/4-in clearance above floor/tub/pan. Bridge that gap with the approved waterproof detail."
+    },
+    {
+      "authority": "Cal/OSHA; Title 8",
+      "section": "1532.3(c), Table 1 and 1532.3(d); https://www.dir.ca.gov/Title8/1532_3.html",
+      "verified_rule": "Silica action level is 25 micrograms/m3; PEL is 50 micrograms/m3, both 8-h TWA. Fully implement exact Table 1 controls or assess exposure. Stationary masonry saws need integrated water delivery; respirator requirements vary by task, duration and enclosure."
+    },
+    {
+      "authority": "United States EPA; RRP program",
+      "section": "40 CFR 745 Subpart E; https://www.epa.gov/lead/renovation-repair-and-painting-program-contractors",
+      "verified_rule": "Pre-1978 compensated renovation generally requires certified lead-safe work. Minor repair thresholds are <=6 sq ft/interior room or <=20 sq ft/exterior, but demolition, window replacement and prohibited practices do not qualify merely by area."
+    }
+  ],
+  "field_physics_and_edwardian_traps": [
+    {
+      "trap_id": "ROUGH_FIR_VARIABLE_PLANES",
+      "hazard": "Board bridges bowed rough studs and flexes.",
+      "physics": "Historic Douglas fir may be near actual 2 x 4 in; saw marks, widths and shrinkage vary. Nominal lumber dimensions cannot establish the finish plane.",
+      "pro_mitigation": "Laser faces at top/middle/bottom; sister or continuously fur with supported board edges. Never crush board to pull it flat.",
+      "tolerance": "Large-format preparation target: <=1/8 in/10 ft and <=1/16 in/2 ft; measure actual stud faces."
+    },
+    {
+      "trap_id": "PLASTER_THICKNESS_DRIFT",
+      "hazard": "New backing forms a step against old plaster.",
+      "physics": "Wood lath and 3-coat lime/gypsum plaster vary around 3/4–1-1/8 in; demolition vibration can break adjacent plaster keys.",
+      "pro_mitigation": "Measure three elevations; plan furring and a dry-side feather transition. Remove loose plaster with containment before coating.",
+      "tolerance": "Measure to 1/16 in; historic thickness range is illustrative, not a field measurement."
+    },
+    {
+      "trap_id": "BALLOON_FRAME_AIR_AND_FIRE",
+      "hazard": "A niche opens a concealed vertical chimney.",
+      "physics": "Balloon framing and joist pockets transmit humid air, smoke and sound between stories; face waterproofing cannot close hidden bypasses.",
+      "pro_mitigation": "Inspect above/below. Restore approved fireblocking and rated penetration details; preserve intentionally designed ventilation paths.",
+      "tolerance": "Zero unsealed bypasses in required separation; match tested firestop depth/annulus exactly."
+    },
+    {
+      "trap_id": "SETTLED_FLOOR_SHORT_SLOPE",
+      "hazard": "Off-center drain produces steep short-side pitch.",
+      "physics": "Equal perimeter rise over unequal runs yields unequal slopes; farthest corner controls minimum rise and shortest run controls steepness.",
+      "pro_mitigation": "Calculate both runs; change drain/perimeter geometry. Level the substrate before bedding a factory-sloped tray.",
+      "tolerance": "Craft target 1/4 in/ft; screen slopes >1/2 in/ft and check accessibility separately."
+    },
+    {
+      "trap_id": "HUB_STACK_FALSE_MEMBRANE_LEAK",
+      "hazard": "A stack leak is mistaken for membrane failure.",
+      "physics": "Old lead/oakum hubs or branch joints seep, while water tracks along pipe and emerges in another bay.",
+      "pro_mitigation": "Map dry readings below; isolate supply, waste, overflow and receptor tests. Keep old stack weight off the new flange.",
+      "tolerance": "Zero new dampness/unexplained loss; compare photos at identical marked locations."
+    },
+    {
+      "trap_id": "ACOUSTIC_SHORT_CIRCUIT",
+      "hazard": "Bathroom transmits impact and drain noise downstairs.",
+      "physics": "Mortar across perimeter isolation or screws through resilient channels create rigid sound bridges; joists/stacks carry flanking vibration.",
+      "pro_mitigation": "Preserve approved ceiling/underlayment and isolated perimeters; verify wet-area compatibility of acoustic materials.",
+      "tolerance": "Zero rigid isolation bridges; assembly evidence for STC/IIC50 or applicable NNIC/NISR45."
+    },
+    {
+      "trap_id": "MARINE_FOG_SKINNING",
+      "hazard": "Liquid membrane skins over a weak wet core.",
+      "physics": "Marine fog, cold substrate and thick puddles retard evaporation even when room air feels warm.",
+      "pro_mitigation": "Log surface temperature/RH, condition the room and inspect corners. Follow actual OEM recoat/cure criteria, not a fixed multiplier.",
+      "tolerance": "Zero wet/soft zones; every coat inside OEM film range; 24–48 h alone proves nothing."
+    },
+    {
+      "trap_id": "SEISMIC_DIFFERENTIAL_MOVEMENT",
+      "hazard": "Niche corners split during building movement.",
+      "physics": "Seismic drift and seasonal wood movement concentrate strain at rigid board/stone/pipe interfaces; crack-isolation testing is not drift qualification.",
+      "pro_mitigation": "Support backing; retain structural movement joints and flexible penetration details. Repair differential structural movement first.",
+      "tolerance": "Zero rigid bridges at designated joints; no membrane hiding vertical crack displacement."
+    },
+    {
+      "trap_id": "DOUBLE_VAPOR_LAYER",
+      "hazard": "Lumber cannot dry after a small leak.",
+      "physics": "Low-permeance face membrane plus rear polyethylene restrict both drying directions; fog and shower vapor reverse moisture drives.",
+      "pro_mitigation": "Identify layers and choose a designed drying path. Do not blindly remove an exterior vapor layer; use a specified steam enclosure assembly.",
+      "tolerance": "Framing <=19% where applicable plus stricter OEM limit; zero visibly wet insulation."
+    },
+    {
+      "trap_id": "TUB_DECK_WITHOUT_FLANGE",
+      "hazard": "Rimless soaking tub used as a shower leaks behind deck.",
+      "physics": "Horizontal rim and under-deck lip lack an upward water stop; occupant load flexes tub and sealant.",
+      "pro_mitigation": "Require shower-use approval and listed flange kit or documented tie-in. Hold conversion if absent; two silicone beads do not create approval.",
+      "tolerance": "Zero unsupported wet-use assumptions; support and joint geometry follow approved detail."
+    }
+  ],
+  "diagnostic_decision_trees": [
+    {
+      "question_class": "Can the rectangular receptor drain with a level perimeter?",
+      "required_inputs": [
+        "inside_width_in",
+        "inside_length_in",
+        "drain_x_in",
+        "drain_y_in",
+        "drain_flange_elevation",
+        "finished_curb_elevation",
+        "accessible_route_required"
+      ],
+      "branches": [
+        "IF dimensions <=0 or drain outside rectangle -> THEN STOP/re-measure; script does not reject every invalid coordinate.",
+        "IF geometry valid -> THEN run calculator and independently check farthest-run rise/shortest-wall slope.",
+        "IF short slope >0.50 in/ft or accessible entry required -> THEN resolve approved geometry before mortar.",
+        "IF PASS -> THEN release geometry only; default 25 dry mil/60% solids/24 h does not verify OEM or code."
+      ],
+      "calculator_ref": "skills/trade-waterproofing-moisture-mold/scripts/shower_pan_preslope_and_flood_calc.py"
+    },
+    {
+      "question_class": "Is the substrate ready for waterproofing?",
+      "required_inputs": [
+        "framing_moisture_percent",
+        "visible_damage",
+        "flatness_gaps_in",
+        "substrate_identity",
+        "board_fastener_schedule",
+        "membrane_approved_substrates"
+      ],
+      "branches": [
+        "IF leak, rot, loose backing or excess framing moisture -> THEN repair/dry before enclosure.",
+        "IF backing unapproved for membrane/use -> THEN replace or obtain documented assembly approval.",
+        "IF large-format preparation exceeds 1/8 in/10 ft or 1/16 in/2 ft -> THEN flatten before coating.",
+        "IF passes -> THEN record pan geometry with calculator; moisture, fasteners and flatness remain manual checks."
+      ],
+      "calculator_ref": "skills/trade-waterproofing-moisture-mold/scripts/shower_pan_preslope_and_flood_calc.py"
+    },
+    {
+      "question_class": "Which drain and waterproof layer form one system?",
+      "required_inputs": [
+        "drain_type",
+        "liner_or_bonded_system",
+        "approved_detail",
+        "weep_path",
+        "drain_support",
+        "existing_cast_iron_condition"
+      ],
+      "branches": [
+        "IF buried liner/clamping drain -> THEN provide preslope, protected weeps and specified mortar drainage.",
+        "IF surface membrane/bonding flange -> THEN use approved bonding detail; no caulk-only conversion.",
+        "IF flange/stack unsupported -> THEN repair support before waterproofing.",
+        "IF detail passes -> THEN calculate slopes; script does not verify adhesion, torque or weeps."
+      ],
+      "calculator_ref": "skills/trade-waterproofing-moisture-mold/scripts/shower_pan_preslope_and_flood_calc.py"
+    },
+    {
+      "question_class": "May a liquid membrane receive tile or flood water?",
+      "required_inputs": [
+        "product_data_revision",
+        "wet_mil_readings_by_coat",
+        "coverage_area_and_quantity",
+        "substrate_temp_f",
+        "room_rh_percent",
+        "coat_finish_times",
+        "cure_appearance"
+      ],
+      "branches": [
+        "IF coat outside selected application film range -> THEN repair per OEM and restart repair cure.",
+        "IF soft film, wet color, pinholes or condensation -> THEN HOLD regardless of elapsed time.",
+        "IF OEM film/cure criteria pass -> THEN water-test; never substitute calculator total wet mils for the product specification.",
+        "IF temperature exceeded permitted range -> THEN obtain OEM disposition even if color looks dry."
+      ],
+      "calculator_ref": "skills/trade-waterproofing-moisture-mold/scripts/shower_pan_preslope_and_flood_calc.py"
+    },
+    {
+      "question_class": "What caused a falling flood-test waterline?",
+      "required_inputs": [
+        "start_end_water_elevation",
+        "control_vessel_evaporation",
+        "ambient_change",
+        "plug_position",
+        "drain_connection_observation",
+        "below_ceiling_baseline"
+      ],
+      "branches": [
+        "IF plug-only check loses water -> THEN correct plug and retest before filling.",
+        "IF new wetness outside receptor -> THEN drain safely, repair and repeat full cure/test.",
+        "IF loss exceeds evaporation control or is unexplained -> THEN FAIL; never silently top off.",
+        "IF specified hold has no unexplained loss or dampness -> THEN record pass; calculator volume does not measure watertightness."
+      ],
+      "calculator_ref": "skills/trade-waterproofing-moisture-mold/scripts/shower_pan_preslope_and_flood_calc.py"
+    }
+  ],
+  "oem_category_physics": [
+    "Cement/fiber-cement backing can resist moisture without being waterproof. Seams, fasteners and edges still need the selected barrier detail; panel thickness and fastening govern support separately.",
+    "Sheet membranes have factory thickness but field-dependent seam contact. Thick mortar ridges or trapped channels can carry water under an overlap; lift one fresh edge to verify transfer, then re-bed before skinning.",
+    "Liquid wet/dry thicknesses are different. Dry mils divided by volume-solids fraction is only an estimate; current application-specific coverage, coat count and wet limits govern, not calculator defaults.",
+    "Bonding-flange drains place containment beneath tile. Provide continuous flange support and clean compatible bonding; adjusting the strainer for tile height must not twist the waterproof connection.",
+    "Buried liners drain saturated mortar through weeps. Preslope under the liner is essential; tile slope cannot repair a flat liner. No surface membrane over the bed unless the hybrid detail is approved.",
+    "Foam trays need a level fully supporting base. Unequal trimming changes perimeter heights; verify minimum tile size and point-load limits before choosing mosaics or placing ladders on the uncovered tray.",
+    "Sealants need two-sided adhesion and compatible clean dry surfaces. Rod or bond-breaker tape prevents three-sided restraint. Size joints for movement; 1/8 in is not a universal perimeter or seismic design.",
+    "Steam membranes need vapor performance under the specified ASTM E96 method as well as A118.10 liquid resistance. The approved enclosure includes ceilings, jambs, penetrations and a deliberate drying strategy."
+  ],
+  "bilingual_field_terms": [
+    {
+      "en": "waterproofing",
+      "es_mx": "impermeabilización"
+    },
+    {
+      "en": "waterproof membrane",
+      "es_mx": "membrana impermeabilizante"
+    },
+    {
+      "en": "sheet membrane",
+      "es_mx": "membrana en rollo"
+    },
+    {
+      "en": "liquid membrane",
+      "es_mx": "membrana líquida"
+    },
+    {
+      "en": "cement backer board",
+      "es_mx": "panel de cemento"
+    },
+    {
+      "en": "subfloor",
+      "es_mx": "subpiso"
+    },
+    {
+      "en": "wood lath",
+      "es_mx": "listones de madera para enjarre"
+    },
+    {
+      "en": "plaster",
+      "es_mx": "enjarre de yeso"
+    },
+    {
+      "en": "stud",
+      "es_mx": "pie derecho"
+    },
+    {
+      "en": "floor joist",
+      "es_mx": "vigueta del entrepiso"
+    },
+    {
+      "en": "blocking",
+      "es_mx": "bloqueo entre pies derechos"
+    },
+    {
+      "en": "furring strip",
+      "es_mx": "listón de nivelación"
+    },
+    {
+      "en": "plumb",
+      "es_mx": "a plomo"
+    },
+    {
+      "en": "level datum",
+      "es_mx": "línea de nivel de referencia"
+    },
+    {
+      "en": "finished floor",
+      "es_mx": "piso terminado"
+    },
+    {
+      "en": "slope toward drain",
+      "es_mx": "pendiente hacia la coladera"
+    },
+    {
+      "en": "shower pan",
+      "es_mx": "base impermeable de la regadera"
+    },
+    {
+      "en": "preslope",
+      "es_mx": "pendiente debajo de la membrana"
+    },
+    {
+      "en": "curb",
+      "es_mx": "sardinel de la regadera"
+    },
+    {
+      "en": "threshold",
+      "es_mx": "umbral"
+    },
+    {
+      "en": "clamping ring",
+      "es_mx": "anillo de sujeción"
+    },
+    {
+      "en": "bonding flange",
+      "es_mx": "brida de adherencia"
+    },
+    {
+      "en": "weep holes",
+      "es_mx": "orificios de drenaje secundario"
+    },
+    {
+      "en": "flood test",
+      "es_mx": "prueba de inundación"
+    },
+    {
+      "en": "test plug",
+      "es_mx": "tapón de prueba"
+    },
+    {
+      "en": "waterline",
+      "es_mx": "marca del nivel del agua"
+    },
+    {
+      "en": "seam overlap",
+      "es_mx": "traslape de la junta"
+    },
+    {
+      "en": "inside corner",
+      "es_mx": "esquina interior"
+    }
+  ],
+  "generalist_tool_and_consumable_kit": {
+    "tools": [
+      "Cross-line laser/story pole, 1/16-in graduations, for drain and finish datums.",
+      "10-ft and 2-ft straightedges with 1/16-in feeler shims.",
+      "Digital slope level; reverse on same surface to detect calibration bias.",
+      "Pin moisture meter with Douglas fir species/temperature correction.",
+      "Thermohygrometer plus surface thermometer for room and substrate conditions.",
+      "Wet-film gauge covering selected coating range; clean and check each coat.",
+      "Rated drain test plug, retrieval provision and inflation gauge.",
+      "Tape, pencil, inspection mirror and raking light for seam/underside checks."
+    ],
+    "consumables_and_fasteners": [
+      "Selected ANSI A118.10 shower membrane; record lot and data-sheet revision.",
+      "Cited board example: corrosion-resistant No.8-18 x 1-1/4-in wafer-head screw, 3/8-in head; verify actual assembly engagement.",
+      "Alternative cited board nail: galvanized/stainless, 1-1/4 in long, 0.121-in shank, 3/8-in head.",
+      "2-in alkali-resistant fiberglass joint mesh; ordinary drywall mesh is unsuitable.",
+      "ANSI A118.4/A118.15 mortar where approved; sheet system mortar requirement governs.",
+      "System corners, collars and seam band; cited sheet system needs >=2-in overlap.",
+      "Closed-cell backer rod, sized per sealant maker; approximately 25% oversize only when approved.",
+      "ASTM C920 wet-area sealant of selected movement class, compatible primer and bond-breaker tape."
+    ],
+    "ppe_and_safety": [
+      "ANSI Z87.1 eye protection; appropriate splash/face protection.",
+      "Nitrile gloves/sleeves for cement and chemicals; remove wet contamination promptly.",
+      "Cal/OSHA silica controls, HEPA cleanup and required fit-tested respirator; score/snap where feasible.",
+      "Lead-safe containment; assess suspect asbestos in old plaster/adhesive before disturbance.",
+      "Rated plug restraints and exclusion zone; never stand in ejection path or exceed pressure rating."
+    ]
+  },
+  "step_by_step_field_procedures": [
+    {
+      "procedure_id": "membrane-survey",
+      "title": "Survey framing, moisture and finish datums",
+      "steps": [
+        "1. Label drain center, proposed finished floor and a durable horizontal laser benchmark. Measure from that line, not the sloping baseboard.",
+        "2. Measure plaster edges at three elevations to 1/16 in. Add actual board/membrane/mortar/tile thicknesses; separate rough and finish dimensions.",
+        "3. Inspect studs, joists and plank subfloor for rot, holes and loose edges. Resolve load paths, balloon-chase fireblocking and rated separation before board.",
+        "4. Record >=3 representative moisture readings plus the wettest suspect point, applying species/temperature corrections. Dry/repair until applicable limits pass.",
+        "5. Check horizontal/vertical/diagonal plane with straightedges; fur or patch before coating. Photograph supports, utility locations and no-fastener zones."
+      ],
+      "visual_qa_cue": "Benchmark, actual finish stack, moisture readings and concealed fire/utility details appear together in labeled photos."
+    },
+    {
+      "procedure_id": "membrane-pan-geometry",
+      "title": "Set receptor slope and drain support",
+      "steps": [
+        "1. Measure inside width/length and drain coordinates to 1/16 in. Reject out-of-footprint drain locations before running the calculator.",
+        "2. Calculate farthest and shortest runs independently. At 1/4-in/ft target, rise=run_in/48; a 36-in run needs 3/4-in rise.",
+        "3. Check shortest-side pitch and accessible entry separately. Resolve geometry and framing depth before selecting curb or curbless detail.",
+        "4. Secure drain, dry-fit flange with actual finish buildup and preserve stack support. Fully bed tray on level substrate or form the specified mortar base.",
+        "5. After required base cure, remeasure actual pitch and flange support. Remove birdbaths before membrane."
+      ],
+      "visual_qa_cue": "Marked elevations agree with continuous fall; supported flange does not move under hand pressure."
+    },
+    {
+      "procedure_id": "membrane-backer",
+      "title": "Install backing without compromising drainage or fire details",
+      "steps": [
+        "1. Dry-fit panels with supported edges. For the cited board, keep 1/4-in clearance above floor/tub/pan and design its waterproof bridge.",
+        "2. Mark supports and no-fastener zones. Select approved length for real layers and framing engagement; protect hidden utilities and liner.",
+        "3. Drive heads flush. For the cited wall board: <=8 in on center, 3/8 in from edges and 2 in from corners; repair crushed faces.",
+        "4. Embed 2-in alkali-resistant mesh in compatible joint mortar where required; flatten humps. Vacuum dust and condition substrate per membrane instructions.",
+        "5. Verify plane, supports and terminations; obtain required rough-inspection releases while pipe/fire details remain visible. Photograph before coating."
+      ],
+      "visual_qa_cue": "Flush fasteners, supported edges and smooth joints leave the drainage/tie-in path clear."
+    },
+    {
+      "procedure_id": "membrane-sheet",
+      "title": "Install sheet membrane",
+      "steps": [
+        "1. Precut sheets, corners and bands. Mark the actual overlap; cited system requires >=2 in of bonded overlap, not an air-bridged distance.",
+        "2. Mix approved mortar with measured water; slake/remix if required. Spread only what can be embedded before skinning; do not retemper setting mortar.",
+        "3. Embed from center outward. Lift a fresh edge to verify transfer, then re-bed; remove channels without scraping through the fleece.",
+        "4. Complete corners, drain flange and valve/pipe collars with the selected system details. Escutcheons are not waterproofing.",
+        "5. Photograph seams with ruler, protect membrane and wait the OEM cure before testing; extend normal 24-h instructions for verified cold-condition needs."
+      ],
+      "visual_qa_cue": "Overlap marks are covered, corners lie flat and each penetration has continuous waterproof treatment."
+    },
+    {
+      "procedure_id": "membrane-liquid",
+      "title": "Control liquid film thickness and cure",
+      "steps": [
+        "1. Write the current application-specific coat count, spread rate, wet-film range and flood-cure criteria on the work card; reject calculator default mils.",
+        "2. Reinforce seams/penetrations as required and fill voids before field coats. Thick blobs over fasteners can remain wet beneath a dry skin.",
+        "3. Apply first coat; immediately gauge representative corners/high points and repair gauge marks wet. Compare covered area with measured material use.",
+        "4. For the cited liquid at 80 sq ft/gallon per coat, 40 sq ft needs 0.5 gallon/coat before waste. Recoat only after readiness; repeat gauges and obey maximum wet mils.",
+        "5. Log temperature/RH. Raking-light inspect pinholes, blisters and soft areas; repair per OEM and complete new cure before the full water test."
+      ],
+      "visual_qa_cue": "Film gauges and material-use records agree; no pinholes, thin ridges or wet pockets remain."
+    },
+    {
+      "procedure_id": "membrane-flood",
+      "title": "Flood-test the receptor",
+      "steps": [
+        "1. Confirm cure, approved test depth/hold and structural water load: about 8.34 lb/US gallon. Establish safe overflow level and protect occupied space below.",
+        "2. Fit rated plug below the tested drain/liner interface. Check plug alone at drain-body level first; stay out of its ejection path.",
+        "3. Fill gently to approved depth, using temporary curbless dam if needed. Mark waterline at fixed ruler; record time/photo and an evaporation-control vessel.",
+        "4. Hold for required inspection/OEM duration and specified 24-h craft observation. Recheck identical underside points; never silently top off.",
+        "5. Unexplained loss/new dampness means fail: drain safely, repair and repeat cure/test. On pass, verify drainage, protect membrane and retain signed readings."
+      ],
+      "visual_qa_cue": "Start/end ruler photos, elapsed time, plug position and underside checks show no unexplained loss or dampness."
+    }
+  ],
+  "common_diy_and_generalist_mistakes": [
+    {
+      "mistake": "Cement board mistaken for waterproofing.",
+      "consequence": "Water crosses joints into framing.",
+      "master_craft_fix": "Install and test continuous membrane-to-drain assembly."
+    },
+    {
+      "mistake": "Calculator film defaults used as recipe.",
+      "consequence": "Film underperforms or remains uncured.",
+      "master_craft_fix": "Use current OEM application limits and gauge each coat."
+    },
+    {
+      "mistake": "Flat liner with pitched top mortar.",
+      "consequence": "Trapped water causes odor and dampness.",
+      "master_craft_fix": "Preslope beneath liner; preserve weeps or redesign as an approved bonded system."
+    },
+    {
+      "mistake": "Elapsed hours alone used to release fog-cooled film.",
+      "consequence": "Wet core fails under water.",
+      "master_craft_fix": "Record surface conditions and actual cure criteria; extend conditioning as required."
+    },
+    {
+      "mistake": "Caulk assumed to make a rimless tub shower-approved.",
+      "consequence": "Tub flex opens sole water barrier.",
+      "master_craft_fix": "Require documented shower-use and durable flange/tie-in approval."
+    },
+    {
+      "mistake": "Test plug above drain/liner connection.",
+      "consequence": "Test misses vulnerable joint.",
+      "master_craft_fix": "Place plug below interface and isolate plug leakage first."
+    }
+  ],
+  "inspection_pass_criteria": [
+    "Permit edition/occupancy and approved membrane-drain-backer assembly are documented; required DBI rough inspections pass before concealment.",
+    "Sound framing, subfloor and drain support; moisture readings satisfy applicable limits, and no active leaks or wet insulation are enclosed.",
+    "Required fireblocking/rated penetrations and acoustic separation are restored; generic foam/waterproof coating is not substituted for a tested firestop.",
+    "Actual floor, curb, seat and niche slopes drain inward; accessible entry and threshold requirements are checked independently of the calculator.",
+    "Board support/fasteners meet OEM instructions; membrane laps or measured coat records meet the selected application without unapproved hybrid interfaces.",
+    "All corners, collars and repairs are continuous and fully cured; no ledger/accessory fasteners puncture containment.",
+    "Flood record proves plug position, depth, elapsed hold, start/end waterline and underside checks with zero unexplained loss or new dampness.",
+    "Tub wet-use/tie-in approval, service access and flexible movement joints are preserved; dated product data, lots and concealed-condition photos accompany handoff."
+  ]
+}

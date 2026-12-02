@@ -1,0 +1,491 @@
+{
+  "schema_version": "2.0.0",
+  "pack_id": "appliances-and-roughin-gates.oem-appliance-clearances",
+  "suite_id": "appliances-and-roughin-gates",
+  "subspec_id": "oem-appliance-clearances",
+  "jurisdiction_baseline": "2025 California Title 24 + 2025 SF amendments; checked 2026-11-30. Verify permit cycle, occupancy and alteration scope. Code and listing both apply. Shop QA is not a code allowance. Source-access holds block field release.",
+  "building_archetype": "1900-1930 SF Edwardian/Victorian wood-frame flats, usually R-2; establish legal occupancy. Survey rough Douglas fir, wood lath, plaster overlays, shared cast-iron stacks and lightwells rather than assuming dimensions or capacity.",
+  "primary_sources": [
+    {
+      "authority": "2025 SFEC, Ordinance 228-25; 2025 CEC / NFPA 70-2023",
+      "section": "SFEC publisher note and Article 90; CEC 110.3(B); https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-84829",
+      "verified_rule": "SF amendments operate with CEC from 2026-01-01. CEC 110.3(B) requires installation per listing instructions. Retain exact manual, supply rating and terminal instructions; dimensional fit alone is not electrical compliance."
+    },
+    {
+      "authority": "2025 SFMC / 2025 CMC, Title 24 Part 4",
+      "section": "504.3(7), domestic cooking exhaust; https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-85367",
+      "verified_rule": "SFMC 504.3(7) requires a hood over a range, stove or cooktop, exhausted outdoors under CMC 502.2.1. Recirculation does not fulfill this local provision. Survey openings and boundaries before locating the outlet."
+    },
+    {
+      "authority": "California Energy Commission, 2025 Title 24 Part 6",
+      "section": "160.2(b)2Avi and Table 160.2-G, multifamily kitchen hoods; https://www.energy.ca.gov/sites/default/files/2025-07/CEC-400-2025-010-F_0.pdf",
+      "verified_rule": "Where applicable, Table 160.2-G requires 85 percent capture efficiency or 280 cfm for gas-range hoods serving dwellings <=1000 square feet. Electric-range rows differ. Check alteration applicability and certified installed performance."
+    },
+    {
+      "authority": "2025 SFBC, Title 24 Parts 2 and 2.5 administration",
+      "section": "101A.1 and 108A.4-108A.5.7; https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-92499",
+      "verified_rule": "Keep rough work exposed until required approval. Frame inspection follows rough trades; gypsum/lath inspection precedes taping/plaster. Photos and installer checkout do not replace DBI approval."
+    },
+    {
+      "authority": "2025 SFPC, Ordinance 226-25; 2025 CPC Part 5",
+      "section": "Publisher note; CPC 414.3, 807.3 and 1212.1 source lookup gates; https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-85773",
+      "verified_rule": "SFPC supplements CPC. Source-access hold: adopted full text of dishwasher air-gap and gas-connector requirements was not retrievable. Verify CPC 414.3, 807.3 and 1212.1 before connection; no high-loop exception is established here."
+    },
+    {
+      "authority": "2025 CMC, IAPMO official edition",
+      "section": "504.4.1, 504.4.2.1 and 504.4.2.2; https://epubs.iapmo.org/2025/CMC/",
+      "verified_rule": "Source-access hold: official contents confirm these dryer sections, but full numeric text was unavailable. Record adopted length calculation, makeup air and transition limits before concealment; do not import an IRC 35-foot allowance."
+    },
+    {
+      "authority": "2025 San Francisco Housing Code",
+      "section": "701(a), (b), (f); https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-494",
+      "verified_rule": "Rental dwellings require heating capable of 70 F at 3 feet above the floor in habitable rooms; hotels have separate provisions. A range is not permanent space heating. SFMC governs ventilation."
+    },
+    {
+      "authority": "CPSC, range stability guidance; UL 858 / ANSI Z21.1 category context",
+      "section": "Safety Alert 5007, Tips on Checking Your Range Stability; https://www.cpsc.gov/s3fs-public/pdfs/blk_media_5007tips.pdf",
+      "verified_rule": "Install the exact anti-tip device and verify engagement after moving a range. A visible empty bracket proves nothing. Follow the manufacturer check; never test by loading the open door."
+    },
+    {
+      "authority": "EPA Renovation, Repair and Painting Rule",
+      "section": "40 CFR 745.83 and 745.85; https://www.epa.gov/lead/frequent-questions-about-renovations-covered-rrp-rule",
+      "verified_rule": "Minor-repair limits are <=6 square feet per interior room or <=20 square feet exterior, with exclusions for demolition, window replacement and prohibited practices. Include appliance access cuts in the total disturbed area."
+    },
+    {
+      "authority": "Cal/OSHA Construction Safety Orders",
+      "section": "8 CCR 1532.3(c), Table 1 and (f); https://www.dir.ca.gov/Title8/1532_3.html",
+      "verified_rule": "Apply task-specific Table 1 silica controls, including indoor handheld-saw respiratory protection. Restrict dust-generating dry sweeping under subsection (f). A mask alone does not satisfy the required engineering controls."
+    },
+    {
+      "authority": "2025 CALGreen, Title 24 Part 11",
+      "section": "4.505.3, official municipal reproduction; https://www.napacounty.gov/DocumentCenter/View/36840/CalGreen-Residential-Checklist-2025",
+      "verified_rule": "Where applicable, framing must be <=19 percent moisture before enclosure; document >=3 random readings, 2-4 feet from grade-stamped ends where present. Finish wood may require a lower product-specific limit."
+    },
+    {
+      "authority": "Cal/OSHA, current lead construction standard",
+      "section": "8 CCR 1532.1(b), (c)(1), (d); https://www.dir.ca.gov/title8/1532_1.html",
+      "verified_rule": "Lead action level is 2 micrograms/m3 and general PEL 10 micrograms/m3, each 8-hour TWA; abrasive blasting has a separately stated temporary exception. Assess exposure and apply required trigger-task controls before disturbing old coatings; EPA work-area size exemptions do not waive worker protection."
+    }
+  ],
+  "field_physics_and_edwardian_traps": [
+    {
+      "trap_id": "ROUGH_FIR_CAVITY",
+      "hazard": "Rear pocket laid out from modern nominal framing misses available cavity.",
+      "physics": "A rough-sawn stud may be near a full 2 by 4 inches rather than modern 1-1/2 by 3-1/2; plaster keys and neighboring services further reduce clear space.",
+      "pro_mitigation": "Measure each bay and both stud faces; trace the complete load path before proposing a recess. Route services around framing unless an approved detail allows alteration.",
+      "tolerance": "Survey to nearest 1/16 inch; zero assumed cavity widths; no unapproved structural cuts."
+    },
+    {
+      "trap_id": "PLASTER_BUILDUP",
+      "hazard": "A range fits bare framing but jams after plaster repair.",
+      "physics": "Wood lath with three-coat lime/gypsum plaster commonly drifts from 3/4 to 1-1/8 inch or more; the two walls need not have equal build-up.",
+      "pro_mitigation": "Probe approved openings, measure each finished plane, and use the largest inward projection in the clear-width envelope; identify tile and trim separately.",
+      "tolerance": "Record each layer to 1/16 inch; the 3/4-1-1/8 inch range is a survey warning, not a design allowance."
+    },
+    {
+      "trap_id": "SLOPING_FLOOR",
+      "hazard": "Range foot travel is exhausted or dishwasher becomes trapped.",
+      "physics": "Settlement creates different floor heights at the four corners; finish flooring laid only in front of equipment creates a removal lip.",
+      "pro_mitigation": "Shoot a laser grid at all feet and the extraction path. Carry durable approved flooring or a stable equivalent elevation under the appliance, respecting manual floor requirements.",
+      "tolerance": "All feet within OEM adjustment range; zero rocking; extraction envelope clears the highest route point."
+    },
+    {
+      "trap_id": "ISLAND_TRIM_HEAT",
+      "hazard": "Wood framing overheats behind a tiled backsplash.",
+      "physics": "Tile and cement board transmit heat; noncombustible surface layers do not automatically make the concealed wood assembly acceptable for zero clearance.",
+      "pro_mitigation": "Read the range rear-trim configuration and combustible-clearance diagram. Use a listed clearance reduction assembly only where allowed; keep wood outside the required envelope.",
+      "tolerance": "Zero encroachment into listed combustible-clearance zones; no invented universal riser height."
+    },
+    {
+      "trap_id": "BALLOON_CHASE",
+      "hazard": "A new exhaust or service opening becomes a floor-to-attic smoke path.",
+      "physics": "Balloon framing and removed blocking connect vertical stud cavities to joist spaces; air follows pressure differences through those gaps.",
+      "pro_mitigation": "Map cavity continuity before placing ductwork; obtain approved fireblocking and rated penetration details distinct from ordinary air sealing.",
+      "tolerance": "Zero unprotected required compartment boundaries; annular gap and seal depth match selected system exactly."
+    },
+    {
+      "trap_id": "STACK_HUB_COLLISION",
+      "hazard": "Dishwasher or laundry drain is forced through a load-bearing bay.",
+      "physics": "Cast-iron hubs are wider than nominal pipe and rigid stack branches cannot absorb arbitrary misalignment; cutting may release supported stack weight.",
+      "pro_mitigation": "Measure hub outside diameter and support conditions; have the plumbing lead approve transitions and structural support before demolition.",
+      "tolerance": "Zero unsupported stack cuts; no bending a connector to conceal an offset outside its listing."
+    },
+    {
+      "trap_id": "ACOUSTIC_BRIDGE",
+      "hazard": "Washer or refrigerator sends impact noise into the flat below.",
+      "physics": "A spinning mass excites joists; rigid cabinet contact, pipes and straps bypass resilient floor or ceiling layers and increase flanking transmission.",
+      "pro_mitigation": "Level and lock feet, remove shipping restraints per manual, preserve specified isolation and clearance, and observe operation with a controlled load.",
+      "tolerance": "Zero chassis-to-cabinet hard contact where clearance is required; no claimed IIC from a pad alone."
+    },
+    {
+      "trap_id": "MARINE_FOG",
+      "hazard": "Cabinet shims or enclosure finishes are sealed while damp.",
+      "physics": "Cool humid air slows evaporation and raises equilibrium wood moisture; surface dryness can hide moisture below plaster or patch compound.",
+      "pro_mitigation": "Measure material moisture and room temperature/RH, honor coating cure limits, and ventilate without directing dusty air through equipment.",
+      "tolerance": "Framing enclosure <=19 percent where CALGreen applies; finish-material limit is the stricter product requirement."
+    },
+    {
+      "trap_id": "SEISMIC_SERVICE_LOOP",
+      "hazard": "Appliance movement tears out a gas or water connection.",
+      "physics": "A heavy appliance and old wood floor move differently during shaking; a tight hose transfers displacement to brittle fittings.",
+      "pro_mitigation": "Provide approved anchorage and manufacturer bend radius/service slack while protecting against kinks and pinch points; confirm gas connector remains exposed as allowed.",
+      "tolerance": "Zero tension at operating position or permitted service travel; exact connector length and radius from listing."
+    },
+    {
+      "trap_id": "SHARED_LIGHTWELL",
+      "hazard": "Dryer or hood discharge re-enters another dwelling.",
+      "physics": "Narrow lightwells produce recirculation; neighboring operable windows can lie close to the outlet even when the host kitchen window is distant.",
+      "pro_mitigation": "Survey openings, property lines, intakes and accessible discharge path; have the mechanical designer choose a compliant exterior location before drilling.",
+      "tolerance": "No termination release without dimensioned clearance schedule to every relevant opening and boundary."
+    }
+  ],
+  "diagnostic_decision_trees": [
+    {
+      "question_class": "Release an appliance cutout",
+      "required_inputs": [
+        "rating_plate_identity",
+        "manual_revision_and_url",
+        "all_minimum_and_maximum_dimensions",
+        "nine_point_finished_opening_survey"
+      ],
+      "branches": [
+        "IF exact installation manual or any required dimension is missing -> THEN HOLD; never use calculator zero defaults as evidence.",
+        "IF minimum measured finished opening is below a listed minimum, or exceeds a stated maximum -> THEN FAIL and revise geometry.",
+        "IF every manual limit is met -> THEN run calculator with a complete spec_override and review JSON status; process exit 0 alone is not PASS."
+      ],
+      "calculator_ref": "skills/appliance-install-crosscheck/scripts/appliance_clearance_crosscheck.py"
+    },
+    {
+      "question_class": "Resolve vertical datum",
+      "required_inputs": [
+        "finished_floor_build_up_in",
+        "laser_reference_elevation",
+        "cooking_surface_AFF_in",
+        "manual_hood_distance_above_cooking_surface"
+      ],
+      "branches": [
+        "IF final floor build-up is unknown -> THEN HOLD vertical rough-in marks.",
+        "IF hood clearance is stated above cooking surface -> THEN add actual cooking-surface AFF to obtain hood-bottom AFF before calculator entry.",
+        "IF marking from bare subfloor -> THEN use H_subfloor=H_AFF+t; subtract t when converting an existing subfloor mark back to AFF."
+      ],
+      "calculator_ref": "skills/appliance-install-crosscheck/scripts/appliance_clearance_crosscheck.py"
+    },
+    {
+      "question_class": "Check swing and service removal",
+      "required_inputs": [
+        "hinge_axis_location",
+        "door_thickness",
+        "required_open_angle",
+        "handle_and_casing_projections",
+        "drawer_removal_path"
+      ],
+      "branches": [
+        "IF available angle is below the manual required angle for use or drawer removal -> THEN FAIL even when front clearance passes.",
+        "IF a 90-degree opening works for access but not shelf removal -> THEN retain a separate service-angle hold.",
+        "IF plan sweep and physical template clear -> THEN enter linear front clearance into calculator and attach independent angle/hinge check; the script does not model arcs."
+      ],
+      "calculator_ref": "skills/appliance-install-crosscheck/scripts/appliance_clearance_crosscheck.py"
+    },
+    {
+      "question_class": "Authorize combustible rear construction",
+      "required_inputs": [
+        "range_trim_configuration",
+        "manual_clearance_diagram",
+        "wall_layers_and_framing",
+        "hood_listing"
+      ],
+      "branches": [
+        "IF required combustible clearance intersects wood -> THEN HOLD regardless of tile or cement-board facing.",
+        "IF an approved listed reduction system is specified -> THEN verify all layers, airspaces and fastening before treating it as compliant.",
+        "IF rear-wall condition and hood limits are documented -> THEN set the calculator noncombustible flag truthfully; never use its default as a field observation."
+      ],
+      "calculator_ref": "skills/appliance-install-crosscheck/scripts/appliance_clearance_crosscheck.py"
+    },
+    {
+      "question_class": "Route services inside installation pocket",
+      "required_inputs": [
+        "gas_valve_and_connector_envelope",
+        "plug_and_cord_bend_envelope",
+        "water_hose_radius",
+        "duct_connector_space",
+        "approved_access_location"
+      ],
+      "branches": [
+        "IF any fitting projects into chassis or foot travel -> THEN FAIL the pocket layout and relocate before finishes.",
+        "IF a shutoff or junction becomes inaccessible contrary to its requirement -> THEN HOLD even if the appliance slides home.",
+        "IF all services fit without strain -> THEN retain measured pocket diagram alongside calculator result; pocket geometry is outside script coverage."
+      ],
+      "calculator_ref": "skills/appliance-install-crosscheck/scripts/appliance_clearance_crosscheck.py"
+    }
+  ],
+  "oem_category_physics": [
+    "Freestanding ranges: bracket engagement, leg adjustment and rear flue temperature are separate checks. Level the cooking surface by the manual procedure; a flush front does not prove level. Sliding a range for cleaning can disengage the restraint, so verification repeats after every move.",
+    "Built-in ovens: cabinet support carries concentrated chassis loads at specified bearing points. Vent openings remove heat and must not be blocked by trim or insulation. A listed cabinet cutout is a three-dimensional airflow/support requirement, not a nominal face-frame opening.",
+    "Refrigerators: condenser airflow may enter at the toe grille or sides and leave above/rear. Door thickness and hinge translation can project beyond chassis width. Measure the service pull-out path with handles installed and provide accessible water isolation where required.",
+    "Dishwashers: a level tub and square opening keep racks and seals working; anchoring prevents tip when racks are extended. A countertop edge can prevent removal after floor installation. Route drain and supply through smooth protected openings without crushing hoses or trapping electrical connections.",
+    "Front-load washers: shipping bolts lock the suspended drum for transport and must be removed per instructions. Unbalanced loads excite flexible wood floors. Level all support feet and lock their nuts; soft generic foam pads can increase rocking rather than solve joist vibration.",
+    "Vented dryers: friction rises sharply with crushed duct, corrugations and elbows. Separate the permanent exhaust route from the accessible listed transition connector; plastic flex and concealed improvised transitions are not equivalent. Door free area and combustion air are separate design inputs.",
+    "Heat-pump dryers: moisture becomes condensate rather than an exterior exhaust stream. Drain routing, cabinet air volume, service filter access and ambient operating temperature still matter. A ventless label does not authorize a sealed hot closet or reuse of an unsuitable drain connection.",
+    "Range hoods: capture depends on canopy geometry, mounting height, cross-drafts and actual airflow against duct resistance. A higher hood may need a wider canopy or different certified performance. Larger fan capacity can depressurize a dwelling and affect atmospherically vented equipment."
+  ],
+  "bilingual_field_terms": [
+    {
+      "en": "finished floor",
+      "es_mx": "piso terminado"
+    },
+    {
+      "en": "bare subfloor",
+      "es_mx": "subpiso sin acabado"
+    },
+    {
+      "en": "reference datum",
+      "es_mx": "cota de referencia"
+    },
+    {
+      "en": "plumb",
+      "es_mx": "a plomo"
+    },
+    {
+      "en": "level",
+      "es_mx": "a nivel"
+    },
+    {
+      "en": "square",
+      "es_mx": "a escuadra"
+    },
+    {
+      "en": "rough opening",
+      "es_mx": "hueco de obra"
+    },
+    {
+      "en": "finished opening",
+      "es_mx": "hueco terminado"
+    },
+    {
+      "en": "rating plate",
+      "es_mx": "placa de datos"
+    },
+    {
+      "en": "installation manual",
+      "es_mx": "manual de instalación"
+    },
+    {
+      "en": "clearance",
+      "es_mx": "separación libre"
+    },
+    {
+      "en": "combustible material",
+      "es_mx": "material combustible"
+    },
+    {
+      "en": "backguard",
+      "es_mx": "protector trasero"
+    },
+    {
+      "en": "anti-tip bracket",
+      "es_mx": "soporte antivuelco"
+    },
+    {
+      "en": "leveling foot",
+      "es_mx": "pata niveladora"
+    },
+    {
+      "en": "locknut",
+      "es_mx": "contratuerca"
+    },
+    {
+      "en": "door swing",
+      "es_mx": "recorrido de apertura"
+    },
+    {
+      "en": "hinge side",
+      "es_mx": "lado de las bisagras"
+    },
+    {
+      "en": "filler strip",
+      "es_mx": "tira de relleno"
+    },
+    {
+      "en": "service access",
+      "es_mx": "acceso para mantenimiento"
+    },
+    {
+      "en": "shutoff valve",
+      "es_mx": "válvula de cierre"
+    },
+    {
+      "en": "gas connector",
+      "es_mx": "conector flexible de gas"
+    },
+    {
+      "en": "water supply hose",
+      "es_mx": "manguera de alimentación de agua"
+    },
+    {
+      "en": "drain hose",
+      "es_mx": "manguera de desagüe"
+    },
+    {
+      "en": "exhaust duct",
+      "es_mx": "ducto de extracción"
+    },
+    {
+      "en": "makeup air",
+      "es_mx": "aire de reposición"
+    },
+    {
+      "en": "backdraft damper",
+      "es_mx": "compuerta antirretorno"
+    },
+    {
+      "en": "air gap",
+      "es_mx": "separación de aire del desagüe"
+    }
+  ],
+  "generalist_tool_and_consumable_kit": {
+    "tools": [
+      "25-foot tape, 1/16-inch marks; cross-check a known 24-inch span.",
+      "Cross-line laser and target; reversal-check drift before datum transfer.",
+      "48-inch level and 6-foot straightedge for wall bow and foot rocking.",
+      "Digital caliper for finish stacks and fitting projections.",
+      "Adjustable square/angle finder and rigid door-sweep template.",
+      "Inspection mirror, flashlight and borescope for bracket and pocket checks.",
+      "Calibrated torque tool covering actual OEM values; record setting units.",
+      "Capacity-rated appliance dolly, straps and surveyed stair/threshold route."
+    ],
+    "consumables_and_fasteners": [
+      "1/8-inch and 1/4-inch noncompressible shims at approved support points; no loose foot wedges.",
+      "1/4-inch hardboard over clean protective underlay for roll-in; bridge panel edges.",
+      "2-inch low-residue tape for datum marks; test finish compatibility.",
+      "Steel protection >=1/16 inch or thinner listed equivalent, covering actual vulnerable routes.",
+      "OEM anti-tip kit: use exact diameter, length and embedment for substrate; no drywall screws.",
+      "Listed lead-free potable-water appliance connectors rated for service pressure/temperature.",
+      "ANSI Z21.24/CSA 6.10 gas connector where permitted; size diameter, length and input by listing.",
+      "UL 2158A dryer transition where applicable; do not cut or conceal contrary to listing."
+    ],
+    "ppe_and_safety": [
+      "ANSI Z87.1 eye protection for drilling and metal handling.",
+      "Cut-resistant gloves for sheet metal; avoid rotating-tool entanglement.",
+      "Protective-toe, slip-resistant footwear for appliance moves.",
+      "Hearing protection matched to exposure; maintain lifting communication.",
+      "Lead/silica containment and employer-program respiratory protection.",
+      "Responsible-trade lockout and verified isolation before connection; exit route clear."
+    ]
+  },
+  "step_by_step_field_procedures": [
+    {
+      "procedure_id": "manual_to_envelope",
+      "title": "Build the manual-to-field envelope",
+      "steps": [
+        "1. Photograph complete rating plate; retrieve the matching installation manual and variant.",
+        "2. Record manual page for every minimum/maximum cutout, vent area, combustible clearance and service condition.",
+        "3. Draw chassis, feet, handles, connectors, swing and extraction envelopes from the specified origins.",
+        "4. Resolve code/listing conflicts; populate every required numeric calculator field and source_manual.",
+        "5. Read JSON status and violations, then have installer compare the envelope with actual equipment before marking utilities."
+      ],
+      "visual_qa_cue": "Manual page references appear beside the measured opening sketch; no blank dimensions are treated as zero."
+    },
+    {
+      "procedure_id": "finished_floor_datum",
+      "title": "Transfer a stable floor datum",
+      "steps": [
+        "1. Choose a protected benchmark; measure its height above subfloor with the laser.",
+        "2. Survey each foot and extraction path to 1/16 inch; record high/low points.",
+        "3. Add approved floor build-up t at each station, including variable leveling layers.",
+        "4. Mark H_subfloor=H_AFF+t; reverse-check by subtracting t before drilling.",
+        "5. Photograph tape, benchmark and labeled AFF/subfloor marks; recheck after floor preparation and before delivery."
+      ],
+      "visual_qa_cue": "A pair of labeled AFF and subfloor elevations reconcile arithmetically; the high-point map remains legible."
+    },
+    {
+      "procedure_id": "cutout_and_swing",
+      "title": "Survey opening and prove door operation",
+      "steps": [
+        "1. Survey the final opening including all trim and finishes that remain.",
+        "2. Measure width at front/middle/rear and low/mid/high; measure all corner heights and service projections.",
+        "3. Measure diagonals/plumb; template the actual hinge, door thickness and handle.",
+        "4. Sweep through operating and service angles; prove drawer/filter removal.",
+        "5. Compare smallest free envelope against manual and calculator; dimension any filler/offset before fabrication."
+      ],
+      "visual_qa_cue": "The door template clears adjacent pulls/casing at every angle, and measured minima are circled on the survey."
+    },
+    {
+      "procedure_id": "rear_services",
+      "title": "Verify utility pocket without forcing fit",
+      "steps": [
+        "1. Tape rear-pocket boundaries from the exact manual origin on finished wall/floor.",
+        "2. Responsible trades locate valves, plugs, strain reliefs and supports within permitted zones.",
+        "3. With utilities isolated, dry-position equipment; inspect hoses/cords using mirror outside pinch points.",
+        "4. Check listed bend radii and slack throughout allowed service travel; correct chassis contact.",
+        "5. Trade installer connects using actual specified torque or turn method; record units, test, and reinspect after final slide."
+      ],
+      "visual_qa_cue": "No connector is compressed against the chassis; shutoff and service access remain usable in the operating position."
+    },
+    {
+      "procedure_id": "range_restraint",
+      "title": "Install and prove range restraint",
+      "steps": [
+        "1. Confirm support elevation/substrate and exact anti-tip kit attachment requirements.",
+        "2. Lay out bracket from manual template; locate concealed utilities before drilling.",
+        "3. Use prescribed pilot diameter/depth, anchors and fasteners; no drywall-screw substitutions.",
+        "4. Level within foot travel, lock adjustments and engage the intended leg/receiver.",
+        "5. Verify by manufacturer method and photograph engagement; repeat after later movement and retain instructions."
+      ],
+      "visual_qa_cue": "Photo shows both anchored bracket and engaged appliance part, not an empty bracket beside a rear foot."
+    },
+    {
+      "procedure_id": "commissioning_and_release",
+      "title": "Commission with cross-trade acceptance",
+      "steps": [
+        "1. Confirm required permits/inspections and trade release before energization; remove transport restraints.",
+        "2. Follow manufacturer startup sequence; inspect connections while accessible.",
+        "3. Observe operation with required test load for walking, contact, vibration and airflow obstruction.",
+        "4. Mechanical lead verifies applicable installed airflow and makeup-air/backdraft assessment.",
+        "5. Recheck level, restraint, clearances and access; archive readings/photos and release only the tested scope."
+      ],
+      "visual_qa_cue": "Completed checkout contains measured readings and bracket evidence; no PASS is based solely on power turning on."
+    }
+  ],
+  "common_diy_and_generalist_mistakes": [
+    {
+      "mistake": "Using the advertised 30-inch class as the finished cutout.",
+      "consequence": "Chassis, hinges or required side ventilation do not fit after finishes.",
+      "master_craft_fix": "Use the exact manual envelope and minimum measured finished opening, including maximum limits where specified."
+    },
+    {
+      "mistake": "Calling a tiled wood wall noncombustible.",
+      "consequence": "Heat passes through tile and board to concealed framing.",
+      "master_craft_fix": "Classify the entire assembly and observe the listed clearance to combustibles or approved reduction system."
+    },
+    {
+      "mistake": "Using a calculator PASS with incomplete specification fields.",
+      "consequence": "Missing dimensions default to zero and falsely appear satisfied.",
+      "master_craft_fix": "Reject incomplete inputs; read JSON status and separately check utilities, maximum clearances, door angles and service access."
+    },
+    {
+      "mistake": "Finishing flooring only in front of the dishwasher.",
+      "consequence": "The appliance is trapped under the counter during replacement.",
+      "master_craft_fix": "Coordinate continuous support elevation and extraction geometry before countertops and flooring are fixed."
+    },
+    {
+      "mistake": "Adding soft pads to cure all washer vibration.",
+      "consequence": "Support compliance can amplify motion and create cabinet impacts.",
+      "master_craft_fix": "Remove shipping bolts, level/lock feet, check floor stiffness and use only an approved isolation solution."
+    },
+    {
+      "mistake": "Forcing the last inch of slide-in with body weight.",
+      "consequence": "Gas connector, water hose or cord is kinked behind the appliance.",
+      "master_craft_fix": "Stop at resistance, withdraw safely and inspect the pocket; correct the obstructing service before retrying."
+    }
+  ],
+  "inspection_pass_criteria": [
+    "Exact rating-plate identity and applicable installation manual revision agree; source pages support every released cutout and utility coordinate.",
+    "Applicable permit cycle, occupancy and alteration scope are recorded; R-2 work is not assessed solely with one-family CRC shortcuts.",
+    "Finished opening meets every manual minimum and maximum at its tightest point; floor variation and final finish thickness are included.",
+    "Combustible clearance is measured to actual combustible construction; facing tile alone is not accepted as a clearance reduction.",
+    "Anti-tip anchorage and engagement are demonstrated after final appliance positioning; mounting hardware suits the actual substrate.",
+    "Electrical supply, grounding, protection and termination checks are signed by the responsible trade; a plug-in indicator is not proof of all circuit conditions.",
+    "Gas/water connections, isolation and drainage arrangement have the required trade tests and approvals; no field bypass of listing instructions.",
+    "Outdoor exhaust route, termination, duct material, allowable equivalent length and applicable airflow/capture checks have documented evidence."
+  ]
+}

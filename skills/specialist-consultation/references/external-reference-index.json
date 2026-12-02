@@ -1,0 +1,61 @@
+{
+  "references": [
+    {
+      "id": "7f2b77619cd5aaa1",
+      "source_instruction": ".agents/skills/renovation-governing-docs/references/dependency-report.json",
+      "reference_description": ".codex/skills/payroll/SKILL.md",
+      "original_reference_sha256": "ba4f9316e2f8911e62fbac3096139da38d398493dc80cace7566690568c832f6",
+      "classification": "live source or optional historical setup evidence",
+      "handling": "Parent resolves current live source IDs/revisions/audience or checks optional native setup evidence. Not bundled, loaded or authorized merely because referenced. Do not run omitted helpers."
+    },
+    {
+      "id": "75f26840084bed92",
+      "source_instruction": ".agents/skills/renovation-governing-docs/references/dependency-report.json",
+      "reference_description": ".codex/skills/magicplan-photo-review/SKILL.md",
+      "original_reference_sha256": "4aeda777bda05aa81cd9e8a4e38be599dee3f3f82c16af5dfe9141a9cfd1775e",
+      "classification": "live source or optional historical setup evidence",
+      "handling": "Parent resolves current live source IDs/revisions/audience or checks optional native setup evidence. Not bundled, loaded or authorized merely because referenced. Do not run omitted helpers."
+    },
+    {
+      "id": "21780d8d7a32c26c",
+      "source_instruction": ".agents/specialist-instructions/designer-skill-map.json",
+      "reference_description": ".agents/specialist-instructions/2026-<configured_source_id>.json",
+      "original_reference_sha256": "048bc6f4c54af1591267e8fd503a55ad53c12dc1c75af7e081beb0e92de69777",
+      "classification": "live source or optional historical setup evidence",
+      "handling": "Parent resolves current live source IDs/revisions/audience or checks optional native setup evidence. Not bundled, loaded or authorized merely because referenced. Do not run omitted helpers."
+    },
+    {
+      "id": "8d6d71e786bd2eab",
+      "source_instruction": ".agents/specialist-instructions/designer-skill-map.json",
+      "reference_description": ".agents/specialist-instructions/2026-<configured_source_id>.json",
+      "original_reference_sha256": "<configured_source_id>",
+      "classification": "live source or optional historical setup evidence",
+      "handling": "Parent resolves current live source IDs/revisions/audience or checks optional native setup evidence. Not bundled, loaded or authorized merely because referenced. Do not run omitted helpers."
+    },
+    {
+      "id": "6e99e1f2ef222557",
+      "source_instruction": ".agents/specialist-instructions/2026-<configured_source_id>.md",
+      "reference_description": "2026-<configured_source_id>.json",
+      "original_reference_sha256": "5c1f719ecb16c6d5b05e3459bd847ad08b6714c61c053165df99ed524a5a44af",
+      "classification": "live source or optional historical setup evidence",
+      "handling": "Parent resolves current live source IDs/revisions/audience or checks optional native setup evidence. Not bundled, loaded or authorized merely because referenced. Do not run omitted helpers."
+    },
+    {
+      "id": "77ec7cdb43747f08",
+      "source_instruction": ".agents/specialist-instructions/2026-<configured_source_id>.md",
+      "reference_description": "2026-<configured_source_id>.json",
+      "original_reference_sha256": "96e30f3b828864a9d44c537c444928880018256dc7fc602a73eef7f8b7630cff",
+      "classification": "live source or optional historical setup evidence",
+      "handling": "Parent resolves current live source IDs/revisions/audience or checks optional native setup evidence. Not bundled, loaded or authorized merely because referenced. Do not run omitted helpers."
+    },
+    {
+      "id": "cb7259ab1e674038",
+      "source_instruction": ".agents/specialist-instructions/2026-<configured_source_id>.md",
+      "reference_description": "2026-<configured_source_id>.json",
+      "original_reference_sha256": "<configured_source_id>",
+      "classification": "live source or optional historical setup evidence",
+      "handling": "Parent resolves current live source IDs/revisions/audience or checks optional native setup evidence. Not bundled, loaded or authorized merely because referenced. Do not run omitted helpers."
+    }
+  ],
+  "context_policy": "Project-bound references live only in the removable overlay; resolve current bindings when mounted."
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Renovation Status Rollup"
+  short_description: "Use when checking where a renovation stands, or when work is..."
+  default_prompt: "Use $renovation-status-rollup, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
+policy:
+  allow_implicit_invocation: true

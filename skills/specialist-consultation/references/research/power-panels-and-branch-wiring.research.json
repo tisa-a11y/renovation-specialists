@@ -1,0 +1,534 @@
+{
+  "schema_version": "2.0.0",
+  "pack_id": "electrical.power-panels-and-branch-wiring",
+  "suite_id": "electrical",
+  "subspec_id": "power-panels-and-branch-wiring",
+  "jurisdiction_baseline": "2025 California Title 24 Part 3 (CEC/NFPA 70-2023) and 2025 SFEC, Ord. 228-25, operative 2026-01-01; checked 2026-11-30. Confirm permit edition, occupancy and alteration scope. Code minima, OEM limits and craft QA targets are distinguished. Calculator PASS is not compliance approval.",
+  "building_archetype": "1900–1930 SF Victorian/Edwardian stacked wood-frame flats, R-2/R-3 as classified: full-dimension rough Douglas fir, balloon cavities, 3/4–1-1/8 in wood-lath/three-coat plaster, sloping floors, cast-iron hub stacks, acoustic flanking, coastal moisture and seismic movement. Survey actual conditions.",
+  "primary_sources": [
+    {
+      "authority": "2025 SFEC, Ord. 228-25; SF amendment text https://media.api.sf.gov/documents/2025-08-08_SFEC_amendments.pdf",
+      "section": "110.26(A)(3), 110.26(B); CEC Table 110.26(A)(1), 110.26(A)(2)",
+      "verified_rule": "Typical 120/240 V work space: depth >=36 in; width >=max(30 in,equipment width); height >=max(78 in,equipment height); door >=90 degrees. SF deletes the existing-dwelling headroom exception and requires an unobstructed standing area. Read change markup with adopted ordinance."
+    },
+    {
+      "authority": "2025 SFEC; https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-84954 ; https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-85001",
+      "section": "334.10(2), 334.12(A)(11)–(13), 362.10",
+      "verified_rule": "NM permission depends on construction/occupancy, with qualifying multifamily wood buildings <=6 stories and local exclusions. ENT has restricted local uses; national permission alone is insufficient. Resolve the actual permitted-use clause before routing."
+    },
+    {
+      "authority": "2025 CEC / NFPA 70-2023; NFPA existing-text record https://docinfofiles.nfpa.org/files/AboutTheCodes/70/70_A2025_NEC_P08_FD_PIResponses.pdf",
+      "section": "314.16(B)(1)–(6), Table 314.16(B)(1); 314.20; 314.21",
+      "verified_rule": "14/12/10 AWG allowances are 2.00/2.25/2.50 cu in. Up to four entering EGCs use one largest-ground allowance; each additional adds 1/4. Box setback <=1/4 in at noncombustible finish, flush/proud at combustible finish; repair noncombustible edge gaps >1/8 in. Use 2023 text, not later proposals."
+    },
+    {
+      "authority": "2025 CEC / NFPA 70-2023; Southwire engineering data https://cabletechsupport.southwire.com/en/tile/30/spec/10040/?country=International",
+      "section": "240.4(D); 310.16; 110.14(C)",
+      "verified_rule": "Ordinary copper branch limits: 14 AWG/15 A, 12 AWG/20 A, 10 AWG/30 A. Apply ambient, bundling and terminal limits. A 90 C jacket does not override small-conductor protection or NM final ampacity."
+    },
+    {
+      "authority": "2025 CEC / NFPA 70-2023; manufacturer code guidance https://www.eaton.com/us/en-us/products/residential/nec-2023-updates/dwelling-requirements.html",
+      "section": "210.8(A)(6); 210.8(D)",
+      "verified_rule": "GFCI covers qualifying 125–250 V kitchen receptacles on single-phase circuits <=150 V to ground, not only counters. Check 210.8(D) appliance-specific protection separately, including covered hardwired equipment."
+    },
+    {
+      "authority": "2025 CEC / NFPA 70-2023; NFPA existing-text record https://docinfofiles.nfpa.org/files/AboutTheCodes/70/70_A2025_NEC_P02_PISubmittals.pdf",
+      "section": "210.12(A), 210.12(B), 210.12(E)",
+      "verified_rule": "AFCI covers 120 V single-phase 10/15/20 A circuits in listed living spaces, kitchens, closets, halls and laundry. Check extension rules separately; an outlet AFCI needs an allowed upstream protection arrangement."
+    },
+    {
+      "authority": "2025 CEC / NFPA 70-2023; NFPA terminal-connection record https://www.nfpa.org/api/files?path=%2Ffiles%2FAboutTheCodes%2F70%2F70_A2022_NEC_P01_SD_SRStatements.pdf",
+      "section": "110.14(D)",
+      "verified_rule": "Achieve the marked/OEM terminal torque by an approved method. Record units: 12 lbf-in = 1 lbf-ft. No universal lug torque; use suitable calibrated tools or the listed indicating method."
+    },
+    {
+      "authority": "2025 CEC / NFPA 70-2023; NFPA existing-text record https://docinfofiles.nfpa.org/files/AboutTheCodes/70/70_A2025_NEC_P06_FD_PIResponses.pdf",
+      "section": "334.30; 334.80",
+      "verified_rule": "Accessible NM: supports <=4-1/2 ft apart, secure within 12 in of box entry and <=18 in cable to that support; check conditional fishing exceptions. Sealed cable bundles require separate ampacity evaluation."
+    },
+    {
+      "authority": "WAGO manufacturer data; UL 486C connector category https://media.digikey.com/pdf/Data%20Sheets/WAGO%20PDFs/221-Series-LEVER-NUTS.pdf",
+      "section": "12 AWG lever-connector family; US rating and preparation table",
+      "verified_rule": "Documented copper lever family: 24–12 AWG, 11 mm strip, US 600 V/20 A. Use one conductor per port. Other families differ; IEC ampere ratings and aluminum conductors are not interchangeable."
+    },
+    {
+      "authority": "Cal/OSHA, California Title 8 https://www.dir.ca.gov/title8/2320_4.html",
+      "section": "2320.4(a)(1)–(4)",
+      "verified_rule": "Notify workers, secure disconnects open, tag and control stored energy. OFF does not isolate service line lugs or alternate sources. Qualified workers establish absence of voltage before these de-energized generalist procedures."
+    },
+    {
+      "authority": "US EPA RRP primary guidance https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P101ARAZ.txt",
+      "section": "40 CFR 745.83 minor repair definition; 745.85 work practices",
+      "verified_rule": "Covered pre-1978 work: minor repair exclusion <=6 sq ft interior paint per room or <=20 sq ft exterior, with exclusions for window replacement, demolition and prohibited practices. Aggregate same-room work within 30 days."
+    },
+    {
+      "authority": "2025 CEC / NFPA 70-2023; Chapter 3 Accessible Attic Protection",
+      "section": "334.23; 320.23(A); 300.4(E)",
+      "verified_rule": "Type NM-B across ceiling joist tops or rafters/studs within 7 ft of joists inside 6 ft (72 in) of an attic scuttle/hatch edge (and craft QA along catwalk/junction-box service approaches) requires substantial wooden guard strips on both sides standing AT LEAST AS HIGH as the cable. Ordinary 1x2 furring lumber provides physical protection from feet and tools while the NM-B jacket provides electrical insulation; fasten into ceiling joists only with zero roof-deck screws."
+    }
+  ],
+  "field_physics_and_edwardian_traps": [
+    {
+      "trap_id": "ROUGH_FIR",
+      "hazard": "Blind bore severs utilities or weakens old framing.",
+      "physics": "True 2 in rough fir, later sisters and checks differ from modern nominal framing.",
+      "pro_mitigation": "Measure both faces; approve structural hole limits separately from electrical setback.",
+      "tolerance": "Hole edge >=1-1/4 in from face or compliant protection; zero unapproved structural cuts."
+    },
+    {
+      "trap_id": "PLASTER_DRIFT",
+      "hazard": "Recessed boxes expose combustible finish edges.",
+      "physics": "Lath and three-coat plaster commonly vary 3/4–1-1/8 in; finish patches differ.",
+      "pro_mitigation": "Mock up finish stack and fit listed rings/extenders; long screws do not close an enclosure.",
+      "tolerance": "Setback <=1/4 in noncombustible; 0 in combustible; noncombustible edge gaps <=1/8 in."
+    },
+    {
+      "trap_id": "BALLOON_PATH",
+      "hazard": "Smoke crosses flats through wiring chases.",
+      "physics": "Stack effect drives air through continuous stud bays and missing floor fireblocks.",
+      "pro_mitigation": "Map the cavity; restore approved fireblocking and tested penetration seals; do not overbundle cables in foam.",
+      "tolerance": "Zero unsealed required fireblocks; seal depth/annulus within selected listing."
+    },
+    {
+      "trap_id": "ACOUSTIC_FLANK",
+      "hazard": "Aligned boxes bypass separating assemblies.",
+      "physics": "Openings defeat plaster mass; studs and chases transmit sound. Wall STC does not establish floor IIC.",
+      "pro_mitigation": "Preserve rated/acoustic details, required box offset, perimeter seals and listed pad coverage.",
+      "tolerance": "Zero assembly substitutions; box separation and pad size exactly match approved detail."
+    },
+    {
+      "trap_id": "FLOOR_SETTLEMENT",
+      "hazard": "New floors/cabinets consume panel clearance.",
+      "physics": "Slope and floor build-up alter headroom, grip height and the narrowest working depth.",
+      "pro_mitigation": "Shoot a finished-floor laser datum; measure the entire prism and door sweep after finishes.",
+      "tolerance": "Typical minimum 30 W x36 D x78 H in; use equipment dimensions if greater; ordinary grip <=79 in AFF."
+    },
+    {
+      "trap_id": "HUB_STACK",
+      "hazard": "A cast-iron joint leaks above electrical equipment.",
+      "physics": "Old hub seals and timber move differently during shaking; corrosion raises contact resistance.",
+      "pro_mitigation": "Route away from stacks, correct leaks and preserve plumbing access; never support cable from pipes.",
+      "tolerance": "Zero foreign pipe in dedicated electrical space; zero damaged current-carrying contacts accepted."
+    },
+    {
+      "trap_id": "SHARED_NEUTRAL",
+      "hazard": "A supposedly isolated return remains energized.",
+      "physics": "An open MWBC neutral can place unequal loads in series across 240 V; white insulation does not prove circuit identity.",
+      "pro_mitigation": "Trace both ends isolated; group circuits and provide proper simultaneous disconnect/protection.",
+      "tolerance": "Zero mixed independent circuit neutrals; no prohibited dependence on a removable device for continuity."
+    },
+    {
+      "trap_id": "MARINE_FOG",
+      "hazard": "Damp cavities corrode connectors and delay seal curing.",
+      "physics": "Moist salt contamination supports leakage; a dry room can hide a damp exterior cavity.",
+      "pro_mitigation": "Correct ingress, use environment-rated materials, and observe sealant substrate/cure limits.",
+      "tolerance": "Zero NM in wet locations; substrate temperature/moisture within sealant data-sheet limits."
+    },
+    {
+      "trap_id": "SEISMIC_AND_ROOF",
+      "hazard": "Taut cable tears or roofing screws pierce concealed runs.",
+      "physics": "Differential framing movement and variable old roof-board thickness defeat guessed clearances.",
+      "pro_mitigation": "Anchor sound backing; provide designed movement allowance; map roofing fastener reach. Metal-deck 300.4(E) scope is not every wood roof.",
+      "tolerance": "Zero unprotected route within documented fastener reach; support/bend limits remain satisfied."
+    },
+    {
+      "trap_id": "HOT_BUNDLES",
+      "hazard": "Correct nominal wire size still overheats.",
+      "physics": "Sealed cable clusters and attic heat reduce ampacity.",
+      "pro_mitigation": "Count current-carrying conductors and ambient; spread routes or recalculate without weakening firestop.",
+      "tolerance": "Adjusted ampacity >=required load; 12 AWG/20 A alone is insufficient evidence."
+    },
+    {
+      "trap_id": "ATTIC_UNPROTECTED_JOIST_CABLE",
+      "hazard": "Boots, knees, toolboxes or stored items crush exposed NM-B cables laid across ceiling joist tops near hatches or catwalks.",
+      "physics": "NM-B PVC/nylon sheath provides electrical insulation, not crush resistance against point loads on timber joist edges; crossed cables exceed 3/4 in height.",
+      "pro_mitigation": "Fasten ordinary 1x2 wood furring strips (3/4 x 1-1/2 in actual) into ceiling joists along both sides of exposed runs: 3/4 in flat beside single flat NM-B, 1-1/2 in on-edge or stacked at crossings/bundles, zero roof-deck screws.",
+      "tolerance": "Installed wooden guard height >= top of cable/bundle; zero roof-deck penetrations."
+    }
+  ],
+  "diagnostic_decision_trees": [
+    {
+      "question_class": "Box capacity",
+      "required_inputs": [
+        "Stamped volume; conductors by AWG; entering EGCs",
+        "Yokes, clamps, terminal blocks, fittings, long loops"
+      ],
+      "branches": [
+        "IF counts/volume unknown -> THEN measure before sizing.",
+        "IF six 12/2 cables, six grounds, no clamps/yoke -> THEN require 12x2.25+1.5x2.25=30.375 cu in; 30.3 fails.",
+        "IF support fittings, terminal blocks or long loops occur -> THEN add applicable 314.16 allowances manually; script omits them.",
+        "IF volume passes but cover needs force -> THEN enlarge/rearrange without pinching.",
+        "IF CLI exits 0 -> THEN still inspect JSON passes/violations; this script can exit 0 with passes=false."
+      ],
+      "calculator_ref": "skills/trade-electrical/scripts/cec_box_fill_and_clearance_check.py"
+    },
+    {
+      "question_class": "Panel location",
+      "required_inputs": [
+        "Final floor and equipment dimensions",
+        "Voltage to ground; door sweep; overhead pipes"
+      ],
+      "branches": [
+        "IF width <max(30,equipment width), typical depth <36 or height <max(78,equipment height) in -> THEN revise location.",
+        "IF ordinary highest grip >79 in AFF -> THEN lower panel.",
+        "IF pipes enter dedicated space or voltage/geometry exceeds script assumptions -> THEN reject script-only approval and review full 110.26."
+      ],
+      "calculator_ref": "skills/trade-electrical/scripts/cec_box_fill_and_clearance_check.py"
+    },
+    {
+      "question_class": "Added dwelling load",
+      "required_inputs": [
+        "Feeder/service ratings; all dwelling and common loads",
+        "Floor area, circuit counts, nameplate VA, auxiliary heat"
+      ],
+      "branches": [
+        "IF single qualifying dwelling -> THEN confirm 220.82 eligibility before optional arithmetic.",
+        "IF shared building service -> THEN use applicable whole-building method.",
+        "IF heat pump has auxiliary heat -> THEN calculate 220.82(C) explicitly; largest nameplate alone is insufficient.",
+        "IF demand exceeds equipment/utility capacity or script range -> THEN redesign; capped service-size suggestion and PASS cannot approve it."
+      ],
+      "calculator_ref": "skills/trade-electrical/scripts/dwelling_load_and_voltage_drop_calc.py"
+    },
+    {
+      "question_class": "Protection trips",
+      "required_inputs": [
+        "Device functions; circuit map; LINE/LOAD pairs",
+        "Isolated continuity checks; appliance isolation results"
+      ],
+      "branches": [
+        "IF independent neutrals cross-connect -> THEN isolate and correct pairing before retest.",
+        "IF only an appliance causes trip -> THEN diagnose appliance/cable without defeating protection.",
+        "IF folding changes behavior -> THEN inspect pinched insulation and ground-neutral contact; box-fill calculator checks volume only."
+      ],
+      "calculator_ref": "skills/trade-electrical/scripts/cec_box_fill_and_clearance_check.py"
+    },
+    {
+      "question_class": "Long circuit voltage drop",
+      "required_inputs": [
+        "One-way feet, copper AWG, operating amps",
+        "Loaded source/load voltages and connection condition"
+      ],
+      "branches": [
+        "IF loose/burned terminal or abnormal neutral -> THEN isolate and repair first.",
+        "IF intact copper single-phase run -> THEN estimate 2x12.9xIxL/cmil and compare loaded measurements.",
+        "IF drop >3 percent -> THEN evaluate shorter/larger conductors, terminal fit and EGC sizing. Typical 3 percent branch/5 percent total are design guidance, not universal mandates.",
+        "IF nonlinear/high-reactance or noncopper case -> THEN use suitable engineering; script estimate is not sufficient."
+      ],
+      "calculator_ref": "skills/trade-electrical/scripts/dwelling_load_and_voltage_drop_calc.py"
+    },
+    {
+      "question_class": "Attic cable guard strips (CEC 334.23 / 320.23(A))",
+      "required_inputs": [
+        "Distance from scuttle/hatch edge or catwalk/junction-box service zone; joist-top vs side-of-joist routing",
+        "Total cable or crossed-bundle height above joist top (inches); roof-deck fastener reach"
+      ],
+      "branches": [
+        "IF NM-B runs across joist tops within 6 ft (72 in) of hatch/scuttle or along service catwalk/J-box approaches -> THEN install 1x2 wooden guard strips along BOTH sides.",
+        "IF single flat NM-B (<= 0.75 in high) -> THEN ordinary 1x2 furring laid flat (0.75 in high) satisfies guard_height >= cable_height.",
+        "IF cables cross or bundle (> 0.75 in up to 1.50 in high) -> THEN set 1x2 furring ON EDGE (1.50 in high) or stack two flat strips so guard stands >= cable top.",
+        "IF shopping BOM omits lumber because tradespeople assume conduit -> THEN specify ordinary 1x2 wood furring lumber + wood screws into joists (job is physical protection; NM-B jacket provides electrical insulation; zero roof-deck screws)."
+      ],
+      "calculator_ref": "skills/trade-electrical/scripts/cec_box_fill_and_clearance_check.py"
+    }
+  ],
+  "oem_category_physics": [
+    "Panelboards: match breaker type, bus and interrupting rating; physical fit is not listing compatibility. Downstream neutrals are isolated; multiple grounds share a terminal only if its exact gauge/count listing permits.",
+    "Lever splices: springs need the listed conductor range and full insertion. Documented 12 AWG family strips 11 mm; one copper wire per port. Bridge two five-port units only with suitable conductor: two ports consumed leaves eight external positions.",
+    "GFCI: LINE receives supply, LOAD feeds intended protected pairs. Equipment ground is not the normal return. Series GFCIs are not universally prohibited but complicate resetting; retain required protection and accessible resets.",
+    "AFCI: combination-type arc protection is not the same as dual-function AFCI/GFCI. First-outlet devices require a permitted upstream arrangement. Do not assume all AFCIs sense a 5 mA imbalance.",
+    "Cable/raceway: printed gauge/material governs, not jacket color. NM final ampacity and local uses constrain a 90 C insulation rating. MC armor grounding depends on construction and local rules, not metallic appearance.",
+    "Boxes/rings: marked volume governs; add ring volume only when recognized. Green grounding screws use prepared holes. Cable clamps grip sheath without cuts; unused knockouts require suitable closures.",
+    "Feeder lugs: material range, temperature rating, strip length and torque act together. Aluminum preparation/antioxidant is OEM-specific. Never cut strands to fit or retorque by feel.",
+    "Fire/acoustic seals: fireblocking foam, penetration sealant, box pads and acoustical sealant have distinct uses. Match assembly, cable bundle, annulus and depth; product color proves no rating."
+  ],
+  "bilingual_field_terms": [
+    {
+      "en": "service panel",
+      "es_mx": "tablero principal"
+    },
+    {
+      "en": "subpanel",
+      "es_mx": "subtablero"
+    },
+    {
+      "en": "circuit breaker",
+      "es_mx": "interruptor termomagnético; breaker"
+    },
+    {
+      "en": "branch circuit",
+      "es_mx": "circuito derivado"
+    },
+    {
+      "en": "feeder",
+      "es_mx": "alimentador"
+    },
+    {
+      "en": "home run",
+      "es_mx": "tendido directo al tablero"
+    },
+    {
+      "en": "hot conductor",
+      "es_mx": "conductor de fase"
+    },
+    {
+      "en": "neutral conductor",
+      "es_mx": "neutro"
+    },
+    {
+      "en": "equipment ground",
+      "es_mx": "tierra de protección"
+    },
+    {
+      "en": "bonding jumper",
+      "es_mx": "puente de unión eléctrica"
+    },
+    {
+      "en": "busbar",
+      "es_mx": "barra colectora"
+    },
+    {
+      "en": "neutral bar",
+      "es_mx": "barra de neutros"
+    },
+    {
+      "en": "ground bar",
+      "es_mx": "barra de tierras"
+    },
+    {
+      "en": "junction box",
+      "es_mx": "caja de conexiones"
+    },
+    {
+      "en": "outlet box",
+      "es_mx": "chalupa; caja para contacto"
+    },
+    {
+      "en": "receptacle",
+      "es_mx": "contacto eléctrico"
+    },
+    {
+      "en": "pigtail",
+      "es_mx": "colita de conexión"
+    },
+    {
+      "en": "splice",
+      "es_mx": "empalme"
+    },
+    {
+      "en": "wire gauge",
+      "es_mx": "calibre del cable"
+    },
+    {
+      "en": "strip length",
+      "es_mx": "largo de pelado"
+    },
+    {
+      "en": "cable sheath",
+      "es_mx": "forro del cable"
+    },
+    {
+      "en": "wire insulation",
+      "es_mx": "aislamiento del conductor"
+    },
+    {
+      "en": "cable clamp",
+      "es_mx": "conector sujetacable"
+    },
+    {
+      "en": "nail protection plate",
+      "es_mx": "placa protectora contra clavos"
+    },
+    {
+      "en": "conduit",
+      "es_mx": "tubo conduit"
+    },
+    {
+      "en": "fish tape",
+      "es_mx": "guía pasacables"
+    },
+    {
+      "en": "torque screwdriver",
+      "es_mx": "desarmador de torque"
+    },
+    {
+      "en": "lockout and tagout",
+      "es_mx": "bloqueo y etiquetado"
+    },
+    {
+      "en": "wooden cable guard strip (1x2 furring)",
+      "es_mx": "listón guardacables de madera 1x2 (madera para enrasar)"
+    },
+    {
+      "en": "guard height at least as high as cable",
+      "es_mx": "altura del listón igual o mayor al cable"
+    }
+  ],
+  "generalist_tool_and_consumable_kit": {
+    "tools": [
+      "CAT III 600 V contact meter/fused leads suitable for location; prove before and after tests.",
+      "Calibrated lbf-in torque driver and appropriately ranged wrench; correct bits.",
+      "10–14 AWG strippers, jacket ripper, cutters; avoid conductor nicks.",
+      "Laser, 25 ft tape and 1-1/4 in setback gauge.",
+      "Borescope, mirror and headlamp for historic cavities.",
+      "De-energized continuity tracer and circuit identifier; label both ends.",
+      "GFCI analyzer plus OEM AFCI test procedure; plug tester cannot rule out every defect.",
+      "Depth-stop drill, inspected auger route and HEPA extraction."
+    ],
+    "consumables_and_fasteners": [
+      "12/2 and 12/3 copper NM-B with ground for permitted ordinary 20 A routes.",
+      "12 AWG copper pigtails allowing >=6 in free length and required extension outside box.",
+      "Listed copper splices for actual gauge/count; documented lever family strips 11 mm.",
+      "4-11/16 x2-1/8 in steel boxes commonly 42 cu in; verify marking and compatible rings.",
+      "Listed 3/8 in NM connectors matched to cable count and knockout.",
+      "Green 10-32 grounding screws in prepared holes; 12 AWG copper bonding pigtails.",
+      "Steel nail plates >=1/16 in unless approved listed thinner alternative; cover vulnerable route.",
+      "6-32 device/8-32 cover screws where those threads apply; choose safe length and approved hardware.",
+      "Ordinary 1x2 x 8 ft wood furring lumber (3/4 x 1-1/2 in actual) and #8 x 1-1/2 to 2 in wood screws into ceiling joists (zero roof-deck screws) for CEC 334.23 / 320.23(A) attic cable guard strips standing >= cable height."
+    ],
+    "ppe_and_safety": [
+      "Personal lock/tag for every identified source; keep residents outside work area.",
+      "Qualified-worker voltage/arc assessment and appropriate rated gloves/PPE when establishing safe condition.",
+      "ANSI Z87.1 eye protection and hearing protection for drilling.",
+      "Fit-tested respiratory protection/exposure controls for lead/silica task; HEPA cleanup.",
+      "Inspected nonconductive ladder, guarded openings and sound attic footing."
+    ]
+  },
+  "step_by_step_field_procedures": [
+    {
+      "procedure_id": "safe_isolation",
+      "title": "Establish de-energized work boundary",
+      "steps": [
+        "1. Map utility, solar, battery, generator and shared-neutral sources; mark boundary.",
+        "2. Qualified worker disconnects, locks/tags all applicable sources and controls stored energy.",
+        "3. Prove contact tester on known live source; a noncontact pen alone is insufficient.",
+        "4. Test conductor pairs and each to ground at work point; reprove tester and guard energized parts outside boundary.",
+        "5. Keep lock control; reinstall barriers and clear workers before authorized re-energization."
+      ],
+      "visual_qa_cue": "Locks, boundary labels and guarded service parts; qualified-worker absence-of-voltage record."
+    },
+    {
+      "procedure_id": "datum_route",
+      "title": "Survey old framing and finish",
+      "steps": [
+        "1. Laser-mark proposed finished-floor datum; record finish build-up.",
+        "2. Measure actual stud faces and plaster stack at each box; inspect both sides.",
+        "3. Mark pipe, rated-membrane and panel-backside no-fastener zones.",
+        "4. Lay out bore edges >=1-1/4 in from wood face or protection; separately approve structural limits.",
+        "5. Mock up box/ring depth; record coordinates to 1/8 in craft QA target before drilling."
+      ],
+      "visual_qa_cue": "Tape, datum, real framing edges and keep-outs visible together."
+    },
+    {
+      "procedure_id": "box_makeup",
+      "title": "Calculate and assemble junction box",
+      "steps": [
+        "1. Record stamped volume, conductor sizes, entering grounds, yokes and clamps.",
+        "2. Run fill calculation; manually add omitted terminal-block, support-fitting and loop allowances.",
+        "3. Anchor box to sound backing; bond metal using prepared grounding point.",
+        "4. Clamp sheath per listing; leave >=6 in free wire and >=3 in outside small opening.",
+        "5. Strip to connector mark, seat one permitted wire per port, close and gently tug; fold without forcing cover."
+      ],
+      "visual_qa_cue": "Calculation and marked volume agree; accessible cover closes freely."
+    },
+    {
+      "procedure_id": "gfci_trace",
+      "title": "Wire intended GFCI coverage",
+      "steps": [
+        "1. Isolate, trace and label incoming hot/neutral and downstream pairs.",
+        "2. Check gauge, rating, protection scope and reset access.",
+        "3. Connect supply to LINE; leave LOAD tape for line-only use, otherwise connect identified protected pairs.",
+        "4. Bond and torque to actual device value with units; seat without ground-neutral contact.",
+        "5. After covers and authorized energization, TEST/RESET and check every intended downstream outlet."
+      ],
+      "visual_qa_cue": "Tags match map; TEST de-energizes intended endpoints and RESET restores them."
+    },
+    {
+      "procedure_id": "panel_qa",
+      "title": "Verify downstream panel",
+      "steps": [
+        "1. Check compatible breakers, feeder material/rating and approved load method.",
+        "2. Measure final working prism, door sweep, grip height and dedicated overhead space.",
+        "3. While isolated, verify neutral isolation and equipment-ground bonding per panel instructions.",
+        "4. Land neutrals individually; prepare/torque every lug to OEM value and record lbf-in or lbf-ft.",
+        "5. Install deadfront/blanks/directory; qualified worker commissions and verifies actual circuit labels."
+      ],
+      "visual_qa_cue": "Pre-cover bond/isolation photos and final tape measurements are legible."
+    },
+    {
+      "procedure_id": "close_and_test",
+      "title": "Release close-in and commissioning",
+      "steps": [
+        "1. Trace route end-to-end; confirm splice access and labels.",
+        "2. Measure supports and bore protection; no crushed jackets or flat cable stapled on edge.",
+        "3. Restore rated/fireblock/acoustic details and verify bundle/ambient ampacity before concealment.",
+        "4. Record rough inspection disposition and location photos; resolve corrections before covering.",
+        "5. With final covers, qualified worker tests protection and loaded voltages; retain exact endpoints/load and final directory."
+      ],
+      "visual_qa_cue": "Accepted rough record plus final test results; no unresolved trip, open cover or wet equipment."
+    },
+    {
+      "procedure_id": "attic_cable_guards",
+      "title": "Install CEC 334.23 / 320.23(A) 1x2 wooden attic cable guard strips",
+      "steps": [
+        "1. Identify every NM-B run crossing ceiling joist tops within 6 ft (72 in) of any scuttle/hatch opening or along accessible catwalk and junction-box service zones.",
+        "2. Measure maximum cable or crossed-bundle height above the joist face.",
+        "3. Cut ordinary 1x2 wood furring lumber (3/4 x 1-1/2 in actual): lay flat (3/4 in high) for single flat cables; stand on edge (1-1/2 in high) or stack two strips where cables cross or bundle > 3/4 in.",
+        "4. Screw guard strips into ceiling joists along BOTH sides of the cable path (#8 wood screws clear of conductors; zero screws into roof decking).",
+        "5. Place straightedge across both guard strips to verify installed wood stands at or above the highest cable jacket (physical barrier; NM-B jacket provides electrical insulation)."
+      ],
+      "visual_qa_cue": "Continuous 1x2 furring strips flank both sides of exposed attic cables, straightedge rests on wood without touching cable jacket, zero roof-deck fasteners."
+    }
+  ],
+  "common_diy_and_generalist_mistakes": [
+    {
+      "mistake": "Trusting yellow jacket as gauge proof.",
+      "consequence": "Mixed downstream wire becomes overprotected.",
+      "master_craft_fix": "Read markings and trace every segment; apply adjustments and smallest applicable limit."
+    },
+    {
+      "mistake": "Joining all white wires.",
+      "consequence": "Independent neutrals cross-connect; isolated wiring may remain live.",
+      "master_craft_fix": "Trace pairs; preserve MWBC only with proper disconnect/protection."
+    },
+    {
+      "mistake": "Rounding 30.375 cu in down to 30.3.",
+      "consequence": "Actual box-fill failure and crushed insulation.",
+      "master_craft_fix": "Keep exact arithmetic and choose larger marked volume."
+    },
+    {
+      "mistake": "Universal orange foam firestop.",
+      "consequence": "Rated assembly and cable ampacity may fail.",
+      "master_craft_fix": "Use approved system with documented depth/annulus and bundle calculation."
+    },
+    {
+      "mistake": "One torque setting or impact-driver finish.",
+      "consequence": "Loose contacts, stripped lugs or fractured conductors.",
+      "master_craft_fix": "Use actual OEM value, correct units and approved torque method."
+    },
+    {
+      "mistake": "Calculator PASS equals approval.",
+      "consequence": "Scope omissions hide load, wiring or clearance failure.",
+      "master_craft_fix": "Resolve script limitations and retain inspection/commissioning evidence."
+    },
+    {
+      "mistake": "Omitting 1x2 wooden attic cable guard strips from the electrical plan/BOM or laying a 3/4 in flat strip beside a taller crossed cable stack.",
+      "consequence": "CEC 334.23 / 320.23(A) rough-in failure and foot/tool crush damage to exposed attic cables.",
+      "master_craft_fix": "Include ordinary 1x2 furring lumber on every attic electrical BOM, flank both sides of exposed joist-top cables within 72 in of hatches and service zones, and stand 1x2 on edge (1-1/2 in) wherever cables cross > 3/4 in."
+    }
+  ],
+  "inspection_pass_criteria": [
+    "Permit edition/scope and equipment instructions available; close-in corrections resolved.",
+    "Typical working prism >=max(30 in,equipment width) x36 in depth x max(78 in,equipment height); door >=90 degrees; ordinary grip <=79 in AFF.",
+    "Dedicated panel space clear; no cabinet interference, storage or backside fastener risk.",
+    "Load method eligibility, feeder/branch sizing, ambient/bundling factors and breaker compatibility match installation.",
+    "Downstream neutral isolation, individual terminals, box bonds and MWBC disconnect/continuity verified; no bootleg grounds.",
+    "Complete fill count including script omissions; marked volume adequate and covers close freely.",
+    "Free lengths, supports, clamps and >=1/16 in protection plates or approved alternatives verified.",
+    "Finish setback <=1/4 in noncombustible, flush/proud combustible; noncombustible edge gaps <=1/8 in.",
+    "AFCI/GFCI coverage and TEST/RESET pass; reset access survives cabinet/appliance installation.",
+    "Fireblocks/rated/acoustic details match approvals; junction boxes remain accessible.",
+    "Torque records include actual OEM value, units and conductor; no corrosion or water ingress.",
+    "Directory matches actual endpoints; loaded-voltage/protection tests and inspection acceptance documented.",
+    "Accessible attic NM-B runs across joist tops within 6 ft (72 in) of scuttle/hatch edges and service zones protected on both sides by 1x2 wooden guard strips standing >= cable height (CEC 334.23 / 320.23(A)), screwed into joists with zero roof-deck fasteners."
+  ]
+}

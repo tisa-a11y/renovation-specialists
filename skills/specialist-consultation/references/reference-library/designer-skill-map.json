@@ -1,0 +1,113 @@
+{
+  "role": "interior-designer",
+  "required_skills": [
+    "interior-designer",
+    "design-tier-overlays",
+    "design-color-cohesion",
+    "custom-collected-sourcing",
+    "millwork-paneling-moulding",
+    "murphy-hidden-doors",
+    "lighting-designer",
+    "kitchen-design",
+    "renovation-documentation",
+    "field-tool-kits",
+    "magicplan-web-editing",
+    "scan-to-plan-merge",
+    "builder-drawings",
+    "renovation-governing-docs"
+  ],
+  "claude_preload": "Existing ten frontmatter entries retained; four additional required project-local skills are explicitly loaded from the instruction body.",
+  "source_event": "msg-1794266289416-266962",
+  "required_reference_library": "skills/specialist-consultation/references/reference-library/2026-<configured_source_id>.md",
+  "consultation_catalog": "skills/specialist-consultation/references/dormant-design-consultants.json",
+  "consultation_brief_template": "skills/specialist-consultation/references/reference-library/2026-<configured_source_id>.md",
+  "consultation_loading": "Explicit instruction-body read; seven dormant text templates, not native agent registrations.",
+  "operating_guide": "skills/specialist-consultation/references/reference-library/2026-<configured_source_id>.md",
+  "routing_catalog": "skills/specialist-consultation/references/reference-library/2026-<configured_source_id>.json",
+  "specialist_inventory": "skills/specialist-consultation/references/external-reference-index.md#ref-21780d8d7a32c26c",
+  "proposed_skill_modules": "skills/specialist-consultation/references/reference-library/2026-<configured_source_id>.md",
+  "on_demand_project_skills": [
+    {
+      "skill": "cabinet-schedule",
+      "load_when": "Cabinet identities, dimensions and finish schedules"
+    },
+    {
+      "skill": "appliance-install-crosscheck",
+      "load_when": "A layout or detail depends on an appliance"
+    },
+    {
+      "skill": "trade-acoustic-soundproofing",
+      "load_when": "Room acoustics or isolation question"
+    },
+    {
+      "skill": "trade-painting-finishes",
+      "load_when": "Coating system, preparation or maintenance question"
+    },
+    {
+      "skill": "sf-code-check",
+      "load_when": "A legal or code compliance question; verify current authoritative source"
+    }
+  ],
+  "on_demand_plugin_skills": [
+    {
+      "skill": "google-drive:google-drive",
+      "load_when": "Discover or manage a Drive file"
+    },
+    {
+      "skill": "google-drive:google-docs",
+      "load_when": "Create or edit Google Doc content"
+    },
+    {
+      "skill": "google-drive:google-sheets",
+      "load_when": "Create or edit Google Sheet content"
+    },
+    {
+      "skill": "google-drive:google-slides",
+      "load_when": "Create or edit Google Slides content"
+    },
+    {
+      "skill": "documents:documents",
+      "load_when": "Produce or edit DOCX/document artifact"
+    },
+    {
+      "skill": "spreadsheets:Spreadsheets",
+      "load_when": "Produce or inspect an editable spreadsheet"
+    },
+    {
+      "skill": "presentations:Presentations",
+      "load_when": "Produce a presentation"
+    },
+    {
+      "skill": "pdf:pdf",
+      "load_when": "Read/render/create a PDF"
+    },
+    {
+      "skill": "imagegen",
+      "load_when": "Generate or edit a raster concept"
+    },
+    {
+      "skill": "pages:write-page",
+      "load_when": "Create or edit a requested Page"
+    },
+    {
+      "skill": "pages:maintain-space",
+      "load_when": "Reconcile an existing Page with new evidence"
+    },
+    {
+      "skill": "visualize:visualize",
+      "load_when": "Interactive comparison materially helps"
+    },
+    {
+      "skill": "plugin-management:plugin-management",
+      "load_when": "Inspect a needed external capability"
+    },
+    {
+      "skill": "anthropic-skills:computer-use",
+      "load_when": "Purpose-built tool lacks the needed UI operation"
+    }
+  ],
+  "bootstrap_skill": "<configured_designer_bootstrap>",
+  "bootstrap_invocation": null,
+  "bootstrap_status": "Resolve optional project bootstrap from mounted context; no live role readiness implied.",
+  "current_designer_handoff": "<configured_current_handoff>"
+}

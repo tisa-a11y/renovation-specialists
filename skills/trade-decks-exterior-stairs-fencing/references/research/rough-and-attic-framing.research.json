@@ -1,0 +1,526 @@
+{
+  "schema_version": "2.0.0",
+  "pack_id": "carpentry.rough-and-attic-framing",
+  "suite_id": "carpentry",
+  "subspec_id": "rough-and-attic-framing",
+  "jurisdiction_baseline": "2025 California Title 24 + 2025 SF amendments, operative January 1, 2026; permit-specific edition controls. CBC/CEBC apartment scope is distinct from CRC. Code/OEM limits and workmanship targets are separate. Checked November 30, 2026.",
+  "building_archetype": "1900-1930 San Francisco Edwardian/Victorian wood-frame flats: rough Douglas fir, balloon cavities, wood lath and three-coat plaster commonly 3/4-1-1/8 in thick, shared services and undocumented alterations. Measure actual sections; age does not prove grade or capacity.",
+  "primary_sources": [
+    {
+      "authority": "2025 San Francisco Building Code, Ord. 231-25",
+      "section": "101A.1 and publisher adoption note; https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-91586",
+      "verified_rule": "Operative January 1, 2026: the local edition combines 2025 CBC/CRC and SF amendments. Establish occupancy, construction type and permit date; apartment framing is not automatically within CRC scope."
+    },
+    {
+      "authority": "2025 SFBC, Department of Building Inspection",
+      "section": "108A.4, 108A.5.1, 108A.5.6; https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-92499",
+      "verified_rule": "Do not conceal framing or fire-resistive joints/penetrations before approval. Frame inspection follows completed framing, fireblocking and bracing plus approved rough electrical, plumbing and heating work."
+    },
+    {
+      "authority": "2025 CBC, Title 24 Part 2; current City of Oceanside code bulletin",
+      "section": "2308.6, cutting/notching/boring; https://www.oceansidelibrary.org/home/showpublisheddocument/17765/639056362104630000",
+      "verified_rule": "The current agency bulletin identifies CBC 2308.6 as the dimensional-wood cut/bore section. Ordinary sawn-joist screening: end notch <=D/4, other notch <=D/6 outside the middle span third, bore <=D/3 with >=2 in edge wood. Publisher full text was access restricted; verify adopted text and engineering restrictions before cutting."
+    },
+    {
+      "authority": "ICC, 2024 IBC base text underlying 2025 CBC",
+      "section": "2308.6.1-.4 base text reproduced in 2025 committee document S169-25; https://www.iccsafe.org/wp-content/uploads/2025-Group-B-IBC-Structural.pdf",
+      "verified_rule": "Existing base text, not proposed revisions: bearing/exterior stud notches <=25% depth; nonbearing <=40%. Bores <=40%, with specified 60% nonbearing/doubled-stud allowances; edge >=5/8 in, not at a notched section. Lateral-system studs may require designer-controlled cuts. Proposed amendments are not adopted-law evidence."
+    },
+    {
+      "authority": "2025 CMC, Title 24 Part 4; NFPA 54 access provisions as adopted",
+      "section": "304.4-.4.4; publisher https://epubs.iapmo.org/2025/CMC/ ; current agency detail https://www.cityoflagunaniguel.org/DocumentCenter/View/26279/157---FAU-to-Attic",
+      "verified_rule": "Opening/passage >=22 by 30 in and large enough for the largest component; solid floor >=24 in wide; service platform >=30 by 30 in. Where passage height <6 ft, length <=20 ft along centerline. Provide entrance-switched light and nearby receptacle. CMC does not prescribe a universal 23/32-in deck."
+    },
+    {
+      "authority": "2025 CALGreen, Title 24 Part 11, residential mandatory measure",
+      "section": "4.505.3; https://www.napacounty.gov/DocumentCenter/View/36840/CalGreen-Residential-Checklist-2025",
+      "verified_rule": "Where applicable, wall/floor framing moisture <=19% before enclosure; probe/contact meter, at least three random readings 2-4 ft from the grade-stamped end, with documentation. Wet insulation must dry or be replaced."
+    },
+    {
+      "authority": "2025 CBC concealed-space coordination; WoodWorks technical guidance",
+      "section": "718.2.2-.3; https://www.woodworks.org/resources/concealed-spaces-in-light-frame-wood-construction-2/",
+      "verified_rule": "Fireblock wall cavities at floor/ceiling levels and <=10 ft horizontally, including vertical/horizontal interconnections. Fireblocking, draftstopping and rated-penetration firestopping are distinct. NFPA 13 and 13R concealed-space omissions are not interchangeable."
+    },
+    {
+      "authority": "APA - The Engineered Wood Association",
+      "section": "Builder Tips, Prevent Buckling with Proper Spacing, Form M300; https://www.apawood.org/builder-tips-1",
+      "verified_rule": "APA recommends 1/8-in panel edge/end installation spacing unless manufacturer instructions differ. This is a recommendation; acclimated gaps can close. It does not establish panel span capacity or a fastening schedule."
+    },
+    {
+      "authority": "Simpson Strong-Tie, connector manufacturer technical instructions",
+      "section": "Connector Holes and Specified Fastener Types; https://www.strongtie.com/products/connectors/wood-construction-connectors/technical-notes/connector-holes-fastener-types",
+      "verified_rule": "Connector capacity requires specified fastener quantity, type, diameter, length and hole pattern. Generic deck screws are not substitutes. The cited common hanger double-shear applications require >=2-1/2-in nails/screws; this is not a universal hanger rule."
+    },
+    {
+      "authority": "US EPA Renovation, Repair and Painting Rule",
+      "section": "40 CFR 745.82-.85; https://www.epa.gov/lead/renovation-repair-and-painting-program-contractors",
+      "verified_rule": "Covered paid pre-1978 paint disturbance requires RRP certification/work practices unless exempt. Minor repair limits ordinarily <=6 sq ft per interior room or <=20 sq ft exterior do not exempt window replacement, painted demolition or prohibited practices."
+    },
+    {
+      "authority": "California Division of Occupational Safety and Health",
+      "section": "8 CCR 1529(k)(1)-(2); https://www.dir.ca.gov/title8/1529.html",
+      "verified_rule": "Identify and communicate asbestos/PACM before covered work. Pre-1981 thermal-system insulation and surfacing material need the prescribed presumption or qualified rebuttal. A respirator alone does not authorize disturbance."
+    },
+    {
+      "authority": "California Division of Occupational Safety and Health",
+      "section": "8 CCR 1716.1(e), structural wood-framing openings; https://www.dir.ca.gov/title8/1716_1.html",
+      "verified_rule": "Under this structural framing safety order, guard openings or provide secured covers marked with letters >=1 in high; cover/guard temporary openings as soon as operations allow. Verify the applicable order and cover load capacity."
+    },
+    {
+      "authority": "2025 CBC, Title 24 Part 2, acoustic interfaces",
+      "section": "1206.2-.3; https://codes.iccsafe.org/content/CABC2025P1/chapter-12-interior-environment",
+      "verified_rule": "Required separating assemblies: lab STC >=50 or field NNIC >=45; lab IIC >=50 or field NISR >=45, subject to scope/exceptions. Treat penetrations to preserve ratings; blocking alone cannot establish acoustic performance."
+    }
+  ],
+  "field_physics_and_edwardian_traps": [
+    {
+      "trap_id": "ACTUAL_SECTION",
+      "hazard": "Old rough Douglas fir is mistaken for graded modern lumber.",
+      "physics": "Historic full-dimension sections differ from planed repairs; stiffness varies with depth cubed. Knots, checks and lost bearing wood can control capacity.",
+      "pro_mitigation": "Measure sound width/depth and bearing; verify load path and grade evidence. Do not treat the calculator era table as measurement.",
+      "tolerance": "Record to 1/16 in; zero cuts based on assumed dimensions."
+    },
+    {
+      "trap_id": "PLASTER_DATUM",
+      "hazard": "Hatch dimensions reference lath rather than finished plaster.",
+      "physics": "Three-coat plaster can drift from 3/4 to 1-1/8 in; jambs, stops and repairs consume finished clearance.",
+      "pro_mitigation": "Measure all corners; separate rough, finished-clear and subfloor/AFF datums. Mock up lid/gasket/hardware.",
+      "tolerance": "Proposed flush-face step <=1/16 in; required clear opening remains after stops."
+    },
+    {
+      "trap_id": "BALLOON_CHIMNEY",
+      "hazard": "Continuous balloon bays carry smoke between stories.",
+      "physics": "Studs bypass floor platforms; soffits and furring connect vertical and horizontal cavities.",
+      "pro_mitigation": "Trace each bay and install approved retained blocking at every required interconnection; photograph before insulation.",
+      "tolerance": "Floor/ceiling closures and <=10-ft horizontal intervals where required; zero bypasses."
+    },
+    {
+      "trap_id": "HUB_STACK_CUT",
+      "hazard": "Cast-iron hubs force enlarged framing cuts.",
+      "physics": "Hub diameter exceeds nominal pipe size; heavy stacks transmit load to weakened joists and existing supports.",
+      "pro_mitigation": "Measure the largest fitting and slope; reroute or design a framed opening. Support the stack before disconnecting.",
+      "tolerance": "Zero unapproved notches; approved opening must accommodate actual fitting and isolation."
+    },
+    {
+      "trap_id": "CREEP_AND_SLOPE",
+      "hazard": "Leveling a catwalk damages the occupied ceiling.",
+      "physics": "Settlement and creep create uneven supports; point shims rock and jacking can break plaster keys.",
+      "pro_mitigation": "Laser-survey supports; use designed bearing/sleepers without forced leveling. Obtain a load-transfer plan before jacking.",
+      "tolerance": "Proposed deck lippage <=1/8 in; allowable support movement is a design value."
+    },
+    {
+      "trap_id": "ACOUSTIC_BRIDGE",
+      "hazard": "New blocking bypasses acoustic isolation.",
+      "physics": "A rigid bridge into resilient channels or pipework transmits footfall through the stacked-flat assembly.",
+      "pro_mitigation": "Support the walkway from structural framing; verify screw lengths and preserve flexible/rated penetrations.",
+      "tolerance": "Zero unplanned rigid bridges; ratings require complete assembly evidence."
+    },
+    {
+      "trap_id": "FOG_WET_CLOSEIN",
+      "hazard": "Marine fog leaves wet core wood behind a dry surface.",
+      "physics": "Cool humid air slows evaporation; enclosed insulation can trap roof leaks and metal condensation.",
+      "pro_mitigation": "Use a species-corrected meter at new stock and damp bearings; repair leaks and ventilate/dehumidify.",
+      "tolerance": "Applicable CALGreen enclosure maximum 19%; stricter product/design limits govern."
+    },
+    {
+      "trap_id": "SEISMIC_PATH",
+      "hazard": "A hatch severs a seismic collector or shear boundary.",
+      "physics": "Continuous sheathing, straps and connections carry lateral forces; gravity-nonbearing does not mean nonstructural.",
+      "pro_mitigation": "Map shear lines, chords and old diagonal bracing; use a designed opening and connection schedule.",
+      "tolerance": "Zero unauthorized cuts through designated lateral-system components."
+    },
+    {
+      "trap_id": "KERF_WIDTH",
+      "hazard": "Equal halves of a 48-in sheet are called 24 in.",
+      "physics": "A 1/8-in saw kerf leaves equal strips only 23-15/16 in wide.",
+      "pro_mitigation": "Cut one true 24-in strip or revise the panel layout; account for supports and expansion joints.",
+      "tolerance": "Solid passage flooring >=24 in at every pinch point; measure to 1/16 in."
+    },
+    {
+      "trap_id": "UNRATED_DECK_LOAD",
+      "hazard": "A maintenance walkway becomes a storage floor.",
+      "physics": "Ceiling joists may not carry storage or concentrated equipment even when the plywood feels stiff.",
+      "pro_mitigation": "Verify span, bearing, dead loads and reactions; design any upgrade and mark the approved use.",
+      "tolerance": "Zero storage capacity inferred from deck thickness; load/deflection limits come from design."
+    }
+  ],
+  "diagnostic_decision_trees": [
+    {
+      "question_class": "May this sawn joist be drilled or notched?",
+      "required_inputs": [
+        "actual width/depth and soundness",
+        "clear span and support faces",
+        "cut length/depth/position",
+        "hole diameter and edge distances",
+        "member structural role"
+      ],
+      "branches": [
+        "IF engineered, damaged or lateral-system member -> THEN hold for its designed cut detail.",
+        "IF any notch intersects the middle span third -> THEN reject; checking its center alone is insufficient.",
+        "IF end notch >D/4, other notch >D/6, bore >D/3 or edge wood <2 in -> THEN reject screening.",
+        "IF geometry passes -> THEN verify design/capacity separately; hardcoded script dimensions must equal actual dimensions."
+      ],
+      "calculator_ref": "skills/trade-framing-structural/scripts/joist_notch_bore_and_catwalk_check.py"
+    },
+    {
+      "question_class": "Can a stud service bore proceed?",
+      "required_inputs": [
+        "bearing and lateral-system classification",
+        "actual stud depth",
+        "hole edge offset and diameter",
+        "doubled-stud sequence",
+        "adjacent notches and utility type"
+      ],
+      "branches": [
+        "IF bearing/lateral role is unknown -> THEN hold drilling for the designer.",
+        "IF bearing notch >25% or nonbearing notch >40% depth -> THEN reroute or design reinforcement.",
+        "IF bearing bore >40% -> THEN use only the documented 60% doubled-stud allowance, limited to two successive doubled studs.",
+        "IF edge <5/8 in or hole coincides with a notch -> THEN fail regardless of nail plates.",
+        "IF structural check passes -> THEN independently check utility protection; the script stud function lacks a CLI command."
+      ],
+      "calculator_ref": "skills/trade-framing-structural/scripts/joist_notch_bore_and_catwalk_check.py"
+    },
+    {
+      "question_class": "Does an attic appliance route fit after finishing?",
+      "required_inputs": [
+        "clear hatch after stops",
+        "largest replaceable component dimensions and turn envelope",
+        "actual centerline route length",
+        "minimum headroom along every leg",
+        "solid floor width and service platform"
+      ],
+      "branches": [
+        "IF clear opening <22 by 30 in or component cannot pass -> THEN redesign the opening/route.",
+        "IF passage headroom <72 in and centerline length >240 in -> THEN fail ordinary access screening.",
+        "IF floor width <24 in or service platform <30 by 30 in -> THEN revise layout.",
+        "IF dimensions pass -> THEN test a full-size component template through turns; script L-path/default dimensions and 50-ft branch are not independent code verification."
+      ],
+      "calculator_ref": "skills/trade-framing-structural/scripts/joist_notch_bore_and_catwalk_check.py"
+    },
+    {
+      "question_class": "Can this cavity be closed?",
+      "required_inputs": [
+        "approved framing and trade inspections",
+        "fireblocking map",
+        "rated assembly and penetration details",
+        "moisture readings",
+        "photographs before insulation"
+      ],
+      "branches": [
+        "IF framing/trade/penetration approval is absent -> THEN keep work exposed under SFBC 108A.",
+        "IF a balloon bay or soffit bypass remains -> THEN complete blocking and inspect.",
+        "IF applicable framing moisture >19% or insulation is wet -> THEN dry and remeasure.",
+        "IF all records pass -> THEN release only that inspected area; the referenced calculator does not validate fireblocking or moisture."
+      ],
+      "calculator_ref": "skills/trade-framing-structural/scripts/joist_notch_bore_and_catwalk_check.py"
+    },
+    {
+      "question_class": "Can existing joists carry a new catwalk or platform?",
+      "required_inputs": [
+        "joist dimensions/span/bearing",
+        "species/grade evidence and damage",
+        "panel span rating and support orientation",
+        "equipment mass/reactions",
+        "required live load and use classification"
+      ],
+      "branches": [
+        "IF loads, bearing or grading are unknown -> THEN obtain a structural evaluation.",
+        "IF panel ends lack support -> THEN add designed blocking or revise the module.",
+        "IF connector fasteners differ from the listing -> THEN correct before loading.",
+        "IF loads/connections are approved -> THEN install and measure; calculator sheet counts do not establish joist capacity."
+      ],
+      "calculator_ref": "skills/trade-framing-structural/scripts/joist_notch_bore_and_catwalk_check.py"
+    }
+  ],
+  "oem_category_physics": [
+    "Sawn lumber carries greatest bending stress at outer fibers. Edge notches also concentrate shear; hole diameter alone is insufficient without location, edge distance and existing-damage checks.",
+    "I-joist flanges must not be cut under generic sawn-lumber rules. Web holes follow the exact manufacturer chart; LVL, PSL, trusses and glulam require their own approved alteration details.",
+    "Structural panels are directional. Install their strength axis across designed supports and provide specified support at cut edges; thickness alone cannot replace span rating or edge restraint.",
+    "Joist hangers use tested hole/fastener patterns. Seat the member fully and use corrosion-compatible specified nails/screws; a convenient drywall screw is not a structural substitute.",
+    "Raised sleepers preserve insulation depth but increase overturning leverage and concentrated reactions. Design their anchorage and bearing; a tall strip on one joist can roll.",
+    "Hatch rough-opening, finished-clear and lid sizes differ. Stops, hinges and lifting hardware occupy space; a component must also rotate through the full removal route.",
+    "Fireblocking sealant color does not prove listing. Substrate, gap width, installed depth and retention govern; fireblocking and rated through-penetration systems are different products/details.",
+    "Vibration isolation must retain seismic restraint. Soft pads can creep and shift equipment; coordinate restrained isolators, service clearances and flexible utility connections."
+  ],
+  "bilingual_field_terms": [
+    {
+      "en": "ceiling joist",
+      "es_mx": "vigueta del cielo raso"
+    },
+    {
+      "en": "floor joist",
+      "es_mx": "vigueta del entrepiso"
+    },
+    {
+      "en": "rafter",
+      "es_mx": "cabio del techo"
+    },
+    {
+      "en": "ridge board",
+      "es_mx": "tabla de cumbrera"
+    },
+    {
+      "en": "ridge beam",
+      "es_mx": "viga de cumbrera"
+    },
+    {
+      "en": "wall stud",
+      "es_mx": "poste de madera del muro"
+    },
+    {
+      "en": "king stud",
+      "es_mx": "poste completo junto al vano"
+    },
+    {
+      "en": "jack stud",
+      "es_mx": "poste de apoyo del dintel"
+    },
+    {
+      "en": "header",
+      "es_mx": "dintel"
+    },
+    {
+      "en": "trimmer joist",
+      "es_mx": "vigueta de borde del hueco"
+    },
+    {
+      "en": "blocking",
+      "es_mx": "bloqueo entre postes o viguetas"
+    },
+    {
+      "en": "fireblocking",
+      "es_mx": "bloqueo cortafuego"
+    },
+    {
+      "en": "draftstop",
+      "es_mx": "barrera contra corrientes de aire en cavidades"
+    },
+    {
+      "en": "bearing wall",
+      "es_mx": "muro de carga"
+    },
+    {
+      "en": "nonbearing partition",
+      "es_mx": "muro divisorio sin carga"
+    },
+    {
+      "en": "load path",
+      "es_mx": "trayectoria de las cargas"
+    },
+    {
+      "en": "rough opening",
+      "es_mx": "vano en obra negra"
+    },
+    {
+      "en": "clear opening",
+      "es_mx": "paso libre"
+    },
+    {
+      "en": "attic hatch",
+      "es_mx": "registro de acceso al ático"
+    },
+    {
+      "en": "catwalk",
+      "es_mx": "pasarela de servicio"
+    },
+    {
+      "en": "service platform",
+      "es_mx": "plataforma de servicio"
+    },
+    {
+      "en": "plumb",
+      "es_mx": "a plomo"
+    },
+    {
+      "en": "level",
+      "es_mx": "a nivel"
+    },
+    {
+      "en": "out of square",
+      "es_mx": "fuera de escuadra"
+    },
+    {
+      "en": "end bearing",
+      "es_mx": "apoyo en el extremo"
+    },
+    {
+      "en": "notch",
+      "es_mx": "muesca"
+    },
+    {
+      "en": "bored hole",
+      "es_mx": "barreno"
+    },
+    {
+      "en": "nail plate",
+      "es_mx": "placa protectora contra clavos"
+    },
+    {
+      "en": "joist hanger",
+      "es_mx": "soporte metálico para vigueta"
+    },
+    {
+      "en": "shear wall",
+      "es_mx": "muro de cortante"
+    },
+    {
+      "en": "wood lath",
+      "es_mx": "listón de madera para yeso"
+    },
+    {
+      "en": "subfloor",
+      "es_mx": "subpiso"
+    }
+  ],
+  "generalist_tool_and_consumable_kit": {
+    "tools": [
+      "Checked cross-line laser and tripod for one stable benchmark.",
+      "25-ft tape with 1/16-in marks and folding rule for clear openings.",
+      "Caliper/depth gauge for actual lumber and panel thickness.",
+      "6-ft/2-ft levels and framing square for plumb and diagonals.",
+      "Species-corrected pin moisture meter for new stock and damp ends.",
+      "Borescope and inspection light; isolate utilities before access holes.",
+      "Drill with depth stop, sharp augers and clutch.",
+      "Guided circular saw with measured kerf and approved HEPA dust controls.",
+      "Connector nailer/driver with the specified bits and seating control."
+    ],
+    "consumables_and_fasteners": [
+      "16d common nails: 3-1/2 in x 0.162 in, only where scheduled.",
+      "10d common nails: 3 in x 0.148 in; not interchangeable with box/short hanger nails.",
+      "8d common nails: 2-1/2 in x 0.131 in for specifically scheduled connections.",
+      "Listed connector screws, specified diameter and 1-1/2 or 2-1/2 in length as the selected connector permits.",
+      "23/32-in performance-category structural panels with design-compatible span rating and orientation.",
+      "Nominal 2-in sound lumber for approved solid fireblocks; secure edges and seal permitted gaps.",
+      "1/2-in gypsum for approved fireblocking locations with supported joints.",
+      "Approved retained mineral fiber and correctly listed fireblocking/firestop sealant; install stated density/depth/annulus.",
+      "1/8-in panel spacers and design-approved noncompressible bearing shims."
+    ],
+    "ppe_and_safety": [
+      "ANSI Z87.1 eye protection, hearing protection and appropriate work gloves.",
+      "Exposure-assessed respiratory protection with required medical clearance/fit testing; no mask-only lead/asbestos work.",
+      "Guarded openings or secured load-rated covers and a task-specific fall/access plan.",
+      "Utility lockout/verification before cutting; a noncontact detector alone is insufficient.",
+      "HEPA cleaning, clean/dirty separation and handwashing; no dry sweeping contaminated dust.",
+      "Safe attic lighting, temperature/ventilation monitoring and assisted heavy lifts."
+    ]
+  },
+  "step_by_step_field_procedures": [
+    {
+      "procedure_id": "framing-survey",
+      "title": "Survey actual framing and establish datums",
+      "steps": [
+        "1. Review permitted work and mark bearing/shear lines and no-cut boundaries.",
+        "2. Laser one stable benchmark; record height from subfloor and planned finish-floor buildup separately.",
+        "3. Measure width/depth, span between support faces, spacing, bearing and existing cuts to 1/16 in.",
+        "4. Map utilities, stack supports, chimney clearances and plaster thickness before demolition.",
+        "5. Photograph labeled members with a ruler; resolve damage/unknown loads before release."
+      ],
+      "visual_qa_cue": "Survey drawing, laser benchmark and member photographs agree; no generic era dimensions appear as field measurements."
+    },
+    {
+      "procedure_id": "framing-cut-gate",
+      "title": "Lay out an approved joist bore without boundary drift",
+      "steps": [
+        "1. Confirm sawn member and drawing authorization; engineered/lateral members follow their specific detail.",
+        "2. Mark support faces, span thirds and the full hole circle, including all nearby cuts.",
+        "3. Compute D/3 and remaining top/bottom wood; verify applicable separation before selecting the bit.",
+        "4. Run the catalog script only if its dimensions match; independently check omitted inputs.",
+        "5. Set depth stop, back the exit face where accessible, drill square and inspect both faces for splits or conflicts."
+      ],
+      "visual_qa_cue": "Both faces show the intended round bore, a legible edge-distance measurement and no additional saw-cut or splitting."
+    },
+    {
+      "procedure_id": "framing-hatch",
+      "title": "Prepare a framed hatch using an approved load-transfer detail",
+      "steps": [
+        "1. Measure finished clear aperture and component template; add jamb/stop/hardware allowances for rough size.",
+        "2. Confirm joist direction/load; install designed temporary support before releasing any bearing member.",
+        "3. Mark opening and both diagonals; measure adjacent plaster buildup to set lid plane.",
+        "4. Install specified headers, trimmers and hangers with the exact fastener pattern.",
+        "5. After inspection/support release, dry-fit lid and pass the component template through all turns."
+      ],
+      "visual_qa_cue": "Connection heads, full seats and supporting members remain visible; the tape measures the clear aperture after stops."
+    },
+    {
+      "procedure_id": "framing-catwalk",
+      "title": "Set out and fasten a service catwalk",
+      "steps": [
+        "1. Tape the real route centerline, including turns; record each headroom and width restriction.",
+        "2. Confirm approved joist loads and sleeper layout; map utilities beneath every fastener.",
+        "3. Cut strips >=24 in actual width, allowing kerf; orient strength axis and support panel ends.",
+        "4. Install scheduled blocking/fasteners and manufacturer gaps, using APA 1/8-in recommendation where applicable.",
+        "5. Measure >=30 by 30 in level service platform and verify safe path, lighting and removal route."
+      ],
+      "visual_qa_cue": "A continuous supported 24-in minimum floor reaches a measured service platform; no narrow strip, unsupported seam or buried cable is visible."
+    },
+    {
+      "procedure_id": "framing-fireblocking",
+      "title": "Close balloon-frame draft paths before insulation",
+      "steps": [
+        "1. Map floor, ceiling, soffit and chase interconnections with cavities exposed.",
+        "2. Choose the approved fireblocking detail; use a rated penetration system where required.",
+        "3. Fit solid blocks without forcing old framing; mechanically retain permitted fiber material.",
+        "4. Seal approved gaps to stated depth while preserving chimney/vent clearances.",
+        "5. Photograph both faces and obtain required inspection before insulation or finishes hide the work."
+      ],
+      "visual_qa_cue": "No daylight or bypass is visible around a completed block; material labels and penetration-system dimensions are available."
+    },
+    {
+      "procedure_id": "framing-closein",
+      "title": "Verify dryness, connections and the inspection release",
+      "steps": [
+        "1. Check scheduled fastener type/count, full bearing and connector condition before close-in.",
+        "2. Document applicable meter readings, including >=3 random readings and suspect damp locations.",
+        "3. Measure hatch/path after stops/gaskets and verify equipment service clearances.",
+        "4. Collect rough-trade/framing/penetration approvals; leave unresolved areas exposed.",
+        "5. Hand off the no-fastener map and finish datum; secure opening covers and maintain access."
+      ],
+      "visual_qa_cue": "Dryness readings, approvals and dimension photos identify the same area; protected openings and no-fastener zones remain obvious."
+    }
+  ],
+  "common_diy_and_generalist_mistakes": [
+    {
+      "mistake": "Using the nominal size or a canned historical lumber table as the actual section",
+      "consequence": "Hole limits or deck stiffness are overstated, especially at a smaller sister or decayed bearing.",
+      "master_craft_fix": "Measure sound section and loads; use the calculator only when its assumptions match, then obtain the required design release."
+    },
+    {
+      "mistake": "Treating an electrical nail plate as structural reinforcement",
+      "consequence": "The wiring may be shielded while the remaining stud or joist is still inadequate.",
+      "master_craft_fix": "Check structural cut limits and electrical penetration protection independently; reroute or install an approved structural repair."
+    },
+    {
+      "mistake": "Building the deck first and discovering equipment cannot turn through the hatch",
+      "consequence": "A maintenance route works for a person but replacement requires demolition.",
+      "master_craft_fix": "Pass a full-size component template through finished openings and turns before framing is locked."
+    },
+    {
+      "mistake": "Fastening a hanger with drywall screws or only convenient holes",
+      "consequence": "Brittle fasteners and incomplete patterns cannot deliver published load capacity.",
+      "master_craft_fix": "Use the exact listed fasteners and required hole pattern; expose and correct before loading."
+    },
+    {
+      "mistake": "Adding attic storage because a plywood walkway feels stiff",
+      "consequence": "Ceiling framing can be overloaded even though the panel itself does not visibly bend.",
+      "master_craft_fix": "Verify the structural loading and mark the intended use; redesign before increasing load or deck area."
+    },
+    {
+      "mistake": "Filling every cavity opening with ordinary expanding foam",
+      "consequence": "Unlisted foam may burn or fall out, and chimney clearances can be defeated.",
+      "master_craft_fix": "Separate air sealing, fireblocking and rated firestopping; use the exact approved assembly and clearance detail."
+    }
+  ],
+  "inspection_pass_criteria": [
+    "Permit, occupancy and structural details match work; no unreviewed gravity/lateral changes.",
+    "Actual member sections, span/bearing and cuts meet adopted limits or approved engineering.",
+    "Headers, hangers and straps have full seating and the complete scheduled fastener pattern.",
+    "Balloon bays/soffits have approved fireblocking; rated penetrations use their separate systems.",
+    "Clear hatch >=22 by 30 in and largest component passes finished stops and route turns.",
+    "Applicable low-headroom path <=20 ft centerline; solid floor >=24 in and service platform >=30 by 30 in.",
+    "Catwalk loads, panel span/orientation, edge support and connections are established; no inferred storage allowance.",
+    "Applicable moisture <=19%, required readings recorded, wet insulation/leaks resolved.",
+    "Rough-trade, framing and penetration approvals precede concealment under SFBC 108A.",
+    "Chimney clearances, protected utilities, acoustic isolation and accessible junctions remain intact.",
+    "Guarding, light and safe access remain; next trade has the utility/no-fastener map."
+  ]
+}

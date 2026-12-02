@@ -1,0 +1,13 @@
+{
+  "name": "renovation-specialists-marketplace",
+  "plugins": [
+    {
+      "name": "renovation-specialists",
+      "source": {
+        "source": "local",
+        "path": "."
+      },
+      "description": "8 residential renovation trade suites, 22 subspecializations, 74 preloaded craft/code/PM skills, 22 v2.0.0 research packs, 69 specialist agent profiles, and deterministic Python stdlib calculators."
+    }
+  ]
+}

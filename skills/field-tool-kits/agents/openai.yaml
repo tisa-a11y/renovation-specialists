@@ -1,0 +1,6 @@
+interface:
+  display_name: "Field Tool Kits"
+  short_description: "Field-tool reference for every role on an SF gut renovation..."
+  default_prompt: "Use $field-tool-kits, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
+policy:
+  allow_implicit_invocation: true

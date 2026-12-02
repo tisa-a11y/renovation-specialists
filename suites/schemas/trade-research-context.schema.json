@@ -1,0 +1,255 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-plugins.org/schemas/renovation/trade-research-context.schema.json",
+  "title": "TradeResearchContext",
+  "version": "2.0.0",
+  "description": "Structured primary-source code, physics, Edwardian building traps, diagnostic decision trees, and bilingual field QC context feeding a Specialist Subspecialization.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "pack_id",
+    "suite_id",
+    "subspec_id",
+    "jurisdiction_baseline",
+    "building_archetype",
+    "primary_sources",
+    "field_physics_and_edwardian_traps",
+    "diagnostic_decision_trees",
+    "oem_category_physics",
+    "bilingual_field_terms",
+    "generalist_tool_and_consumable_kit",
+    "step_by_step_field_procedures",
+    "common_diy_and_generalist_mistakes",
+    "inspection_pass_criteria"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": [
+        "1.1.0",
+        "2.0.0"
+      ]
+    },
+    "pack_id": {
+      "type": "string"
+    },
+    "suite_id": {
+      "type": "string"
+    },
+    "subspec_id": {
+      "type": "string"
+    },
+    "jurisdiction_baseline": {
+      "type": "string"
+    },
+    "building_archetype": {
+      "type": "string"
+    },
+    "primary_sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "authority",
+          "section",
+          "verified_rule"
+        ],
+        "properties": {
+          "authority": {
+            "type": "string"
+          },
+          "section": {
+            "type": "string"
+          },
+          "verified_rule": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "field_physics_and_edwardian_traps": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "trap_id",
+          "hazard",
+          "physics",
+          "pro_mitigation",
+          "tolerance"
+        ],
+        "properties": {
+          "trap_id": {
+            "type": "string"
+          },
+          "hazard": {
+            "type": "string"
+          },
+          "physics": {
+            "type": "string"
+          },
+          "pro_mitigation": {
+            "type": "string"
+          },
+          "tolerance": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "diagnostic_decision_trees": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "question_class",
+          "required_inputs",
+          "branches",
+          "calculator_ref"
+        ],
+        "properties": {
+          "question_class": {
+            "type": "string"
+          },
+          "required_inputs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "branches": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "calculator_ref": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "oem_category_physics": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "bilingual_field_terms": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "en",
+          "es_mx"
+        ],
+        "properties": {
+          "en": {
+            "type": "string"
+          },
+          "es_mx": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "generalist_tool_and_consumable_kit": {
+      "type": "object",
+      "required": [
+        "tools",
+        "consumables_and_fasteners",
+        "ppe_and_safety"
+      ],
+      "properties": {
+        "tools": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "string"
+          }
+        },
+        "consumables_and_fasteners": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "string"
+          }
+        },
+        "ppe_and_safety": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "step_by_step_field_procedures": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "procedure_id",
+          "title",
+          "steps",
+          "visual_qa_cue"
+        ],
+        "properties": {
+          "procedure_id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "steps": {
+            "type": "array",
+            "minItems": 3,
+            "items": {
+              "type": "string"
+            }
+          },
+          "visual_qa_cue": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "common_diy_and_generalist_mistakes": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "mistake",
+          "consequence",
+          "master_craft_fix"
+        ],
+        "properties": {
+          "mistake": {
+            "type": "string"
+          },
+          "consequence": {
+            "type": "string"
+          },
+          "master_craft_fix": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "inspection_pass_criteria": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

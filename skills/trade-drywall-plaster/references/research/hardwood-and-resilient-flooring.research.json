@@ -1,0 +1,489 @@
+{
+  "schema_version": "2.0.0",
+  "pack_id": "walls-floors-and-finishes.hardwood-and-resilient-flooring",
+  "suite_id": "walls-floors-and-finishes",
+  "subspec_id": "hardwood-and-resilient-flooring",
+  "jurisdiction_baseline": "2025 California Title 24 with 2025 San Francisco amendments; operative January 1, 2026. Research checked November 30, 2026. Establish permit vesting, R-2/CBC versus applicable CRC scope, existing-building repair requirements and accessibility scope before work. Product instructions and accepted assemblies govern material-specific limits; recommended workmanship targets are identified below.",
+  "building_archetype": "1900-1930 SF Victorian/Edwardian stacked flats: rough full-dimension Douglas fir joists, plank subfloors, repeatedly sanded fir finish floors, balloon cavities, cast-iron hub stacks and wood-lath/three-coat plaster commonly varying 3/4-1-1/8 in. Coastal fog, out-of-level settlement, seismic movement and inter-dwelling IIC/STC flanking affect every flooring decision.",
+  "primary_sources": [
+    {
+      "authority": "2025 California Building Code, Title 24 Part 2; ICC indexed adopted text",
+      "section": "1206.2-1206.3; https://codes.iccsafe.org/content/CABC2025P1/chapter-12-interior-environment",
+      "verified_rule": "Applicable separations: lab STC >=50 or field NNIC >=45; impact IIC >=50 or field NISR >=45, using ASTM E90/E336 and E492/E1007 respectively. Check nonhabitable-space exception. Mat marketing does not rate a complete wood-joist floor."
+    },
+    {
+      "authority": "2025 San Francisco Building Code, Ordinance 231-25",
+      "section": "106A.2 item 16; https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-92027",
+      "verified_rule": "Floor-covering exemption excludes bathrooms/toilet rooms and work requiring removal of existing required flooring. Check scope; structural and required fire/acoustic protection remain separate obligations."
+    },
+    {
+      "authority": "2025 California Building Code, DSA official advisory manual",
+      "section": "11B-303.2-303.4; https://www.dgs.ca.gov/-/media/Divisions/DSA/Publications/access/2025-CBC-Advisory-Manual-Triennial.pdf",
+      "verified_rule": "Where Chapter 11B applies: <=1/4-in vertical change; 1/4-1/2 in beveled <=1:2; >1/2 in requires compliant ramp. Establish 11A/11B and route scope before applying these dimensions."
+    },
+    {
+      "authority": "California HCD, 2025 CALGreen, Title 24 Part 11",
+      "section": "4.504.4 and 4.504.2.4; checklist page 11; https://www.hcd.ca.gov/sites/default/files/docs/building-standards/CALGreen/hcd-shl-625c.pdf",
+      "verified_rule": "Within applicable scope, >=80 percent of resilient-floor area must meet specified emissions criteria. Retain compliance documentation; calculate installed compliant area divided by total resilient area."
+    },
+    {
+      "authority": "ASTM International",
+      "section": "F710-22, scope and concrete preparation; https://store.astm.org/f0710-22.html",
+      "verified_rule": "F710 addresses concrete receiving resilient flooring, not every wood substrate. Test moisture/pH and check soundness/bond contaminants; limits come from the selected flooring/adhesive system."
+    },
+    {
+      "authority": "National Wood Flooring Association, official Hardwood Floors technical publication",
+      "section": "Moisture Testing Accuracy, 2019; https://hardwoodfloorsmag.com/2019/07/31/moisture-testing-accuracy/",
+      "verified_rule": "General solid-plank/strip guidance uses 2/4 percentage-point MC differences. Correct species/temperature settings; sample broadly and investigate damp outliers. It is not a universal engineered-floor test."
+    },
+    {
+      "authority": "National Wood Flooring Association, official Hardwood Floors technical publication",
+      "section": "Flattening Wood Subfloors, 2018; https://hardwoodfloorsmag.com/2018/02/02/flattening-wood-subfloors/",
+      "verified_rule": "This nail-down guidance gives 1/4 in over 10 ft or 3/16 in over 6 ft. Flatness differs from level. Check stricter current product limits and structural causes before patching."
+    },
+    {
+      "authority": "United States Environmental Protection Agency",
+      "section": "40 CFR 745 Subpart E, RRP scope; https://www.epa.gov/sites/production/files/2015-06/documents/sbcomplianceguide.pdf",
+      "verified_rule": "Covered paid pre-1978 paint disturbance requires RRP compliance. Minor-work limits: 6 sq ft per room inside,20 outside; demolition/prohibited practices do not qualify."
+    },
+    {
+      "authority": "Cal/OSHA, California Title 8",
+      "section": "1529(g)(8)(A) and (k); https://www.dir.ca.gov/title8/1529.html",
+      "verified_rule": "Presume covered old resilient floor/mastic/backing contains asbestos unless properly disproved. No sanding flooring/backing; follow trained removal, wet scraping and HEPA methods."
+    },
+    {
+      "authority": "Cal/OSHA, California Title 8",
+      "section": "1532.3(b)-(d), (f); https://www.dir.ca.gov/title8/1532_3.html",
+      "verified_rule": "Silica action level25 and PEL50 micrograms/m3 are 8-hour TWAs. Use matching Table1 controls or exposure assessment; generic vacuum attachment does not prove compliance."
+    }
+  ],
+  "field_physics_and_edwardian_traps": [
+    {
+      "trap_id": "WORN_FIR_TONGUE",
+      "hazard": "Sanding breaks the groove roof.",
+      "physics": "Repeated sanding leaves thin wood above tongues; soft earlywood cuts fastest.",
+      "pro_mitigation": "Measure exposed wear layer and inspect cracks; select minimal recoat/repair or sanding from condition.",
+      "tolerance": "Measure to 1/32 in; no universal remaining-thickness approval. Workmanship: 0 newly exposed nails or split tongues."
+    },
+    {
+      "trap_id": "PLANK_SUBFLOOR_MOVEMENT",
+      "hazard": "Resilient finish telegraphs plank joints.",
+      "physics": "Old planks change width and flex; skim patch is not a stable panel.",
+      "pro_mitigation": "Check spacing, soundness and fastening; use an approved overlay or repair design.",
+      "tolerance": "0 loose boards before overlay; final flatness meets the actual product test span/limit."
+    },
+    {
+      "trap_id": "FLAT_NOT_LEVEL",
+      "hazard": "Leveling overloads a settled floor.",
+      "physics": "Uniform slope may already be flat; deep fill adds permanent load.",
+      "pro_mitigation": "Separate elevation grid from straightedge gaps; check structure and calculate volume before filling.",
+      "tolerance": "Survey to 1/16 in; load/slope permission comes from design, not a bag calculator."
+    },
+    {
+      "trap_id": "MARINE_MOISTURE",
+      "hazard": "New planks cup or gap.",
+      "physics": "Fog and wet trades alter moisture; wetter undersides swell differently from dry faces.",
+      "pro_mitigation": "Condition to service climate; measure trends and resolve damp outliers instead of counting delivery days.",
+      "tolerance": "Product MC/RH limits govern; 2/4-point solid plank/strip guidance is screening.0 active moisture sources."
+    },
+    {
+      "trap_id": "BURIED_ASBESTOS",
+      "hazard": "Grinding exposes old adhesive hazards.",
+      "physics": "New flooring hides older resilient backing and cutback layers.",
+      "pro_mitigation": "Assess every affected layer before abrasion; use required controlled removal or approved retention.",
+      "tolerance": "0 unassessed suspect layers disturbed; clearance follows the hazard plan."
+    },
+    {
+      "trap_id": "ACOUSTIC_BRIDGE",
+      "hazard": "Impact noise bypasses the underlayment.",
+      "physics": "Trim, transitions and cabinetry can clamp resilient layers and create rigid flanking.",
+      "pro_mitigation": "Use comparable wood-joist assembly evidence and preserve perimeter isolation.",
+      "tolerance": "0 unintended bridges; use selected system gap. No mat thickness alone guarantees IIC 50."
+    },
+    {
+      "trap_id": "THRESHOLD_BUILDUP",
+      "hazard": "A transition trips users or traps equipment.",
+      "physics": "All compressed layer thicknesses accumulate, including under the removal path.",
+      "pro_mitigation": "Mock up stack at doors/appliances; check adjacent level, undercut and extraction before laying.",
+      "tolerance": "Measure buildup to 1/32 in; apply accessible 1/4-in vertical/1/2-in bevel rules only within verified scope."
+    },
+    {
+      "trap_id": "CAST_IRON_AND_JOISTS",
+      "hazard": "Repair screws strike hidden services.",
+      "physics": "Cast-iron hubs and historic wire routes may hug thin flooring; rough joists prove no safe depth.",
+      "pro_mitigation": "Inspect below, map services and calculate engagement with a depth stop.",
+      "tolerance": "0 strikes/unauthorized cuts; screw length is clamped layers plus required engagement within verified clearance."
+    },
+    {
+      "trap_id": "PLASTER_AND_BALLOON_EDGES",
+      "hazard": "Floor demolition loosens plaster or exposes draft paths.",
+      "physics": "Baseboard prying loads brittle 3/4-1-1/8-in lath/plaster; balloon bays connect stories.",
+      "pro_mitigation": "Score safely, release fasteners and inspect wall-floor cavities for barrier repair.",
+      "tolerance": "0 unsupported plaster edges or open required fireblocks; preserve acoustic/fire perimeter detail."
+    },
+    {
+      "trap_id": "SEISMIC_FLOATING_PINCH",
+      "hazard": "Click locks split at pinched openings.",
+      "physics": "Seasonal movement, solar gain and seismic drift stress rigid cores at fixed obstructions.",
+      "pro_mitigation": "Maintain OEM gaps/break joints; attach trim to walls and follow cabinet-placement rules.",
+      "tolerance": "Gap and maximum run follow actual manual; 0 unapproved fasteners through floating field."
+    }
+  ],
+  "diagnostic_decision_trees": [
+    {
+      "question_class": "Choose flattening versus structural repair",
+      "required_inputs": [
+        "floor type and installation method",
+        "6/10-ft gap map",
+        "laser elevation grid",
+        "joist/plank condition",
+        "allowable added dead load"
+      ],
+      "branches": [
+        "IF loose boards, decay or active movement -> THEN repair structure before finish prep.",
+        "IF uniformly sloped but OEM flatness passes -> THEN retain slope unless design requires level.",
+        "IF local gaps exceed product tolerance -> THEN use approved correction; script 3/16-in limit is screening only."
+      ],
+      "calculator_ref": "skills/trade-flooring/scripts/subfloor_flatness_and_coating_spread_calc.py"
+    },
+    {
+      "question_class": "Release flooring moisture and acclimation",
+      "required_inputs": [
+        "actual product/manual",
+        "species-corrected floor and subfloor readings",
+        "service temperature/RH trend",
+        "slab test if applicable"
+      ],
+      "branches": [
+        "IF wetting or damp outlier remains -> THEN hold and fix source regardless of average.",
+        "IF solid wood -> THEN apply OEM and appropriate strip/plank criteria; script 5-in width switch is not universal.",
+        "IF engineered/resilient/concrete -> THEN use specified test method; script 12-percent wood limit is not applicable by default."
+      ],
+      "calculator_ref": "skills/trade-flooring/scripts/subfloor_flatness_and_coating_spread_calc.py"
+    },
+    {
+      "question_class": "Select a safe existing-floor treatment",
+      "required_inputs": [
+        "layered hazard survey",
+        "wear layer above tongue",
+        "attachment and cracks",
+        "existing coating compatibility"
+      ],
+      "branches": [
+        "IF suspect layers unassessed -> THEN stop abrasion and determine hazards.",
+        "IF wear layer/tongue inadequate -> THEN reject heavy sanding; evaluate repair/recoat.",
+        "IF sound and compatible -> THEN approve minimal-removal sample; calculator gives no sanding authorization."
+      ],
+      "calculator_ref": "skills/trade-flooring/scripts/subfloor_flatness_and_coating_spread_calc.py"
+    },
+    {
+      "question_class": "Close the doorway and acoustic system",
+      "required_inputs": [
+        "compressed floor stack",
+        "adjacent finished elevation",
+        "door sweep and removal envelope",
+        "accessible-route scope",
+        "tested acoustic assembly"
+      ],
+      "branches": [
+        "IF transition or door clearance fails -> THEN revise stack before installation.",
+        "IF floating field or acoustic mat bridged -> THEN remove clamping before trim.",
+        "IF only mat marketing rating exists -> THEN performance unverified; obtain comparable assembly/test evidence."
+      ],
+      "calculator_ref": "skills/trade-flooring/scripts/subfloor_flatness_and_coating_spread_calc.py"
+    },
+    {
+      "question_class": "Estimate patch material and installation sequence",
+      "required_inputs": [
+        "measured fill zones/average depths",
+        "product yield in cubic feet per bag",
+        "primer and minimum thickness",
+        "cure/adhesive limits",
+        "substrate approval"
+      ],
+      "branches": [
+        "IF patch not approved over actual substrate -> THEN redesign; extra primer cannot create approval.",
+        "IF approved -> THEN volume=sum(area_sqft*depth_in/12); bags=volume/product_yield, plus documented waste.",
+        "IF script estimate differs -> THEN reject its universal area-times-inches/0.50 assumption; use product yield and check load."
+      ],
+      "calculator_ref": "skills/trade-flooring/scripts/subfloor_flatness_and_coating_spread_calc.py"
+    }
+  ],
+  "oem_category_physics": [
+    "Solid wood flooring expands predominantly across grain. Width, species, grain orientation and service humidity govern movement. Acclimation is a measured equilibrium condition, not a universal 72-hour countdown; opening packaging is product-specific.",
+    "Engineered wood has a layered core and wear veneer. Stability improves but moisture tolerance, below-grade suitability and radiant-heat approval remain product-specific. Meter interpretation must account for the composite core, not just the face species.",
+    "Floating rigid-core resilient planks rely on intact click profiles and support beneath joints. Soft additional foam can over-flex locks. Use only approved pad combinations, maintain required expansion gaps and avoid trapping the field under fixed cabinetry.",
+    "Glue-down resilient flooring follows substrate texture closely. Adhesive trowel notch, open time, working time and rolling pressure determine transfer. Lift a freshly placed sample to inspect transfer; surface stickiness alone does not prove a sound bond.",
+    "Sheet linoleum and sheet vinyl have different backing, adhesive and seam-welding requirements. Keep seams away from avoidable concentrated traffic and wet joints as the manufacturer directs; a resilient finish is not automatically a waterproof floor system.",
+    "Acoustic underlayments are parts of tested floor-ceiling systems. Results on a concrete slab cannot be assigned unchanged to rough-sawn wood joists. Compression, fastener bridges, perimeter contact and ceiling details can dominate the final impact result.",
+    "Patch and self-leveling compounds require compatible substrates, primer, water ratio, thickness and cure. Wood systems may require a specific panel overlay or reinforcement. A hard topping does not repair structural deflection; never dilute to improve flow.",
+    "Floor finishes separate dry-to-touch, recoat, light traffic and full cure. Fog delays evaporation; oil-based systems also need oxidation. Use compatible protection only after the stated stage, avoid early tape, and control ignition and oily-rag storage."
+  ],
+  "bilingual_field_terms": [
+    {
+      "en": "subfloor",
+      "es_mx": "subpiso"
+    },
+    {
+      "en": "finished floor",
+      "es_mx": "piso terminado"
+    },
+    {
+      "en": "floor buildup",
+      "es_mx": "espesor total del piso"
+    },
+    {
+      "en": "joist",
+      "es_mx": "vigueta"
+    },
+    {
+      "en": "plank subfloor",
+      "es_mx": "subpiso de tablones"
+    },
+    {
+      "en": "tongue and groove",
+      "es_mx": "machihembrado"
+    },
+    {
+      "en": "tongue",
+      "es_mx": "lengüeta"
+    },
+    {
+      "en": "groove",
+      "es_mx": "ranura"
+    },
+    {
+      "en": "wear layer",
+      "es_mx": "capa de desgaste"
+    },
+    {
+      "en": "vertical grain",
+      "es_mx": "veta vertical"
+    },
+    {
+      "en": "squeak",
+      "es_mx": "rechinido"
+    },
+    {
+      "en": "cupping",
+      "es_mx": "acucharamiento"
+    },
+    {
+      "en": "crowning",
+      "es_mx": "abombamiento al centro"
+    },
+    {
+      "en": "moisture content",
+      "es_mx": "contenido de humedad"
+    },
+    {
+      "en": "relative humidity",
+      "es_mx": "humedad relativa"
+    },
+    {
+      "en": "acclimation",
+      "es_mx": "aclimatación"
+    },
+    {
+      "en": "expansion gap",
+      "es_mx": "junta de expansión"
+    },
+    {
+      "en": "perimeter gap",
+      "es_mx": "separación perimetral"
+    },
+    {
+      "en": "floating floor",
+      "es_mx": "piso flotante"
+    },
+    {
+      "en": "underlayment",
+      "es_mx": "capa base / bajo piso"
+    },
+    {
+      "en": "acoustic mat",
+      "es_mx": "manta acústica"
+    },
+    {
+      "en": "transition strip",
+      "es_mx": "perfil de transición"
+    },
+    {
+      "en": "threshold",
+      "es_mx": "umbral"
+    },
+    {
+      "en": "beveled edge",
+      "es_mx": "borde biselado"
+    },
+    {
+      "en": "undercut the jamb",
+      "es_mx": "rebajar el marco por abajo"
+    },
+    {
+      "en": "straightedge",
+      "es_mx": "regla de aluminio"
+    },
+    {
+      "en": "flatness",
+      "es_mx": "planicidad"
+    },
+    {
+      "en": "level",
+      "es_mx": "nivel"
+    }
+  ],
+  "generalist_tool_and_consumable_kit": {
+    "tools": [
+      "Verified laser/story pole for elevations.",
+      "6-ft/10-ft straightedges and 1/32-in feeler gauge.",
+      "Corrected pin/pinless moisture meter, check block, thermohygrometer.",
+      "Caliper/mirror for wear-layer inspection.",
+      "Depth-stop driver and service-location tools.",
+      "Dust-controlled saw and jamb saw with actual floor-stack sample.",
+      "Specified notched trowel and flooring roller of required mass.",
+      "Compatible flooring nailer; tune on matching offcuts.",
+      "HEPA extractor/sander for hazard-cleared work.",
+      "Graduated water pail, timer and low-speed mixer."
+    ],
+    "consumables_and_fasteners": [
+      "16-gauge 1-1/2-in or 2-in cleat samples; final size/spacing follows compatible floor/subfloor design.",
+      "No.8/No.9 screws, 1-5/8-in or 2-in samples; verify safe engagement depth.",
+      "Approved 1/4-in flooring-grade panel sample; installed overlay thickness follows system.",
+      "1/4-, 3/8-, 1/2-in spacers; use exact OEM gap.",
+      "Compatible patch/primer; measure bag-specified water ratio.",
+      "Approved adhesive with current moisture/pH limits and trowel specification.",
+      "Specified vapor-control system; no habitual polyethylene over wood.",
+      "Approved acoustic mat, isolation strip and seam treatment.",
+      "Compatible transitions/anchors that preserve floating movement.",
+      "Breathable protection and permitted low-tack tape after cure release."
+    ],
+    "ppe_and_safety": [
+      "Exposure-selected fit-tested respirator and HEPA dust collection.",
+      "Impact glasses and hearing protection.",
+      "Cut-resistant gloves; SDS-selected chemical gloves.",
+      "Knee protection, safe lifting and clear heavy-roller route.",
+      "Hazard survey/containment before old floor, mastic or coating disturbance.",
+      "Fire-safe oily-waste handling and controlled finish ventilation."
+    ]
+  },
+  "step_by_step_field_procedures": [
+    {
+      "procedure_id": "SURVEY_DATUM",
+      "title": "Survey floor geometry and build before ordering",
+      "steps": [
+        "1. Confirm layer/hazard survey and permit scope; identify subfloor/finish at doorways.",
+        "2. Mark protected laser datum; survey a 2-ft grid, tighter near humps and thresholds.",
+        "3. Sweep 6-ft/10-ft straightedge in multiple directions; log gaps separately from slope.",
+        "4. Build compressed floor-stack sample and measure to 1/32 in.",
+        "5. Check doors, stairs, thresholds and extraction; run script screening, then reconcile with actual OEM limits."
+      ],
+      "visual_qa_cue": "Elevation grid, straightedge gap map and full-stack sample are present."
+    },
+    {
+      "procedure_id": "MOISTURE_RELEASE",
+      "title": "Condition and document moisture readiness",
+      "steps": [
+        "1. Enclose and condition building to service climate; complete wet trades.",
+        "2. Check meter calibration/species/temperature and distinguish MC from concrete RH.",
+        "3. Sample multiple bundles and subfloor locations, retaining individual readings.",
+        "4. Investigate damp outliers and underside conditions; do not average away leaks.",
+        "5. Repeat under stable climate and use actual product limits; concrete needs specified moisture/pH testing."
+      ],
+      "visual_qa_cue": "A dated location map shows individual corrected readings, environmental trend and actual product acceptance criteria."
+    },
+    {
+      "procedure_id": "SUBFLOOR_REPAIR",
+      "title": "Secure and flatten the substrate",
+      "steps": [
+        "1. Map joists/services and verify sound safe engagement depth.",
+        "2. Repair authorized loose/decayed structure before cosmetic patch.",
+        "3. Pilot specified screws, seat without crushing and walk-test supports.",
+        "4. Select approved patch/overlay and preserve movement joints; compute volume and added load.",
+        "5. Prime/mix exactly to product data; cure and remeasure the same flatness paths."
+      ],
+      "visual_qa_cue": "No loose boards, hidden fastener guesswork or unsupported topping."
+    },
+    {
+      "procedure_id": "FLOOR_INSTALL",
+      "title": "Lay the chosen fastening or adhesive system",
+      "steps": [
+        "1. Snap agreed reference line and dry-layout balanced first/last rows.",
+        "2. Sort defects and distribute lengths/color with OEM end-joint staggering.",
+        "3. For nail-down, tune an offcut, verify tongue integrity and prescribed cleat pattern.",
+        "4. For glue-down, follow notch/open time/rolling and lift samples to check transfer.",
+        "5. For floating, use approved pad/lock sequence/gaps; recheck alignment and stop for broken locks or hollow movement."
+      ],
+      "visual_qa_cue": "Straight reference line, undamaged joints and documented fastener/adhesive sample."
+    },
+    {
+      "procedure_id": "THRESHOLD_ACOUSTIC",
+      "title": "Complete perimeter and doorway details",
+      "steps": [
+        "1. Measure finished surfaces and confirm transition/accessibility detail.",
+        "2. Undercut casing with actual stack sample while preserving rated door limits.",
+        "3. Fasten transitions as specified without bridging mat or floating movement.",
+        "4. Attach base/shoe to wall; inspect perimeter before trim closes it.",
+        "5. Test door/latch, appliance removal and access; retain complete acoustic assembly evidence."
+      ],
+      "visual_qa_cue": "No pinch points, sharp unplanned trip edges or mat bridges."
+    },
+    {
+      "procedure_id": "RESTORE_FINISH",
+      "title": "Refinish historic fir with minimal material loss",
+      "steps": [
+        "1. Survey wear layer/tongues, nails and coating hazards; reject unsafe heavy sanding.",
+        "2. After hazard clearance, approve least-aggressive compatible process sample.",
+        "3. Repair failed boards; keep sander moving without dishing soft grain.",
+        "4. Vacuum between grits; follow coating spread/environment/recoat data.",
+        "5. Separate touch-dry, traffic and full cure; protect only when permitted and manage oily waste safely."
+      ],
+      "visual_qa_cue": "Uniform sample-matched sheen without dish-out, exposed tongues or new nail heads."
+    }
+  ],
+  "common_diy_and_generalist_mistakes": [
+    {
+      "mistake": "Calling every sloped floor defective.",
+      "consequence": "An unnecessary deep pour adds mass, raises thresholds and traps appliances.",
+      "master_craft_fix": "Separate flatness from level, map elevations and calculate load before selecting correction."
+    },
+    {
+      "mistake": "Accepting the calculator bag count as a purchase list.",
+      "consequence": "A dimensionally mismatched yield assumption produces large quantity errors.",
+      "master_craft_fix": "Compute cubic feet = area times depth_in/12, then divide by actual bag yield and check total weight."
+    },
+    {
+      "mistake": "Installing after a fixed acclimation countdown.",
+      "consequence": "Wood remains out of equilibrium and later cups or gaps.",
+      "master_craft_fix": "Release from corrected individual readings, service conditions and product limits, with wet outliers resolved."
+    },
+    {
+      "mistake": "Adding soft foam beneath a floor with attached pad.",
+      "consequence": "Click joints over-flex and fail under traffic.",
+      "master_craft_fix": "Use only the tested/approved pad combination and verify substrate flatness before installation."
+    },
+    {
+      "mistake": "Nailing base trim through the floating floor.",
+      "consequence": "Expansion and acoustic isolation are bridged at the perimeter.",
+      "master_craft_fix": "Fasten to wall support while preserving the required movement space and avoiding mat compression."
+    },
+    {
+      "mistake": "Sanding old adhesive or resilient backing to make it flat.",
+      "consequence": "Suspect asbestos/silica is dispersed before its hazard status is known.",
+      "master_craft_fix": "Assess each layer first and use the required controlled removal or approved encapsulation system."
+    }
+  ],
+  "inspection_pass_criteria": [
+    "Permit/accessibility scope recorded; SF bathroom-floor replacement is not assumed exempt.",
+    "Affected layers assessed for hazards before abrasion; required removal/cleaning records available.",
+    "Sound attached subfloor with verified service clearance; 0 unauthorized joist cuts.",
+    "Actual product flatness passes; slope separately recorded and added leveling load approved.",
+    "Moisture/pH/environment meet selected system limits; 0 unresolved active wetting.",
+    "Overlay, primer, adhesive and fasteners form an approved system; bag count uses actual cubic-foot yield.",
+    "Finished stack reconciles with doors, stairs, thresholds and removal paths.",
+    "Expansion/acoustic isolation has 0 unintended cabinet, trim or fastener bridges.",
+    "Closed undamaged joints and documented transfer/fastener sample checks.",
+    "Acoustic acceptance uses complete design/testing, not calculator or mat marketing.",
+    "Finish cure/protection released correctly; 0 exposed tongues, proud nails or rocking areas."
+  ]
+}

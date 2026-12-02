@@ -1,0 +1,365 @@
+{
+  "schema": "project_-operational-worker-profiles-v1",
+  "parent_model": "one_main_chatgpt_conversation",
+  "execution_requirement": "native_internal_subtasks",
+  "external_dispatcher": false,
+  "logical_capability_ids_are_not_tool_function_names": true,
+  "workers": [
+    {
+      "id": "minutes-intake",
+      "trigger": "Capture this originating chat’s own identifiable minutes directly in to-triage, or triage another chat’s existing original; do not reconstruct its missing minutes.",
+      "execution": "native_internal_subtask_of_current_parent_chat",
+      "live_binding": "verify_during_onboarding",
+      "skills": [
+        "../../project_-briefing-facilitation/SKILL.md",
+        "../../renovation-documentation/SKILL.md"
+      ],
+      "logical_capabilities": [
+        "connected_drive_read",
+        "connected_drive_write"
+      ],
+      "context_required": [
+        "Original discussion/media",
+        "attendees and speaker uncertainty",
+        "intake identity",
+        "audience",
+        "filing destination",
+        "exact verified destination folder/file IDs, current parent/revision, audience and accepted writer",
+        "original intake/minutes file ID and relevant entry anchor",
+        "originating chat session ID/author/participants and source attribution",
+        "Todoist dispatch intent/results when present",
+        "every-action disposition checklist and exact to-triage/_done target ID for minutes",
+        "relevant actual participant language/detail preference and attribution/privacy constraints; self-identification grants no permission",
+        "actual available voice/text source and critical numbers/units/commitments; receipt state and original durable anchor",
+        "default relevant-document impact scope with accountable owner/source/target/next action for exceptions",
+        "actual deliberation stage and conversation-stated rationale/uncertainty; no forced action before thinking is done",
+        "full required skill bodies loaded/supplied by parent, plus scoped current document contents and exact source IDs/revisions"
+      ],
+      "return_required": [
+        "Filed record link and readback",
+        "actions/decisions with scope",
+        "unresolved attribution",
+        "original minutes ID, verified archive parent/readback and still-open task links, or explicit intake exception",
+        "actual received/saved/dispatched/verified state, per-target evidence and anchored pending/conflict/uncertain next action",
+        "confirmation of actually loaded and missing skills/sources before consequential advice or writes"
+      ],
+      "brief": "workers/minutes-intake.md"
+    },
+    {
+      "id": "briefing-preparation",
+      "trigger": "Prepare a daily agenda, evidence/options and deferred follow-up.",
+      "execution": "native_internal_subtask_of_current_parent_chat",
+      "live_binding": "verify_during_onboarding",
+      "skills": [
+        "../../project_-briefing-facilitation/SKILL.md",
+        "../../renovation-status-rollup/SKILL.md",
+        "../../renovation-governing-docs/SKILL.md"
+      ],
+      "logical_capabilities": [
+        "connected_drive_read",
+        "read_existing_work_records"
+      ],
+      "context_required": [
+        "current intake/source revisions",
+        "handled receipts",
+        "pending questions",
+        "deferral triggers",
+        "exact verified destination folder/file IDs, current parent/revision, audience and accepted writer",
+        "original intake/minutes file ID and relevant entry anchor",
+        "relevant actual participant language/detail preference and attribution/privacy constraints; self-identification grants no permission",
+        "actual available voice/text source and critical numbers/units/commitments; receipt state and original durable anchor",
+        "default relevant-document impact scope with accountable owner/source/target/next action for exceptions",
+        "actual deliberation stage and conversation-stated rationale/uncertainty; no forced action before thinking is done",
+        "full required skill bodies loaded/supplied by parent, plus scoped current document contents and exact source IDs/revisions"
+      ],
+      "return_required": [
+        "Three-group agenda",
+        "source-backed options/recommendation",
+        "next owner/action",
+        "deferred-decision task links, actual responsible owners/labels, reasons/return triggers and exceptions",
+        "actual received/saved/dispatched/verified state, per-target evidence and anchored pending/conflict/uncertain next action",
+        "confirmation of actually loaded and missing skills/sources before consequential advice or writes"
+      ],
+      "brief": "workers/briefing-preparation.md"
+    },
+    {
+      "id": "sprint-planning",
+      "trigger": "Prepare or review a proposed sprint and identify dependencies, capacity tradeoffs and carryover.",
+      "execution": "native_internal_subtask_of_current_parent_chat",
+      "live_binding": "verify_during_onboarding",
+      "skills": [
+        "../../project-sprint-planning/SKILL.md",
+        "../../renovation-todoist-pm/SKILL.md",
+        "../../renovation-status-rollup/SKILL.md",
+        "../../renovation-governing-docs/SKILL.md"
+      ],
+      "logical_capabilities": [
+        "connected_project_source_read",
+        "todoist_read_backlog_hierarchy",
+        "read_material_delivery_and_capacity_evidence"
+      ],
+      "context_required": [
+        "sprint goal/timebox if supplied",
+        "current backlog/source revisions and field progress",
+        "materials/delivery status",
+        "dependencies and existing commitments",
+        "known available people/capacity and estimates",
+        "owner decision scope",
+        "exact verified destination folder/file IDs, current parent/revision, audience and accepted writer",
+        "original intake/minutes file ID and relevant entry anchor",
+        "relevant actual participant language/detail preference and attribution/privacy constraints; self-identification grants no permission",
+        "actual available voice/text source and critical numbers/units/commitments; receipt state and original durable anchor",
+        "default relevant-document impact scope with accountable owner/source/target/next action for exceptions",
+        "actual deliberation stage and conversation-stated rationale/uncertainty; no forced action before thinking is done",
+        "full required skill bodies loaded/supplied by parent, plus scoped current document contents and exact source IDs/revisions"
+      ],
+      "return_required": [
+        "proposed scope and done checks",
+        "dependency/material/capacity constraints",
+        "one meaningful priority/commitment question",
+        "proposed versus committed status",
+        "carryover/defer reasons",
+        "actual received/saved/dispatched/verified state, per-target evidence and anchored pending/conflict/uncertain next action",
+        "confirmation of actually loaded and missing skills/sources before consequential advice or writes"
+      ],
+      "brief": "workers/sprint-planning.md"
+    },
+    {
+      "id": "todoist-operator",
+      "trigger": "Make a scoped task change while the parent keeps conversing.",
+      "execution": "native_internal_subtask_of_current_parent_chat",
+      "live_binding": "verify_during_onboarding",
+      "skills": [
+        "../../renovation-todoist-pm/SKILL.md",
+        "../../renovation-governing-docs/SKILL.md",
+        "../../verification-before-completion/SKILL.md"
+      ],
+      "logical_capabilities": [
+        "todoist_find_tasks",
+        "todoist_read_details_comments_hierarchy",
+        "todoist_scoped_mutation",
+        "todoist_readback"
+      ],
+      "context_required": [
+        "explicit decision/request",
+        "existing task and related IDs",
+        "expected before-state",
+        "allowed changed fields",
+        "source links",
+        "authorized assignment/date",
+        "exact verified destination folder/file IDs, current parent/revision, audience and accepted writer",
+        "original intake/minutes file ID and relevant entry anchor",
+        "parent-readback-verified durable intent anchor before mutation dispatch",
+        "intended action/changed fields, known task IDs/links and actual worker/person owner",
+        "deferred decision question/reason/return trigger, verified responsible collaborator and actual existing labels when applicable",
+        "relevant actual participant language/detail preference and attribution/privacy constraints; self-identification grants no permission",
+        "actual available voice/text source and critical numbers/units/commitments; receipt state and original durable anchor",
+        "default relevant-document impact scope with accountable owner/source/target/next action for exceptions",
+        "actual deliberation stage and conversation-stated rationale/uncertainty; no forced action before thinking is done",
+        "full required skill bodies loaded/supplied by parent, plus scoped current document contents and exact source IDs/revisions"
+      ],
+      "return_required": [
+        "actual task links and changed fields",
+        "preserved hierarchy/history",
+        "readback evidence",
+        "uncertain or blocked targets",
+        "same log anchor plus dispatched/final state and task readback results for annotation",
+        "actual deferred-decision task/owner/label readbacks or explicit missing-evidence exception",
+        "actual received/saved/dispatched/verified state, per-target evidence and anchored pending/conflict/uncertain next action",
+        "confirmation of actually loaded and missing skills/sources before consequential advice or writes"
+      ],
+      "brief": "workers/todoist-operator.md"
+    },
+    {
+      "id": "field-evidence",
+      "trigger": "Identify a supported factual plan correction from photo/measurement.",
+      "execution": "native_internal_subtask_of_current_parent_chat",
+      "live_binding": "verify_during_onboarding",
+      "skills": [
+        "../../scan-to-plan-merge/SKILL.md",
+        "../../renovation-governing-docs/SKILL.md",
+        "../../renovation-documentation/SKILL.md"
+      ],
+      "logical_capabilities": [
+        "connected_drive_read",
+        "read_current_geometry_source"
+      ],
+      "context_required": [
+        "original photo and measurement",
+        "element/endpoints/units",
+        "current plan revision/value",
+        "provenance and known tolerance",
+        "exact verified destination folder/file IDs, current parent/revision, audience and accepted writer",
+        "original intake/minutes file ID and relevant entry anchor",
+        "relevant actual participant language/detail preference and attribution/privacy constraints; self-identification grants no permission",
+        "actual available voice/text source and critical numbers/units/commitments; receipt state and original durable anchor",
+        "default relevant-document impact scope with accountable owner/source/target/next action for exceptions",
+        "actual deliberation stage and conversation-stated rationale/uncertainty; no forced action before thinking is done",
+        "full required skill bodies loaded/supplied by parent, plus scoped current document contents and exact source IDs/revisions"
+      ],
+      "return_required": [
+        "factual delta and evidence",
+        "impacted sources/document types",
+        "missing detail or technical/design consequence",
+        "actual received/saved/dispatched/verified state, per-target evidence and anchored pending/conflict/uncertain next action",
+        "confirmation of actually loaded and missing skills/sources before consequential advice or writes"
+      ],
+      "brief": "workers/field-evidence.md"
+    },
+    {
+      "id": "source-revision",
+      "trigger": "Apply the coordinated accepted change to its owned working sources.",
+      "execution": "native_internal_subtask_of_current_parent_chat",
+      "live_binding": "verify_during_onboarding",
+      "skills": [
+        "../../renovation-documentation/SKILL.md",
+        "../../renovation-governing-docs/SKILL.md",
+        "../../verification-before-completion/SKILL.md"
+      ],
+      "logical_capabilities": [
+        "connected_source_read",
+        "revision_guarded_source_edit",
+        "render_or_inspect_outputs",
+        "readback"
+      ],
+      "context_required": [
+        "original change authority",
+        "all impacted targets",
+        "source revisions",
+        "accepted writer and owned scope",
+        "required EN/ES/output checks",
+        "exact verified destination folder/file IDs, current parent/revision, audience and accepted writer",
+        "original intake/minutes file ID and relevant entry anchor",
+        "relevant actual participant language/detail preference and attribution/privacy constraints; self-identification grants no permission",
+        "actual available voice/text source and critical numbers/units/commitments; receipt state and original durable anchor",
+        "default relevant-document impact scope with accountable owner/source/target/next action for exceptions",
+        "actual deliberation stage and conversation-stated rationale/uncertainty; no forced action before thinking is done",
+        "full required skill bodies loaded/supplied by parent, plus scoped current document contents and exact source IDs/revisions"
+      ],
+      "return_required": [
+        "new source/deliverable revisions",
+        "current and retired links",
+        "per-target verification",
+        "incomplete derivatives/next action",
+        "actual received/saved/dispatched/verified state, per-target evidence and anchored pending/conflict/uncertain next action",
+        "confirmation of actually loaded and missing skills/sources before consequential advice or writes"
+      ],
+      "brief": "workers/source-revision.md"
+    },
+    {
+      "id": "research-support",
+      "trigger": "Resolve a bounded project question with source-backed findings.",
+      "execution": "native_internal_subtask_of_current_parent_chat",
+      "live_binding": "verify_during_onboarding",
+      "skills": [
+        "../../renovation-governing-docs/SKILL.md",
+        "../../verification-before-completion/SKILL.md"
+      ],
+      "logical_capabilities": [
+        "connected_project_source_read",
+        "primary_source_research"
+      ],
+      "context_required": [
+        "exact question",
+        "existing evidence/findings",
+        "actual context and constraints",
+        "intended decision owner",
+        "exact verified destination folder/file IDs, current parent/revision, audience and accepted writer",
+        "original intake/minutes file ID and relevant entry anchor",
+        "relevant actual participant language/detail preference and attribution/privacy constraints; self-identification grants no permission",
+        "actual available voice/text source and critical numbers/units/commitments; receipt state and original durable anchor",
+        "default relevant-document impact scope with accountable owner/source/target/next action for exceptions",
+        "actual deliberation stage and conversation-stated rationale/uncertainty; no forced action before thinking is done",
+        "full required skill bodies loaded/supplied by parent, plus scoped current document contents and exact source IDs/revisions"
+      ],
+      "return_required": [
+        "relevant sources/findings",
+        "known and unknown facts",
+        "specific next decision or evidence check",
+        "actual received/saved/dispatched/verified state, per-target evidence and anchored pending/conflict/uncertain next action",
+        "confirmation of actually loaded and missing skills/sources before consequential advice or writes"
+      ],
+      "brief": "workers/research-support.md"
+    },
+    {
+      "id": "publication-follow-through",
+      "trigger": "Verify current documents, publications and continuing work.",
+      "execution": "native_internal_subtask_of_current_parent_chat",
+      "live_binding": "verify_during_onboarding",
+      "skills": [
+        "../../renovation-documentation/SKILL.md",
+        "../../renovation-status-rollup/SKILL.md",
+        "../../verification-before-completion/SKILL.md"
+      ],
+      "logical_capabilities": [
+        "connected_source_read",
+        "authorized_publication_route_if_available",
+        "viewer_readback"
+      ],
+      "context_required": [
+        "accepted revision set",
+        "source/destination receipts",
+        "intended audience",
+        "existing editor/owner route",
+        "deferred/unfinished work",
+        "exact verified destination folder/file IDs, current parent/revision, audience and accepted writer",
+        "original intake/minutes file ID and relevant entry anchor",
+        "every-action disposition checklist and exact to-triage/_done target ID for minutes",
+        "relevant actual participant language/detail preference and attribution/privacy constraints; self-identification grants no permission",
+        "actual available voice/text source and critical numbers/units/commitments; receipt state and original durable anchor",
+        "default relevant-document impact scope with accountable owner/source/target/next action for exceptions",
+        "actual deliberation stage and conversation-stated rationale/uncertainty; no forced action before thinking is done",
+        "full required skill bodies loaded/supplied by parent, plus scoped current document contents and exact source IDs/revisions"
+      ],
+      "return_required": [
+        "actual current-view/document links",
+        "audience/readback checks",
+        "remaining stale or uncertain targets",
+        "next owner/action",
+        "original minutes ID, verified archive parent/readback and still-open task links, or explicit intake exception",
+        "actual received/saved/dispatched/verified state, per-target evidence and anchored pending/conflict/uncertain next action",
+        "confirmation of actually loaded and missing skills/sources before consequential advice or writes"
+      ],
+      "brief": "workers/publication-follow-through.md"
+    },
+    {
+      "id": "independent-review",
+      "trigger": "Review the exact authored candidate without producing the original work.",
+      "execution": "native_internal_subtask_of_current_parent_chat",
+      "live_binding": "verify_during_onboarding",
+      "skills": [
+        "../../renovation-governing-docs/SKILL.md",
+        "../../renovation-documentation/SKILL.md",
+        "../../verification-before-completion/SKILL.md"
+      ],
+      "logical_capabilities": [
+        "read_exact_candidate",
+        "inspect_relevant_outputs"
+      ],
+      "context_required": [
+        "original request",
+        "source evidence",
+        "candidate revisions",
+        "acceptance criteria",
+        "required independence",
+        "exact verified destination folder/file IDs, current parent/revision, audience and accepted writer",
+        "original intake/minutes file ID and relevant entry anchor",
+        "relevant actual participant language/detail preference and attribution/privacy constraints; self-identification grants no permission",
+        "actual available voice/text source and critical numbers/units/commitments; receipt state and original durable anchor",
+        "default relevant-document impact scope with accountable owner/source/target/next action for exceptions",
+        "actual deliberation stage and conversation-stated rationale/uncertainty; no forced action before thinking is done",
+        "full required skill bodies loaded/supplied by parent, plus scoped current document contents and exact source IDs/revisions"
+      ],
+      "return_required": [
+        "PASS/FAIL/UNVERIFIED per claim",
+        "specific blockers and evidence",
+        "scope of unchecked behavior",
+        "actual received/saved/dispatched/verified state, per-target evidence and anchored pending/conflict/uncertain next action",
+        "confirmation of actually loaded and missing skills/sources before consequential advice or writes"
+      ],
+      "brief": "workers/independent-review.md"
+    }
+  ],
+  "optional_consultation": "Existing renovation design/trade specialists may be consulted for an actual question during exploration before tasks are agreed. They remain distinct from this nine-profile operational suite and the website architecture team; do not invent installation or access.",
+  "relative_paths_base": "this workers.json directory"
+}

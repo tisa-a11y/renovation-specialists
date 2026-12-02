@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-plugins.org/schemas/renovation/consultation-verdict.schema.json",
+  "title": "ConsultVerdict",
+  "version": "1.1.0",
+  "description": "Structured specialist agent consultation and plan-review verdict contract.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "specialist_agent",
+    "suite_id",
+    "subspec_id",
+    "verdict",
+    "project_overlay_applied",
+    "code_and_oem_citations",
+    "calculator_receipts",
+    "findings",
+    "hold_gates_and_photos",
+    "owner_escalations"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.1.0"
+    },
+    "specialist_agent": {
+      "type": "string"
+    },
+    "suite_id": {
+      "type": "string"
+    },
+    "subspec_id": {
+      "type": "string"
+    },
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "PASS",
+        "PASS_WITH_CONDITIONS",
+        "HOLD_REQUIRED",
+        "FAIL"
+      ]
+    },
+    "project_overlay_applied": {
+      "type": "boolean"
+    },
+    "code_and_oem_citations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "calculator_receipts": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "hold_gates_and_photos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "owner_escalations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

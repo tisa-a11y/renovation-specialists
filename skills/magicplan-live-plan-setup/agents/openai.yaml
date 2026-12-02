@@ -1,0 +1,6 @@
+interface:
+  display_name: "Magicplan Live Plan Setup"
+  short_description: "Set up a safe Magicplan floor-plan workflow using exported..."
+  default_prompt: "Use $magicplan-live-plan-setup, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
+policy:
+  allow_implicit_invocation: true

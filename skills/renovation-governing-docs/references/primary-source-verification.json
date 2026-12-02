@@ -1,0 +1,135 @@
+{
+  "P01": {
+    "url": "https://www.cslb.ca.gov/Consumers/Building_Officials/Owner_Builder_Overview.aspx",
+    "section": "Owner-builder license exemptions versus principal-residence prior-sale pathway",
+    "finding": "Distinct exemption pathways; no blanket rental exclusion and no project permission.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "P02": {
+    "url": "https://www.epa.gov/lead/frequent-questions-about-testing-lead-based-paint",
+    "section": "23002-15694 and 23002-20750",
+    "finding": "Qualified negative determination, component scope and retained records; consumer screening is not clearance.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "P03": {
+    "url": "https://www.epa.gov/sites/production/files/2020-01/documents/student_manual_-_epa_model_worker_course_residential_lead-based_paint_abatement.pdf",
+    "section": "Printed 7-10, PDF page 169; appendix component guidance also noted",
+    "finding": "Encapsulants can fail on friction/impact surfaces; no universal encapsulation or stripping default. Historical training guidance, not current project approval.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "P04": {
+    "url": "https://www.ul.com/insights/influence-recessed-luminaires-fire-resistive-assemblies",
+    "section": "Recessed and wafer luminaires; evaluated assembly compatibility",
+    "finding": "Shallow/IC/airtight labels do not alone establish assembly fire resistance.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "P05": {
+    "url": "https://www.weyerhaeuser.com/application/files/1417/5399/9469/TB-818.pdf",
+    "section": "Page 1, July 2025, expires July 2027",
+    "finding": "TJI flange deliberate cutting/notching prohibited. TJI-specific example supports a structural hold; actual joist type remains unknown.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "P06": {
+    "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1201",
+    "section": "1201.1(c)(4)(i)-(iv)",
+    "finding": "All four decorative-glass criteria and covered product/use scope matter; federal exemption is not local installation acceptance.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "P07": {
+    "url": "https://www.dir.ca.gov/title8/1532_1.html",
+    "section": "(l)(3)",
+    "finding": "CDPH certification can be exposure-triggered for lead-related construction including painting; ordinary repaint is not a categorical exemption.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "P08": {
+    "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-88070",
+    "section": "327.1 and 327.2, 2026 S-96 compilation",
+    "finding": "Original construction completed through 1978 is covered locally; local negative testing requires an independent certified inspector/assessor and specified methods.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "P09": {
+    "url": "https://cdn.laticrete.com/support-and-training/downloads-and-faq/faqs/planning-a-job/waterproofing",
+    "section": "How soon can I flood test HYDRO BAN?",
+    "finding": "For standard HYDRO BAN, second coat uniform olive-green drying precedes minimum 2h at70F or24h at50-69F. Other variants differ.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "P10": {
+    "url": "https://cdn-global.laticrete.com/-/media/project/laticrete-international/shared/files/support-and-downloads/technical-datasheets/tds169.pdf?hash=8CFB1A76E27F484DA772A0794FDFA04E&rev=d78b0865f5da4fefb0877af4bd7ff2d1",
+    "section": "Flood testing, page2",
+    "finding": "Plug drains and verify plug integrity before filling the test area. Containment and cure conditions are separate requirements.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "P11": {
+    "url": "https://gypsumpublications.com/product/repair-of-fire-resistance-rated-gypsum-panel-product-systems-ga-225-2025-pdf-download/",
+    "section": "Public description of GA-225-2025",
+    "finding": "Damage severity governs repairs to restore fire resistance. Full GA-225 PDF not obtained; no repair recipe endorsed.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "P12": {
+    "url": "https://docs.honeywellhome.com/t10-t10plus-pro-product-data/System%20Installation.htm",
+    "section": "Selecting Thermostat Location, T10/T10+ models",
+    "finding": "Representative airflow and temperature, avoiding dead spots. Illustrative model guidance only; actual selected model controls.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "M01": {
+    "url": null,
+    "section": "Dimensional analysis and explicit source definitions",
+    "finding": "12 inches per foot; rectangular perimeter and rail datum arithmetic independently recomputed. No manufacturer geometry approval.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Exact arithmetic"
+  },
+  "Q01": {
+    "url": "https://www.dir.ca.gov/title8/1734.html",
+    "section": "(a), (b)(1)-(2)",
+    "finding": "Qualified written pre-demolition survey, retained on site; does not require an engineer for every demolition.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "Q02": {
+    "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-485",
+    "section": "604(a), Ordinance92-26 effective2026-06-15",
+    "finding": "Adopted six-year affidavit cycle; enumerated inspector qualifications; one-time HSC17973 alignment capped at seven years. No property due date inferred.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "Q03": {
+    "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745/subpart-E/section-745.83",
+    "section": "Minor repair and maintenance definition",
+    "finding": "Area plus practices/exclusions, removed component area and same-room 30-day aggregation; other applicability exceptions still separate.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "Q04": {
+    "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745/subpart-E/section-745.85",
+    "section": "(a)(3)(i)-(iii)",
+    "finding": "Open-flame paint burning/torching prohibited independently of separate heat-gun temperature restriction. Accessible replacement for EPA steps.pdf, which returned403.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "Q05": {
+    "url": "https://basc.pnnl.gov/home-improvement-expert/checklists/home-air-sealing",
+    "section": "Preparation and Commissioning",
+    "finding": "Technical guidance: baseline atmospheric-vented equipment test, resolve issues before sealing, post-test relevant natural-draft equipment. Not universal SF statute.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  },
+  "Q06": {
+    "url": "https://www.epa.gov/emergencies-iaq/text-version-flooded-home",
+    "section": "Drying and fan guidance",
+    "finding": "Assess electrical safety and contamination; fans can spread mold. Accessible primary text; task-specific worker protections remain separate.",
+    "checked_utc_date": "2026-10-28",
+    "access": "Primary page read"
+  }
+}

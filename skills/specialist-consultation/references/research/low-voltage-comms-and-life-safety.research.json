@@ -1,0 +1,509 @@
+{
+  "schema_version": "2.0.0",
+  "pack_id": "electrical.low-voltage-comms-and-life-safety",
+  "suite_id": "electrical",
+  "subspec_id": "low-voltage-comms-and-life-safety",
+  "jurisdiction_baseline": "2025 California Title 24 Parts 2/3/9, 2025 SFEC Ord. 228-25 (operative January 1, 2026), SF Housing Code and SFFD bulletins. Reviewed November 30, 2026. Verify permit edition, occupancy and existing-system scope. Multifamily work cannot automatically use CRC rules. Routing margins and PoE reserve are design assumptions.",
+  "building_archetype": "1900-1930 San Francisco Edwardian/Victorian stacked wood-frame flats: full-dimension rough Douglas fir, wood lath and three-coat lime/gypsum plaster commonly 3/4-1-1/8 in thick, balloon bays, shared risers, cast-iron hubs, settled floors, marine fog and seismic movement. Survey ownership, circuit class and fire/acoustic assembly before routing.",
+  "primary_sources": [
+    {
+      "authority": "2025 SFEC; https://sfbos.org/sites/default/files/o0228-25.pdf",
+      "section": "Ordinance 228-25; adoption and operative date",
+      "verified_rule": "Apply 2025 CEC with SF amendments to permits governed by the January 1, 2026 code. Low-voltage labeling does not exempt power supplies or line-voltage alarm feeds."
+    },
+    {
+      "authority": "2025 CEC / NFPA 70-2023; https://docinfofiles.nfpa.org/files/AboutTheCodes/70/70_A2025_NEC_P03_SD_PrelimSR.pdf",
+      "section": "725.136(A)-(I), separation; use adopted base text, not proposed changes",
+      "verified_rule": "Class 2/3 and power cannot share an enclosure/raceway without an enumerated permitted arrangement, such as the applicable barrier. Document circuit class and wiring method; 2 in separation is not universal beside sheathed NM."
+    },
+    {
+      "authority": "2025 CEC / NFPA 70-2023; https://docinfofiles.nfpa.org/files/AboutTheCodes/70/70_A2025_NEC_P16_FD_PIResponses.pdf",
+      "section": "800.133(B), other applications; adopted-base-text exceptions",
+      "verified_rule": "The general 2 in communications-to-power separation has specified raceway/cable exceptions, including nonmetallic-sheathed power cable. A craft EMI margin is separate from safety separation and does not authorize shared boxes."
+    },
+    {
+      "authority": "2025 CFC and corresponding CBC alarm framework; https://codes.iccsafe.org/content/CAFC2025P2/chapter-9-fire-protection-and-life-safety-systems",
+      "section": "907.2.11.2; 907.2.11.5-.6",
+      "verified_rule": "Provide smoke coverage in each sleeping room, outside separate sleeping areas and on each story, with stated exceptions. Power/backup and interconnection depend on scope. Map locations; bedroom count alone is insufficient."
+    },
+    {
+      "authority": "2025 CBC/CFC; primary state change summary https://hcai.ca.gov/wp-content/uploads/2026/02/2026-Fire-Life-Safety.pdf",
+      "section": "915.1; 915.2.1; 915.4.2-.4",
+      "verified_rule": "Assess building CO sources, attached garages and CO-producing forced-air systems under 915. Map required locations/interconnection. Residential CO alarms use UL 2034; combined smoke/CO use UL 217/2034 and State Fire Marshal approval."
+    },
+    {
+      "authority": "San Francisco Housing Code; https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-764",
+      "section": "909(a), building smoke detection/alarm system scope",
+      "verified_rule": "Section 909 triggers at >=3 stories OR >=5 dwellings OR >=6 guest rooms OR the specified combined count, subject to exceptions. Dwelling alarms cannot substitute for a required building system."
+    },
+    {
+      "authority": "SFFD Administrative Bulletins; https://sf-fire.org/308-sleeping-area-fire-alarm-requirements",
+      "section": "3.08; cited NFPA 72-2013 18.4.5.1-.2",
+      "verified_rule": "Covered existing R-2 systems require pillow sound at the greatest of 75 dBA, average ambient +15 dBA, or maximum ambient lasting 60 s +5 dBA. Test with intervening barriers closed. Sprinkler-monitoring-only systems are distinguished."
+    },
+    {
+      "authority": "SFFD; https://sf-fire.org/201-fire-alarm-submittal",
+      "section": "2.01; CBC/CFC 907.5.2.1.3.2; NFPA 72 sleeping-area notification",
+      "verified_rule": "520 Hz scope depends on occupancy, building-system and new/existing conditions. The bulletin distinguishes retrofit from new R-1/R-2 buildings requiring a fire alarm system; calculator bedroom counts do not establish applicability."
+    },
+    {
+      "authority": "Fluke Networks, primary instrument/manufacturer guidance; https://jp.flukenetworks.com/knowledge-base/cableiq/residential-cabling-specification",
+      "section": "TIA permanent-link versus channel test configuration",
+      "verified_rule": "Conventional copper permanent links are limited to 90 m (about 295 ft), complete channels to 100 m (about 328 ft), subject to derating. NVP/tester allowances are not permission to design longer physical links."
+    },
+    {
+      "authority": "IEEE 802.3 application guidance from equipment manufacturer; https://kb.netgear.com/12902/Power-over-Ethernet-PoE-standards-and-compatibility",
+      "section": "802.3af/at/bt power classes and port compatibility",
+      "verified_rule": "Typical maximum PSE allocations are 15.4 W Type 1, 30 W Type 2, 60 W Type 3 and 90 W Type 4. Check negotiated class, per-port capability and total budget; device-available watts differ and bt does not always mean 60 W."
+    },
+    {
+      "authority": "Cal/OSHA Title 8; https://www.dir.ca.gov/title8/2320_4.html",
+      "section": "2320.4(a)",
+      "verified_rule": "Identify supplies, isolate and secure against re-energization before electrical contact. Verify de-energization under the applicable electrical safety procedure; a data tray may contain misidentified power."
+    }
+  ],
+  "field_physics_and_edwardian_traps": [
+    {
+      "trap_id": "LV_SHARED_RISER",
+      "hazard": "A cut disables another flat or a building alarm.",
+      "physics": "Old telecom, entry and alarm risers pass through private closets; disconnected-looking pairs may serve occupied floors.",
+      "pro_mitigation": "Trace both ends, identify owner/system, document continuity and obtain the approved outage plan before disconnecting.",
+      "tolerance": "0 unidentified cuts; 100% of affected riser endpoints traced and labeled."
+    },
+    {
+      "trap_id": "LV_PLASTER",
+      "hazard": "A low-voltage ring tears out or creates an open inter-flat path.",
+      "physics": "Wood lath and 3/4-1-1/8 in plaster are brittle and uneven; an open-backed ring does not restore a rated membrane.",
+      "pro_mitigation": "Measure finish thickness, support in sound substrate, and select the approved box/penetration treatment for the assembly.",
+      "tolerance": "Craft alignment within 1/8 in; 0 untreated openings in required fire/acoustic separation."
+    },
+    {
+      "trap_id": "LV_ROUGH_FIR",
+      "hazard": "Overdrilling splits old studs or weakens joists.",
+      "physics": "Rough full-dimension Douglas fir varies in actual size and may contain checks, old notches and hidden nails.",
+      "pro_mitigation": "Measure member and existing hole positions; scan, drill with stop and use the approved structural route. Avoid enlarging clustered old bores.",
+      "tolerance": "0 unapproved structural cuts; record actual member dimensions and route to 1/8 in."
+    },
+    {
+      "trap_id": "LV_BALLOON",
+      "hazard": "Cable pathway bypasses floor fireblocking.",
+      "physics": "Continuous balloon bays and abandoned pipe holes connect stories and accelerate smoke transport.",
+      "pro_mitigation": "Trace the entire vertical route; restore required blocking and rated penetration systems around the actual cable bundle.",
+      "tolerance": "0 open floor-line bypasses; seal depth, backing, fill and annular space match the approved system."
+    },
+    {
+      "trap_id": "LV_ACOUSTIC",
+      "hazard": "Opposed data plates leak conversation between flats.",
+      "physics": "Back-to-back holes and rigid service supports bypass mass and resilient layers; STC/IIC are assembly properties.",
+      "pro_mitigation": "Offset outlets where assembly requires, use listed compatible protection and avoid tying isolated finish to framing.",
+      "tolerance": "0 unapproved back-to-back penetrations or resilient-layer bridges; no acoustic rating claimed from foam alone."
+    },
+    {
+      "trap_id": "LV_STACK",
+      "hazard": "Cable is crushed against a cast-iron hub.",
+      "physics": "Hubs are larger than straight pipe and stack vibration/thermal movement transfers abrasion to nearby cable.",
+      "pro_mitigation": "Probe full hub envelope, route clear of the stack and use independent supports; keep access for stack joints.",
+      "tolerance": "0 cable contact or support on plumbing; actual cable bend radius remains at least its OEM minimum."
+    },
+    {
+      "trap_id": "LV_PLASTER_RF",
+      "hazard": "Wireless alarm or access point loses connection behind walls.",
+      "physics": "Wet plaster, metal lath, foil insulation and dense stacks attenuate radio; a bare-framing test overestimates final coverage.",
+      "pro_mitigation": "Test the installed system with finishes/doors complete and use listed repeaters or revised approved locations where needed.",
+      "tolerance": "0 failed endpoint tests after finish; all wireless alarm links pass their listed range/supervision test."
+    },
+    {
+      "trap_id": "LV_FOG_ENTRY",
+      "hazard": "Outdoor camera or fiber entry leaks into a wall.",
+      "physics": "Marine fog condenses on cool cable and can wick along a poorly dressed entry; corrosion increases contact resistance.",
+      "pro_mitigation": "Use exposure-rated cable/glands, a drip path and listed sealing; preserve optical connector cleanliness.",
+      "tolerance": "0 unsealed exterior entries; cable pull and bend limits maintained through gland; 0 visible moisture at termination."
+    },
+    {
+      "trap_id": "LV_SEISMIC",
+      "hazard": "Rack motion tears terminations or falls into an exit.",
+      "physics": "Shaking moves heavy electronics relative to fixed cable and old plaster anchors provide weak support.",
+      "pro_mitigation": "Anchor to verified structure using an approved attachment; provide accessible relaxed service loops without violating bend radius.",
+      "tolerance": "0 racks supported solely by plaster anchors; craft service loop 12-18 in where space permits, adjusted to OEM limits."
+    },
+    {
+      "trap_id": "LV_SLEEPING_COVERAGE",
+      "hazard": "A hallway test sounds loud but cannot wake a closed bedroom.",
+      "physics": "Heavy doors and plaster attenuate high-frequency sound; actual sleeping use may differ from room labels.",
+      "pro_mitigation": "Survey actual sleeping areas, required low-frequency scope and accessible notification; measure required levels at pillow with barriers closed.",
+      "tolerance": "Covered SFFD system: greatest of 75 dBA, ambient +15 dBA, or 60 s maximum +5 dBA; no pass by hallway listening."
+    }
+  ],
+  "diagnostic_decision_trees": [
+    {
+      "question_class": "Determine alarm scope and coverage",
+      "required_inputs": [
+        "occupancy/story count",
+        "all sleeping areas",
+        "existing building system",
+        "permit scope",
+        "CO sources/garages"
+      ],
+      "branches": [
+        "IF SFHC 909 thresholds or building-code system triggers apply -> THEN verify whole-building system requirements before selecting dwelling devices.",
+        "IF room is used for sleeping -> THEN include it in the smoke coverage map regardless of room label.",
+        "IF CO source, garage or source-served system exists -> THEN apply 915 location and exception checks across the affected building.",
+        "IF calculator supplies a count -> THEN treat it as preliminary only; its max(stories,hallways) simplification cannot resolve separated sleeping areas or 520 Hz applicability."
+      ],
+      "calculator_ref": "skills/trade-low-voltage/scripts/alarm_interconnect_and_poe_budget_calc.py"
+    },
+    {
+      "question_class": "Choose legal cable route and separation",
+      "required_inputs": [
+        "circuit class",
+        "power wiring method",
+        "shared boxes",
+        "rated assemblies",
+        "cable jacket listing"
+      ],
+      "branches": [
+        "IF Class 2/3 and power share an enclosure -> THEN require the applicable permitted arrangement/barrier; spacing outside does not legalize the box.",
+        "IF communications parallels power -> THEN evaluate 800.133(B) and actual exceptions; NM-sheathed power is not automatically a 2 in violation.",
+        "IF cable enters riser/plenum/wet area -> THEN select the required jacket/environmental classification before pulling.",
+        "IF script fails only its blanket 2 in check -> THEN resolve the actual code wiring method and record disposition; do not invent a waiver or alter the circuit to suit the script."
+      ],
+      "calculator_ref": "skills/trade-low-voltage/scripts/alarm_interconnect_and_poe_budget_calc.py"
+    },
+    {
+      "question_class": "Budget PoE without confusing port and device watts",
+      "required_inputs": [
+        "device negotiated classes",
+        "PSE per-port limits",
+        "total switch supply",
+        "temperature/bundles",
+        "backup runtime"
+      ],
+      "branches": [
+        "IF any port cannot supply its device class -> THEN select a compatible port or approved injector regardless of spare total watts.",
+        "IF sum of reserved PSE watts plus chosen reserve exceeds available budget -> THEN redistribute or resize the supply.",
+        "IF device needs Type 4 or a bt class above 60 W -> THEN calculate explicit class allocation; the script treats all bt entries as 60 W and is incomplete.",
+        "IF the script applies 15% reserve -> THEN identify it as a design assumption, and verify OEM startup/temperature limits independently."
+      ],
+      "calculator_ref": "skills/trade-low-voltage/scripts/alarm_interconnect_and_poe_budget_calc.py"
+    },
+    {
+      "question_class": "Resolve failed copper-link certification",
+      "required_inputs": [
+        "wiremap",
+        "physical length",
+        "pair untwist",
+        "bend/support history",
+        "test limit/adapters"
+      ],
+      "branches": [
+        "IF open/short/split pair -> THEN correct terminations to one T568 scheme at both ends and retest all pairs.",
+        "IF length exceeds 90 m permanent link or approved derated channel allowance -> THEN redesign route or add appropriate active equipment; tester NVP tolerance is not extra design length.",
+        "IF wiremap passes but NEXT/return loss fails -> THEN inspect untwist, crushed bends, mismatched components and test setup; a continuity beep is insufficient.",
+        "IF PoE drops only under load -> THEN test DC resistance/unbalance and negotiated power; calculator watt PASS cannot certify the installed link."
+      ],
+      "calculator_ref": "skills/trade-low-voltage/scripts/alarm_interconnect_and_poe_budget_calc.py"
+    },
+    {
+      "question_class": "Select and test smoke/CO system compatibility",
+      "required_inputs": [
+        "device listing",
+        "power source",
+        "interconnect family",
+        "existing/new scope",
+        "notification needs"
+      ],
+      "branches": [
+        "IF existing building system exists -> THEN coordinate approved system-compatible devices; never attach a household interconnect lead to a panel zone by guesswork.",
+        "IF hardwire/backup/interconnect is required -> THEN a sealed battery or Wi-Fi notification does not substitute.",
+        "IF R-occupancy sleeping notification requires 520 Hz -> THEN use the listed alarm/sounder arrangement and verify approved sequence; calculator bedroom count does not establish the trigger.",
+        "IF any initiated device fails to activate required peers or produces a trouble indication -> THEN keep the work open, diagnose and retest every affected initiating point."
+      ],
+      "calculator_ref": "skills/trade-low-voltage/scripts/alarm_interconnect_and_poe_budget_calc.py"
+    }
+  ],
+  "oem_category_physics": [
+    "Twisted-pair performance depends on pair geometry, impedance and resistance balance. Use listed bare-copper cable and category-matched components; copper-clad aluminum or excess untwist may pass continuity yet fail loaded PoE or certification.",
+    "PoE heating follows current squared times resistance. Warm bundles and small-gauge cable dissipate heat poorly. Check bundle/temperature limits and pair balance separately; a passing switch watt budget does not evaluate cable heating.",
+    "Media enclosures concentrate supply and UPS losses. Preserve ventilation, service access and line-voltage barriers; measure temperature with the door closed under full intended load. Do not conceal power connections behind fixed equipment.",
+    "Fiber needs clean end faces and controlled bends. Cap unused connectors, inspect/clean with appropriate tools and never look into active fiber. Bend-insensitive fiber still has a manufacturer minimum radius and pull limit.",
+    "RF performance changes after plaster, mirrors and metal cabinets are installed. Verify every listed alarm interconnect after finishes. Consumer Wi-Fi or phone notifications cannot substitute for the required local alarm path.",
+    "UL 217 smoke alarms include sensors/sounders; UL 268 system detectors require compatible panel notification. CO alarms use UL 2034 and system detectors UL 2075. Matching colors or plugs do not establish compatible interconnection.",
+    "Combined smoke/CO devices must satisfy both listings and placement rules. Electrochemical sensor life differs from battery capacity; an end-of-life indication calls for replacement. Preserve the approved smoke/CO interconnect sequence.",
+    "Doorbells require correct transformer voltage and VA. Verify device/chime compatibility, conductor drop and transformer ventilation. Video units may need their listed chime module; never improvise a bypass at line voltage."
+  ],
+  "bilingual_field_terms": [
+    {
+      "en": "low voltage",
+      "es_mx": "bajo voltaje"
+    },
+    {
+      "en": "structured cabling",
+      "es_mx": "cableado estructurado"
+    },
+    {
+      "en": "data jack",
+      "es_mx": "roseta de datos"
+    },
+    {
+      "en": "patch panel",
+      "es_mx": "panel de parcheo"
+    },
+    {
+      "en": "patch cord",
+      "es_mx": "cordón de parcheo"
+    },
+    {
+      "en": "twisted pair",
+      "es_mx": "par trenzado"
+    },
+    {
+      "en": "solid copper",
+      "es_mx": "cobre sólido"
+    },
+    {
+      "en": "cable jacket",
+      "es_mx": "forro del cable"
+    },
+    {
+      "en": "riser cable",
+      "es_mx": "cable para montante"
+    },
+    {
+      "en": "service loop",
+      "es_mx": "reserva de cable"
+    },
+    {
+      "en": "bend radius",
+      "es_mx": "radio de curvatura"
+    },
+    {
+      "en": "pull tension",
+      "es_mx": "tensión de jalado"
+    },
+    {
+      "en": "fish tape",
+      "es_mx": "guía pasacables"
+    },
+    {
+      "en": "cable label",
+      "es_mx": "etiqueta del cable"
+    },
+    {
+      "en": "wire map",
+      "es_mx": "mapa de conexiones"
+    },
+    {
+      "en": "split pair",
+      "es_mx": "par dividido"
+    },
+    {
+      "en": "continuity",
+      "es_mx": "continuidad"
+    },
+    {
+      "en": "punch-down tool",
+      "es_mx": "herramienta de impacto"
+    },
+    {
+      "en": "rack",
+      "es_mx": "rack / bastidor"
+    },
+    {
+      "en": "power supply",
+      "es_mx": "fuente de alimentación"
+    },
+    {
+      "en": "doorbell transformer",
+      "es_mx": "transformador del timbre"
+    },
+    {
+      "en": "smoke alarm",
+      "es_mx": "alarma de humo"
+    },
+    {
+      "en": "carbon monoxide alarm",
+      "es_mx": "alarma de monóxido de carbono"
+    },
+    {
+      "en": "system smoke detector",
+      "es_mx": "detector de humo del sistema"
+    },
+    {
+      "en": "alarm interconnect",
+      "es_mx": "interconexión de alarmas"
+    },
+    {
+      "en": "backup battery",
+      "es_mx": "batería de respaldo"
+    },
+    {
+      "en": "test button",
+      "es_mx": "botón de prueba"
+    },
+    {
+      "en": "sounder",
+      "es_mx": "sirena"
+    }
+  ],
+  "generalist_tool_and_consumable_kit": {
+    "tools": [
+      "Cable toner/probe suitable for the identified circuit; never connect to unknown energized wiring.",
+      "Category cable certification tester with correct permanent-link adapters and saved test limits.",
+      "PoE analyzer/load tester reading negotiated class and available port power.",
+      "Cable stripper, category-specific termination tool and inspection magnifier.",
+      "Rated pull grip, fish tape and pull-tension gauge for actual cable limit.",
+      "Borescope, utility scanner, depth-stop drill and HEPA extraction.",
+      "Laser, 25 ft tape and 1/16 in rule for route/finish datum.",
+      "Calibrated A-weighted sound-level meter for specified sleeping-area tests.",
+      "CAT-rated multimeter for qualified personnel verifying isolation and transformer voltage."
+    ],
+    "consumables_and_fasteners": [
+      "Listed 23 AWG bare-copper Category 6A cable with CMR/CMP/environmental rating selected for the actual route.",
+      "Category 6A jacks and patch-panel modules rated for selected solid conductor diameter; one T568 scheme throughout.",
+      "Factory-terminated matching-category patch cords; account for their gauge/length in channel allowance.",
+      "1/2 in wide reusable hook-and-loop ties loosely dressed; no cinched metal staples on data cable.",
+      "Listed broad cable supports/J-hooks sized for bundle fill; support intervals per cable/support instructions.",
+      "Listed low-voltage boxes/rings matching actual 3/4-1-1/8 in plaster; rated assemblies need compatible protected enclosures.",
+      "Listed 18/2 or 18/4 CL2/CL3 copper cable only where selected doorbell/control system permits gauge and class.",
+      "Listed 14/3 copper branch cable only on appropriate protected alarm circuit; larger gauge where the circuit requires it.",
+      "Firestop materials with documented cable-bundle, sleeve, annular-space and seal-depth system; ordinary foam is not interchangeable.",
+      "Machine-printed cable IDs, port labels and test-record identifiers; same label at both cable ends."
+    ],
+    "ppe_and_safety": [
+      "Lockout/tagout and verified isolation for line-voltage power supplies or alarm feeds.",
+      "Safety glasses and cut-resistant gloves for steel enclosures and rough framing.",
+      "Lead-safe containment/HEPA cleanup and exposure-appropriate respiratory protection before old plaster drilling.",
+      "Stable access platform and guarded openings; protect occupied exits and fire-system coverage during work.",
+      "Laser/fiber precautions: never look into active fiber; use proper inspection tools and contained shard disposal.",
+      "Approved impairment/outage procedure with required temporary protection before disturbing a building alarm system."
+    ]
+  },
+  "step_by_step_field_procedures": [
+    {
+      "procedure_id": "lv-survey",
+      "title": "Map pathways and preserve shared services",
+      "steps": [
+        "1. Set a laser benchmark; measure route endpoints from one corner and record finish depth.",
+        "2. Trace both ends of each riser with suitable tools; label system and ownership before disconnection.",
+        "3. Probe full-size framing, cast-iron hubs and concealed power before approving cuts.",
+        "4. Mark rated boundaries, blocking, power segregation and cable bend envelopes on the sketch.",
+        "5. Resolve unknown services and approved outage needs; drill only to verified depth/structural route."
+      ],
+      "visual_qa_cue": "Both cable ends and every wall/floor crossing have matching route identifiers."
+    },
+    {
+      "procedure_id": "lv-pull",
+      "title": "Pull category cable without deformation",
+      "steps": [
+        "1. Read actual jacket, tension, bend-radius and installation-temperature limits; select supports.",
+        "2. Record reel footage and endpoint labels; prepare a smooth pull path without sharp corners.",
+        "3. Pull with rated grip below OEM tension limit; stop and clear snags without jerking.",
+        "4. Dress broad supports loosely; preserve minimum radius and accessible service reserve.",
+        "5. Record final footage, inspect jacket and restore blocking/firestop to approved system dimensions."
+      ],
+      "visual_qa_cue": "Jacket is uncrushed, bends remain broad and labels survive at both ends."
+    },
+    {
+      "procedure_id": "lv-terminate-test",
+      "title": "Terminate and certify the installed link",
+      "steps": [
+        "1. Match endpoint IDs, category components and one T568A/B scheme.",
+        "2. Strip only OEM jacket length; preserve pair twist to its specified termination limit.",
+        "3. Seat every conductor with the specified tool; inspect contacts and strain relief.",
+        "4. Set correct category/permanent-link limit, adapters and NVP; run full certification.",
+        "5. Save reports by cable ID; correct failures and rerun the complete test."
+      ],
+      "visual_qa_cue": "Every port maps to a saved passing report; continuity-only results are not labeled certification."
+    },
+    {
+      "procedure_id": "lv-poe",
+      "title": "Verify PoE budget and worst-case operation",
+      "steps": [
+        "1. List negotiated classes, PSE reservations, per-port limits and temperature-adjusted supply budget.",
+        "2. Sum reservations plus chosen reserve; explicitly calculate bt classes instead of generic 60 W.",
+        "3. Check cable/bundle suitability and connect to compatible ports per OEM procedure.",
+        "4. Run representative maximum loads; measure negotiated delivery and closed-enclosure temperature.",
+        "5. Test restart/backup behavior; save observations and resolve all load-related dropouts."
+      ],
+      "visual_qa_cue": "Port map and budget agree with measured class negotiation; no device repeatedly restarts."
+    },
+    {
+      "procedure_id": "lv-alarm-placement",
+      "title": "Install alarms to a room-by-room coverage plan",
+      "steps": [
+        "1. Map actual sleeping areas, stories, CO sources and garage; determine building-system scope.",
+        "2. Select State Fire Marshal-listed compatible devices and required power/notification scheme.",
+        "3. Tape-measure listing/code offsets from ceiling, cooking, bath openings and supply air; record them.",
+        "4. Isolate hardwire supplies; qualified personnel verify absence of voltage and use marked terminal torque.",
+        "5. Mount, restore and check normal/backup indications; retain temporary protection until commissioning passes."
+      ],
+      "visual_qa_cue": "Coverage map matches installed IDs; location measurements and compatible-device schedule are complete."
+    },
+    {
+      "procedure_id": "lv-alarm-commission",
+      "title": "Test initiation, interconnection and sleeping notification",
+      "steps": [
+        "1. Follow approved occupant/operator notification and monitoring test/impairment procedure.",
+        "2. Initiate each device by approved test method; verify all required peers and panel indications.",
+        "3. Test power-loss backup and supervision; never use flame or vehicle exhaust as test sources.",
+        "4. Measure required pillow sound with barriers closed; verify applicable 520 Hz/visual features.",
+        "5. Restore monitoring/normal state, remove test covers and deliver each result plus maintenance instructions."
+      ],
+      "visual_qa_cue": "All initiation points have recorded results and panel/device indicators return to normal."
+    }
+  ],
+  "common_diy_and_generalist_mistakes": [
+    {
+      "mistake": "Trusting calculator alarm count as a layout.",
+      "consequence": "Separate sleeping areas or building-system duties are missed.",
+      "master_craft_fix": "Count actual required locations on a plan; independently establish power, interconnect and notification scope."
+    },
+    {
+      "mistake": "Calling 2 in beside all NM an absolute code rule.",
+      "consequence": "Valid routes are rejected while shared enclosure violations go unnoticed.",
+      "master_craft_fix": "Apply 725.136/800.133 exceptions to the actual classes and wiring methods; state EMI preferences separately."
+    },
+    {
+      "mistake": "Mixing alarm brands/plugs because wires have matching colors.",
+      "consequence": "Interconnection fails or damages devices.",
+      "master_craft_fix": "Use the documented compatible family or approved interface and test from every initiating point."
+    },
+    {
+      "mistake": "Using copper-clad aluminum for PoE.",
+      "consequence": "Resistance, heating and voltage loss exceed expectations.",
+      "master_craft_fix": "Use listed bare-copper cable and certify the installed category link; verify resistance balance under the chosen test plan."
+    },
+    {
+      "mistake": "Cinching ties and leaving excess untwist.",
+      "consequence": "Pair geometry fails NEXT/return-loss tests.",
+      "master_craft_fix": "Redress broad supports and reterminate to OEM limits; repeat the full certification report."
+    },
+    {
+      "mistake": "Assuming a passing wiremap certifies gigabit or PoE service.",
+      "consequence": "High-frequency performance or current balance remains untested.",
+      "master_craft_fix": "Use correct category certification and loaded PoE tests appropriate to the design."
+    },
+    {
+      "mistake": "Disabling a nuisance smoke alarm.",
+      "consequence": "Required coverage disappears.",
+      "master_craft_fix": "Check contamination, age, listing and location; correct the cause while maintaining approved protection."
+    },
+    {
+      "mistake": "Using ordinary foam around shared floor cable holes.",
+      "consequence": "Unverified fire and smoke paths remain.",
+      "master_craft_fix": "Install the matched approved firestop/blocking detail and record system, fill and seal depth before concealment."
+    }
+  ],
+  "inspection_pass_criteria": [
+    "Permit edition, occupancy, whole-building alarm triggers and existing-system responsibilities are documented.",
+    "Smoke/CO coverage is mapped by actual sleeping use and applicable source/garage exposure; calculator count is not the sole basis.",
+    "Devices have correct State Fire Marshal/listing approval, compatibility, power/backup and required interconnection.",
+    "Each initiating point activates required peers/sequence; supervision, backup and monitoring restore to normal.",
+    "Covered sleeping notification meets measured pillow-level criteria with doors closed; frequency/visual requirements are evaluated by scope.",
+    "Power/data segregation, jacket classification, supports and OEM bend/pull limits are verified along the route.",
+    "All required fireblocking/rated penetrations match the approved system; acoustic isolation is not bridged.",
+    "Permanent-link/channel limits and complete certification reports match cable/port labels.",
+    "PoE per-port and total class allocations, bundle conditions and backup behavior pass the documented load test.",
+    "Service access, equipment anchorage, labels, normal indicators and maintenance instructions are complete before closeout."
+  ]
+}

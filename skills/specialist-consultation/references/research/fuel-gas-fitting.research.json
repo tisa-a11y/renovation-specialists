@@ -1,0 +1,497 @@
+{
+  "schema_version": "2.0.0",
+  "pack_id": "plumbing-and-piping.fuel-gas-fitting",
+  "suite_id": "plumbing-and-piping",
+  "subspec_id": "fuel-gas-fitting",
+  "jurisdiction_baseline": "2025 California Title 24 CPC/CMC with 2025 SFPC (Ordinance 226-25) and SFEC (Ordinance 228-25), operative January 1, 2026. Research checked November 30, 2026. Verify permit edition, occupancy, approved scope and utility conditions. Code minimums, OEM requirements and labelled craft targets are distinct.",
+  "building_archetype": "1900–1930 SF Victorian/Edwardian wood-frame stacked flats, usually R-2; smaller R-3 buildings also occur. Survey actual rough Douglas fir, balloon framing, lath/three-coat plaster, iron gas branches, cast-iron hub stacks and shared acoustic/fire separations; do not assume modern nominal construction.",
+  "primary_sources": [
+    {
+      "authority": "2025 SFPC; DBI code-adoption packet",
+      "section": "1210.3(7), exterior aboveground piping; https://media.api.sf.gov/documents/2025_SF_Plumbing_Code.pdf#page=16",
+      "verified_rule": "Adoption redline specifies galvanized iron or steel with galvanized fittings for exterior gas piping except where otherwise regulated. Do not assume paint makes black steel compliant. Final codified paragraph was not retrieved: confirm it before permit release."
+    },
+    {
+      "authority": "2025 CPC; Sacramento Building Division, revision January 1, 2026",
+      "section": "CPC 318.2/318.5 gauge rules; ordinary gas test; https://www.cityofsacramento.gov/content/dam/portal/cdd/Building/Forms/CDD-0310_PGE-Safety-Inspection-Guidelines.pdf",
+      "verified_rule": "Ordinary low-pressure test: >=10 psi for >=15 minutes without loss; gauge divisions <=0.10 psi and full scale <=2x pressure. A 0–15 psi gauge passes, 0–30 does not. Current municipal enforcement guidance corroborates CPC practice, not SF-specific procedure. Confirm applicable higher-pressure/welded test separately."
+    },
+    {
+      "authority": "2025 CPC and NFPA 54 as incorporated; code text reproduced by Shasta Lake Building Division",
+      "section": "1212.6; NFPA 54 9.6.5 and 9.6.5.1; https://www.cityofshastalake.gov/DocumentCenter/View/2733/Sediment-Trap-2025-California-Codes",
+      "verified_rule": "An approved accessible shutoff must serve one appliance, be within 6 ft and upstream of its connector. Provide the required downstream disconnect arrangement; distance alone does not establish accessibility."
+    },
+    {
+      "authority": "2025 CPC and NFPA 54 as incorporated; reproduced code text",
+      "section": "1212.9 and Figure 1212.9; NFPA 54 9.6.8; https://www.cityofshastalake.gov/DocumentCenter/View/2733/Sediment-Trap-2025-California-Codes",
+      "verified_rule": "Required traps go downstream of shutoff near appliance, using a tee with capped bottom nipple or approved equivalent; figure shows >=3 in. Ranges, dryers and specified illuminating/fireplace/outdoor-cooking appliances are excepted. OEM instructions can still require a trap."
+    },
+    {
+      "authority": "2025 SFEC; SF Board of Supervisors; CEC/NFPA 70 interface",
+      "section": "Ordinance 228-25 adoption; CEC 250.104(B), 250.52(B)(1); https://sfbos.org/sites/default/files/o0228-25.pdf ; https://www.iccsafe.org/building-safety-journal/bsj-technical/codenotes-bonding-of-corrugated-stainless-steel-tubing-gas-piping-systems/",
+      "verified_rule": "SFEC adopts 2025 CEC with amendments. Bond gas piping likely to become energized; gas pipe is not a grounding electrode. Do not apply legacy-CSST bonding requirements indiscriminately to rigid pipe or listed arc-resistant CSST."
+    },
+    {
+      "authority": "Gastite manufacturer installation guide; OEM-specific example, not a universal CSST rule",
+      "section": "January 2020 guide 4.10, printed page 71; https://www.gastite.com/downloads/pdfs/gastite_di_guide.pdf",
+      "verified_rule": "This OEM legacy-CSST example requires >=6 AWG copper equivalent, <=75 ft conductor and UL 467 clamp on a rigid component downstream of meter. Its arc-resistant system differs. Identify actual listing and current instructions; color alone is insufficient."
+    },
+    {
+      "authority": "2025 CBC, California Title 24 Part 2; ICC publication",
+      "section": "1206.2 airborne sound; https://codes.iccsafe.org/content/CABC2025P1/chapter-12-interior-environment",
+      "verified_rule": "Applicable dwelling separations require laboratory STC >=50 or field NNIC >=45 under the stated test methods. Pipe isolation does not certify an assembly; restore penetrations and resilient details. Confirm existing-building alteration applicability."
+    },
+    {
+      "authority": "EPA Renovation, Repair and Painting Rule",
+      "section": "40 CFR 745.83 and 745.85; https://www.epa.gov/lead/frequent-questions-about-renovations-covered-rrp-rule",
+      "verified_rule": "RRP minor-repair limits: 6 sq ft interior per room and 20 sq ft exterior, aggregating related work over 30 days. Demolition, window replacement and prohibited practices have exceptions to this exemption. Vacancy does not exempt rental housing."
+    },
+    {
+      "authority": "Cal/OSHA construction lead standard",
+      "section": "8 CCR 1532.1(b), (c), (d), (i); https://www.dir.ca.gov/Title8/1532_1.html",
+      "verified_rule": "Lead action level 2 micrograms/m3 and PEL 10 micrograms/m3, 8-hour TWA. Assess exposure and trigger-task interim protection before disturbing old coatings; maintain hygiene and separate clothing. RRP area exemptions do not waive worker protection."
+    },
+    {
+      "authority": "Cal/OSHA construction silica standard",
+      "section": "8 CCR 1532.3(c), Table 1, and (d); https://www.dir.ca.gov/Title8/1532_3.html",
+      "verified_rule": "Use task-specific Table 1 controls or exposure assessment for silica-generating access cuts. Action level 25 micrograms/m3; PEL 50 micrograms/m3, 8-hour TWA. Dust masks do not replace required engineering controls or fit-tested respirators."
+    }
+  ],
+  "field_physics_and_edwardian_traps": [
+    {
+      "trap_id": "FULL_DIMENSION_TIMBER",
+      "hazard": "Overcut or split old framing.",
+      "physics": "Full-dimension rough Douglas fir may be 2 in thick but checked, previously notched or weakened.",
+      "pro_mitigation": "Measure actual cross section and existing cuts; route parallel to joists or use an approved structural detail.",
+      "tolerance": "Zero unreviewed cuts in damaged/engineered members; record bore and edge distances to 1/16 in."
+    },
+    {
+      "trap_id": "PLASTER_DATUM_DRIFT",
+      "hazard": "Shutoff conflicts with appliance or trim.",
+      "physics": "Lath plus three-coat lime/gypsum plaster varies 3/4–1-1/8 in before tile.",
+      "pro_mitigation": "Mock up finish layers and appliance utility pocket, including lever sweep and union removal.",
+      "tolerance": "Measure to 1/16 in; entire assembly fits actual OEM envelope, never a universal stub height."
+    },
+    {
+      "trap_id": "BALLOON_CHASE",
+      "hazard": "Leak or fire travels between stacked flats.",
+      "physics": "Balloon cavities connect basement and attic; room-face closure misses vertical bypasses.",
+      "pro_mitigation": "Restore approved fireblocking and rated penetration system above/below access.",
+      "tolerance": "Zero unapproved bypasses; annular gap, backing and sealant depth match listed detail."
+    },
+    {
+      "trap_id": "SLOPED_FLOOR_RANGE",
+      "hazard": "Appliance movement pinches connector.",
+      "physics": "Settled floors plus leveling feet change the rear pocket and anti-tip engagement.",
+      "pro_mitigation": "Set final support plane and restraint, then mock up full service travel with gas off.",
+      "tolerance": "Zero kink/tension/sharp contact; finish thickness and foot adjustment are measured."
+    },
+    {
+      "trap_id": "CAST_IRON_STACK_CONTACT",
+      "hazard": "Gas tube rubs cast-iron hub stack.",
+      "physics": "Heavy stacks move with heat and settlement; hub edges abrade thin tubing.",
+      "pro_mitigation": "Use independent supports and actual gas-system separation requirements.",
+      "tolerance": "Zero support from DWV and no contact through permitted movement."
+    },
+    {
+      "trap_id": "SEISMIC_STORY_DRIFT",
+      "hazard": "Story drift loads fittings and controls.",
+      "physics": "Timber floors and masonry foundations move differently during seismic action.",
+      "pro_mitigation": "Provide approved restraint and listed movement transitions without hanging vulnerable loops.",
+      "tolerance": "Zero forced alignment or field-bent threaded steel; bend radius meets listing."
+    },
+    {
+      "trap_id": "ACOUSTIC_FLANK",
+      "hazard": "Vibration flanks acoustic separation.",
+      "physics": "Rigid clamps and mortar-packed holes bypass STC/IIC assemblies.",
+      "pro_mitigation": "Use compatible resilient supports and firestop; preserve resilient channels.",
+      "tolerance": "Zero unintended rigid bridge; STC/NNIC/IIC remain whole-assembly criteria."
+    },
+    {
+      "trap_id": "MARINE_FOG",
+      "hazard": "Exterior corrosion and uncured seals.",
+      "physics": "Marine fog wets cold surfaces and slows sealant cure beneath a dry skin.",
+      "pro_mitigation": "Use SF-approved exterior materials and dry compatible substrates; follow temperature/RH limits.",
+      "tolerance": "No wet substrate unless permitted; cure follows OEM conditions, not assumed 24 hours."
+    },
+    {
+      "trap_id": "TEST_TEMPERATURE",
+      "hazard": "Temperature masks a pressure leak.",
+      "physics": "At about room temperature a sealed 10 psi gauge test changes roughly 0.08 psi per 1 C.",
+      "pro_mitigation": "Stabilize first, shade gauge and record temperatures; investigate any drop.",
+      "tolerance": ">=15 minutes without observed loss on <=0.10 psi divisions for ordinary test."
+    },
+    {
+      "trap_id": "LOW_PRESSURE_CAPACITY",
+      "hazard": "Appliances starve under shared load.",
+      "physics": "Friction, restrictive connectors and meter/regulator losses consume pressure budget.",
+      "pro_mitigation": "Sum downstream loads and measure static/full-load inlet pressures.",
+      "tolerance": "Every appliance remains within its inlet range; tightness test proves no flow capacity."
+    }
+  ],
+  "diagnostic_decision_trees": [
+    {
+      "question_class": "Choose a valid sizing method before using the calculator",
+      "required_inputs": [
+        "fuel",
+        "pipe material and inside diameter",
+        "delivery pressure and allowable drop",
+        "meter-to-farthest developed length",
+        "downstream BTU/h",
+        "utility heating value"
+      ],
+      "branches": [
+        "IF fuel/material differs from natural-gas Schedule 40 metallic pipe -> THEN select another sizing method; do not use this calculator.",
+        "IF length <=0 or >200 ft, or demand/heating value <=0 -> THEN reject inputs.",
+        "IF domain fits -> THEN sum downstream BTU/h, divide by utility BTU/ft3, round demand up and use next longer table column.",
+        "IF source table header/capacities are unverified -> THEN output is provisional. Script labels its table 0.5 in w.c.; transcription needs independent checking."
+      ],
+      "calculator_ref": "skills/trade-gas-fitting/scripts/gas_pipe_btu_sizing_calc.py"
+    },
+    {
+      "question_class": "Diagnose a low-pressure complaint",
+      "required_inputs": [
+        "static inlet pressure",
+        "simultaneous full-load pressure",
+        "regulator outlet pressure",
+        "connector length/capacity",
+        "segment load map"
+      ],
+      "branches": [
+        "IF static pressure exceeds OEM maximum -> THEN isolate and correct pressure control before operation.",
+        "IF meter pressure holds but appliance pressure falls under full load -> THEN inspect valve/connector restrictions and segment capacity.",
+        "IF meter outlet pressure falls -> THEN obtain utility/regulator diagnosis; do not adjust utility equipment.",
+        "IF inlet passes but combustion fails -> THEN diagnose appliance/vent/air supply; pipe sizing alone cannot decide."
+      ],
+      "calculator_ref": "skills/trade-gas-fitting/scripts/gas_pipe_btu_sizing_calc.py"
+    },
+    {
+      "question_class": "Release an ordinary low-pressure rough gas test",
+      "required_inputs": [
+        "test boundary sketch",
+        "component pressure ratings",
+        "test medium",
+        "gauge full scale and divisions",
+        "start/end readings and temperatures",
+        "elapsed minutes"
+      ],
+      "branches": [
+        "IF controls/meter/regulators face pressure beyond rating -> THEN disconnect or positively isolate before test.",
+        "IF test medium is oxygen/fuel gas -> THEN reject; select permitted air/inert medium.",
+        "IF 10 psi test gauge scale >20 psi or divisions >0.10 psi -> THEN replace gauge.",
+        "IF pressure <10 psi, duration <15 minutes or any loss -> THEN fail, depressurize, repair and repeat.",
+        "IF passing -> THEN record witnessed test. Calculator has no test function; its <=0.2 psi embedded gauge note is wrong for this test."
+      ],
+      "calculator_ref": "skills/trade-gas-fitting/scripts/gas_pipe_btu_sizing_calc.py"
+    },
+    {
+      "question_class": "Determine shutoff, connector and sediment-trap arrangement",
+      "required_inputs": [
+        "appliance category and listing",
+        "integral trap presence",
+        "valve-to-appliance distance",
+        "service-access envelope",
+        "connector listing"
+      ],
+      "branches": [
+        "IF valve is inaccessible or >6 ft from appliance -> THEN relocate.",
+        "IF connector crosses prohibited wall/floor/partition or is concealed -> THEN extend rigid distribution to correct termination.",
+        "IF CPC exception applies and OEM requires no trap -> THEN no blanket trap mandate.",
+        "IF trap required -> THEN install correct downstream change-of-direction tee and serviceable bottom cap. Calculator does not validate layout."
+      ],
+      "calculator_ref": "skills/trade-gas-fitting/scripts/gas_pipe_btu_sizing_calc.py"
+    },
+    {
+      "question_class": "Resolve legacy CSST or mixed-material bonding",
+      "required_inputs": [
+        "readable tubing listing",
+        "manufacturer installation edition",
+        "extent of legacy CSST",
+        "bond clamp location",
+        "conductor material/size/length",
+        "electrical grounding system"
+      ],
+      "branches": [
+        "IF CSST identity/listing unknown -> THEN hold concealment and identify; color is insufficient.",
+        "IF system requires dedicated bonding -> THEN electrical trade installs listed clamp on approved rigid metal and specified conductor.",
+        "IF arc-resistant listing differs -> THEN apply actual instructions plus CEC/SFEC.",
+        "IF isolated ground rod is proposed -> THEN reject; integrate with building electrode system. Calculator checks no bonding criteria."
+      ],
+      "calculator_ref": "skills/trade-gas-fitting/scripts/gas_pipe_btu_sizing_calc.py"
+    }
+  ],
+  "oem_category_physics": [
+    "Tapered NPT pipe threads seal by engagement and compatible compound; nominal pipe size is not outside diameter. Cut square, ream and clear chips. Counterhold fittings; backing off for alignment can spoil a seal. No universal torque exists.",
+    "Appliance connector capacity depends on fuel, actual length and allowed pressure drop; nominal 1/2-in connector is not equivalent to Schedule 40 pipe. Use its published capacity, bend radius and replacement rules; never join connectors in series.",
+    "CSST is a listed distribution system, not an appliance hose. Match tubing, fittings, preparation and strike protection to one approved system. Corrugations change friction, so steel capacity charts cannot size it.",
+    "Regulators need adequate inlet pressure at design flow, correct orientation and approved venting. A vent limiter is not universally allowed outdoors or in every orientation. Never cap a vent or adjust utility-owned equipment.",
+    "Appliance diaphragms tolerate far less than rough test pressure. A closed valve is not automatically a rated boundary; follow disconnection/isolation instructions and use rated caps to protect controls before testing.",
+    "Sediment traps divert flow above a bottom collection pocket. A straight-through tee with a dead-end leg may not provide required geometry. Condensate drips have a different purpose. Keep bottom caps serviceable.",
+    "Flare joints seal on mating metal seats, not swivel threads. Tape or compound on a seat prevents contact and contaminates controls. Seal only separate tapered threads where permitted; counterhold the body.",
+    "Excess-flow valves respond to rate, not every small leak. Incorrect capacity can trip during startup; pinholes may not trigger. Verify direction, pressure and flow rating instead of removing a device to hide restriction."
+  ],
+  "bilingual_field_terms": [
+    {
+      "en": "gas shutoff valve",
+      "es_mx": "llave de paso del gas"
+    },
+    {
+      "en": "appliance connector",
+      "es_mx": "conector flexible para el aparato"
+    },
+    {
+      "en": "rigid gas pipe",
+      "es_mx": "tubo rígido para gas"
+    },
+    {
+      "en": "pipe nipple",
+      "es_mx": "niple"
+    },
+    {
+      "en": "sediment trap",
+      "es_mx": "trampa de sedimentos"
+    },
+    {
+      "en": "capped bottom nipple",
+      "es_mx": "niple inferior con tapón"
+    },
+    {
+      "en": "pressure test",
+      "es_mx": "prueba de presión"
+    },
+    {
+      "en": "no pressure loss",
+      "es_mx": "sin caída de presión"
+    },
+    {
+      "en": "pressure gauge",
+      "es_mx": "manómetro de carátula"
+    },
+    {
+      "en": "water-column manometer",
+      "es_mx": "manómetro en pulgadas de columna de agua"
+    },
+    {
+      "en": "test plug",
+      "es_mx": "tapón para prueba"
+    },
+    {
+      "en": "thread sealant",
+      "es_mx": "sellador para roscas"
+    },
+    {
+      "en": "tapered pipe thread",
+      "es_mx": "rosca cónica de tubería"
+    },
+    {
+      "en": "flare connection",
+      "es_mx": "conexión abocinada"
+    },
+    {
+      "en": "counterhold wrench",
+      "es_mx": "llave de respaldo"
+    },
+    {
+      "en": "pipe wrench",
+      "es_mx": "llave Stillson"
+    },
+    {
+      "en": "pipe reamer",
+      "es_mx": "escariador para tubo"
+    },
+    {
+      "en": "developed length",
+      "es_mx": "longitud desarrollada del recorrido"
+    },
+    {
+      "en": "downstream",
+      "es_mx": "aguas abajo, hacia el aparato"
+    },
+    {
+      "en": "upstream",
+      "es_mx": "aguas arriba, hacia el medidor"
+    },
+    {
+      "en": "gas meter",
+      "es_mx": "medidor de gas"
+    },
+    {
+      "en": "regulator vent",
+      "es_mx": "respiradero del regulador"
+    },
+    {
+      "en": "bonding jumper",
+      "es_mx": "puente de unión equipotencial"
+    },
+    {
+      "en": "grounding electrode system",
+      "es_mx": "sistema de electrodos de puesta a tierra"
+    },
+    {
+      "en": "pipe hanger",
+      "es_mx": "abrazadera de soporte"
+    },
+    {
+      "en": "strike plate",
+      "es_mx": "placa protectora contra clavos y tornillos"
+    },
+    {
+      "en": "finished floor level",
+      "es_mx": "nivel de piso terminado"
+    },
+    {
+      "en": "finished wall face",
+      "es_mx": "cara del muro terminado"
+    }
+  ],
+  "generalist_tool_and_consumable_kit": {
+    "tools": [
+      "0–15 psi test gauge with <=0.10 psi graduations; verify zero and working condition.",
+      "Differential manometer reading inches water column, ranged for inlet/manifold pressure; zero before use.",
+      "Two pipe wrenches and smooth-jaw brass-fitting wrench; counterhold every stressed joint.",
+      "Pipe cutter/threader and reamer for selected Schedule 40 size; inspect thread dies.",
+      "25-ft tape to 1/16 in, laser and rigid utility-pocket template.",
+      "Calibrated torque wrench for published clamp/fitting values; distinguish in-lb from ft-lb.",
+      "Calibrated combustible-gas detector and approved leak-detection solution.",
+      "Pressure-rated test manifold and controlled air source; thermometer, timer and camera."
+    ],
+    "consumables_and_fasteners": [
+      "ASTM A53 Schedule 40 steel in design-selected sizes; resolve SF exterior galvanized requirement.",
+      "ASME B16.3 malleable-iron threaded fittings and rated caps/plugs matched to fuel service.",
+      "Fuel-compatible thread compound, only on joint types permitted by instructions.",
+      "Listed ANSI Z21.24/CSA appliance connector sized by length and BTU/h capacity.",
+      "Approved quarter-turn gas shutoff with nondisplaceable member and correct pressure rating.",
+      "Actual CSST system listed strike plates/sleeves; generic 16-ga nail plates are not equivalent.",
+      "UL 467 clamp and >=6 AWG copper only where actual legacy-CSST bonding design requires.",
+      "MSS SP-58 compatible supports; 3/8-in rod and matching hardware where approved by load design.",
+      "No. 10 x 2-1/2-in structural screws for approved support blocking; verify embedment/capacity, never drywall screws."
+    ],
+    "ppe_and_safety": [
+      "Eye/cut protection; no loose gloves at rotating threading machinery contrary to tool instructions.",
+      "Lead-safe containment/HEPA cleanup and required fit-tested respiratory protection; assess suspect asbestos first.",
+      "Gas odor/hiss/alarm: stop, leave affected area, contact utility/emergency response from safe location.",
+      "Rated barriers/tags for test boundaries; never tighten or disassemble under pressure.",
+      "Secure inert-gas cylinders and prevent oxygen displacement; never test with oxygen or find leaks with flame."
+    ]
+  },
+  "step_by_step_field_procedures": [
+    {
+      "procedure_id": "gas-survey",
+      "title": "Trace service and establish the finished utility envelope",
+      "steps": [
+        "1. Confirm permit scope, code edition and service-interruption responsibility; read meter tags without loosening fittings.",
+        "2. Trace meter to every affected outlet, sketch tees/shutoffs and resolve every branch leaving the dwelling.",
+        "3. Mark laser benchmark; for finished-floor height H and build-up t, rough-floor mark is H+t. Write datum beside marks.",
+        "4. Measure wall layers to 1/16 in; template the actual OEM pocket, lever sweep and connector/union service space.",
+        "5. Inspect framing cuts, cast-iron contact and rated separations; mark no-cut zones and photograph the scaled route."
+      ],
+      "visual_qa_cue": "Scaled branch sketch and finished-plane pocket template agree."
+    },
+    {
+      "procedure_id": "gas-size",
+      "title": "Build and independently check the segment load schedule",
+      "steps": [
+        "1. List each appliance maximum BTU/h, fuel and inlet range from rating plates.",
+        "2. Measure developed centerline lengths, including vertical travel and method-required fitting allowance.",
+        "3. Sum all downstream loads per segment; obtain utility heating value and pressure, never silently accept 1100 BTU/ft3 default.",
+        "4. Run catalog script with --longest-ft, --btu and --heating-value only in its domain; use next longer column.",
+        "5. Independently verify table header/capacity, then meter/regulator/connector limits. Calculator PASS cannot release design without this comparison."
+      ],
+      "visual_qa_cue": "Each segment has load, length column and verified source-table capacity."
+    },
+    {
+      "procedure_id": "gas-steel-assembly",
+      "title": "Assemble supported threaded piping without loading old fittings",
+      "steps": [
+        "1. After approved isolation and safe-condition verification, support retained/new piping and protect open ends.",
+        "2. Measure actual fitting take-up, cut square, ream bore and remove chips; reject torn/crossed threads.",
+        "3. Apply compatible sealant only to permitted tapered threads; keep flare seats bare.",
+        "4. Counterhold fitting while turning new pipe; stop if retained branch rotates or alignment requires bending.",
+        "5. Attach approved supports to sound structure, install protection/firestop and cap unused outlets. Leave required joints exposed for inspection."
+      ],
+      "visual_qa_cue": "Pipe is supported, unstressed, capped and visible for inspection."
+    },
+    {
+      "procedure_id": "gas-rough-test",
+      "title": "Prepare and witness the ordinary piping test",
+      "steps": [
+        "1. Sketch test boundary; disconnect or positively isolate meter, regulators, appliances and every pressure-sensitive component.",
+        "2. For ordinary 10 psi test fit working 0–15 psi gauge with <=0.10 psi divisions; verify zero and permitted air/inert medium.",
+        "3. Raise pressure gradually, isolate source and allow thermal stabilization before starting timer.",
+        "4. Record pressure/temperature/time; hold >=15 minutes without loss. Higher-pressure/welded piping needs its own prescribed category.",
+        "5. If pressure drops, fail and depressurize before repair/retest. Photograph start/end and obtain required inspection before concealment."
+      ],
+      "visual_qa_cue": "Gauge scale, boundary, start/end times and temperatures are legible."
+    },
+    {
+      "procedure_id": "gas-appliance-connection",
+      "title": "Install accessible appliance connections and preserve service movement",
+      "steps": [
+        "1. With gas isolated, verify final floor/wall template and install appliance anti-tip/restraint hardware.",
+        "2. Locate approved accessible shutoff within 6 ft, upstream of connector, with full lever/service clearance.",
+        "3. Check CPC trap exception and OEM instructions; where required install correct downstream tee/bottom cap geometry.",
+        "4. Select new listed connector by actual length/capacity; seal tapered threads only, keeping flare seats bare.",
+        "5. Move to final position without kink, strain or hot/sharp contact; verify restraint. Qualified trade restores/purges and leak-checks final disturbed joints."
+      ],
+      "visual_qa_cue": "Accessible valve, required trap, unstrained connector and engaged restraint visible."
+    },
+    {
+      "procedure_id": "gas-commission",
+      "title": "Separate tightness approval from operating performance",
+      "steps": [
+        "1. Confirm accepted rough test, approved final assembly, utility release and correct fuel configuration. This procedure is not purge instructions.",
+        "2. Qualified personnel zero/connect manometer at approved port; compare static inlet reading with actual appliance range.",
+        "3. Operate simultaneous design load and record critical dynamic inlet pressures; investigate restrictions or capacity deficiencies.",
+        "4. Coordinate combustion-air/vent/draft checks under relevant exhaust conditions using required instruments.",
+        "5. Close test ports to published torque where supplied, leak-check disturbed points, restore guards and record inspection/operating evidence."
+      ],
+      "visual_qa_cue": "Static/full-load readings match appliance limits; test ports closed and checked."
+    }
+  ],
+  "common_diy_and_generalist_mistakes": [
+    {
+      "mistake": "Using 0.2 psi divisions or 0–30 psi gauge at 10 psi.",
+      "consequence": "Invalid test resolution/range.",
+      "master_craft_fix": "Use <=0.10 psi divisions, scale <=20 psi; verify actual test category."
+    },
+    {
+      "mistake": "Sizing trunk for only the new appliance.",
+      "consequence": "Full-load pressure collapses.",
+      "master_craft_fix": "Sum all downstream inputs; check actual material, pressure, developed length and utility heating value."
+    },
+    {
+      "mistake": "Testing through appliance controls.",
+      "consequence": "Diaphragms/regulators are damaged.",
+      "master_craft_fix": "Verify ratings; disconnect or positively isolate with rated test boundaries."
+    },
+    {
+      "mistake": "Tape on flare seat or no counterhold.",
+      "consequence": "Seat leaks or retained branch rotates.",
+      "master_craft_fix": "Bare clean flare seats; seal permitted tapered threads and counterhold fittings."
+    },
+    {
+      "mistake": "Trap required everywhere or nowhere.",
+      "consequence": "Obstructed service or unprotected controls.",
+      "master_craft_fix": "Apply CPC exceptions plus OEM; use correct downstream change-of-direction geometry."
+    },
+    {
+      "mistake": "Concealed appliance connector as distribution.",
+      "consequence": "Abrasion and inaccessible leaks.",
+      "master_craft_fix": "Extend approved rigid distribution to accessible termination, then use listed connector."
+    }
+  ],
+  "inspection_pass_criteria": [
+    "Permit edition, occupancy, approved scope and SF electrification applicability resolved before gas additions.",
+    "All affected meter/branch identities traced and permanently tagged; zero uncertain cross-feed or uncapped outlet.",
+    "Fuel/pressure-compatible material and joint methods; SF exterior galvanized requirement verified in adopted text.",
+    "Every segment has downstream load, developed length and independently verified chart capacity; meter/regulator/connector also checked.",
+    "Ordinary test >=10 psi for >=15 minutes without loss; gauge <=0.10 psi divisions, scale <=2x test pressure; correct category for higher-pressure/welded systems.",
+    "Positive test boundary protects meter/regulators/controls; final test-port closures leak-checked.",
+    "Accessible shutoffs within 6 ft; listed connectors in permitted locations with adequate capacity and no strain/abrasion/heat contact.",
+    "Trap requirement based on category and OEM; required downstream trap geometry and cap access verified.",
+    "CSST identity, system fittings, strike protection, bend radius and electrical bonding independently checked.",
+    "Approved framing/support/seismic details; no support from DWV or unintended rigid acoustic bridge.",
+    "Fireblocking and rated penetrations restored to listed backing/depth/annular-space detail before concealment.",
+    "Full-load pressure inside appliance range; venting/air/combustion/restraint checks pass separately from rough tightness test."
+  ]
+}

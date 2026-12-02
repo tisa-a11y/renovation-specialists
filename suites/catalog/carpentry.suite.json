@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.1.0",
+  "suite_id": "carpentry",
+  "general_trade": "Carpentry, Structural Framing & Architectural Millwork",
+  "license_class": "CSLB B / C-5 Framing & Rough Carpentry / C-6 Cabinet, Millwork & Finish Carpentry",
+  "general_agent_id": "finish-carpenter",
+  "general_skill_id": "trade-carpentry",
+  "prohibited_project_hardcoding": true,
+  "general_invariants": [
+    "Measure actual rough-sawn Edwardian vs modern S4S lumber dimensions on site before computing structural notch/bore limits.",
+    "Declare explicit measure_boundary (wall_to_wall, clear_between_casings, to_outer_casing, rough_opening, aff, subfloor) on every cut and layout.",
+    "Run laser plumb and floor high-point benchmarks before cutting finish stock; cope inside 90-deg running-trim corners.",
+    "Enforce EPA RRP and SF DBI pre-1979 lead-safe containment and HEPA extraction whenever disturbing painted historic wood.",
+    "Keep 100% of project-specific room coordinates, SKUs, crew names, and active holds in removable ProjectContextOverlay files."
+  ],
+  "cross_trade_interfaces": [
+    {
+      "partner_suite_id": "electrical",
+      "handoff_contract": "Verify electrical box cover-plate envelopes and backside panel no-screw zones before finalizing bay stiles or cabinet blocking."
+    },
+    {
+      "partner_suite_id": "mechanical-hvac",
+      "handoff_contract": "Verify CMC 304.4 attic hatch clear appliance passage, <=20 ft catwalk, and CMC 504.4.1 100 sq in net-free louver area."
+    },
+    {
+      "partner_suite_id": "wet-areas-and-tile",
+      "handoff_contract": "Install and prime solid wood window/door casings and tub/niche framing blocking before wet-wall backer and waterproofing."
+    }
+  ],
+  "subspecializations": [
+    {
+      "subspec_id": "rough-and-attic-framing",
+      "title": "Rough Framing, Sawn Joists, Balloon Fireblocking & Attic Catwalks",
+      "parent_suite_id": "carpentry",
+      "agent_ids": [
+        "framing-carpenter",
+        "structural-engineer",
+        "decks-fencing",
+        "pest-dryrot",
+        "restoration-carpenter"
+      ],
+      "skill_ids": [
+        "trade-framing-structural",
+        "trade-structural-seismic",
+        "trade-decks-exterior-stairs-fencing",
+        "trade-pest-termite-dryrot"
+      ],
+      "research_pack": "suites/research/rough-and-attic-framing.research.json",
+      "playbooks": [
+        "skills/trade-framing-structural/references/edwardian-balloon-framing-joists-and-fireblocking.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/trade-framing-structural/scripts/joist_notch_bore_and_catwalk_check.py",
+          "cli_example": "python3 \"skills/trade-framing-structural/scripts/joist_notch_bore_and_catwalk_check.py\" walkway --hx 124 --hy 74 --fx 174 --fy 213.5 --headroom-in 66",
+          "tests": "skills/trade-framing-structural/tests/test_joist_check.py"
+        }
+      ],
+      "hold_point_gates": [
+        "STOP before cutting any ceiling joist or bearing stud until joist direction, span, and header trimmer bearing are tape-verified with photo.",
+        "Verify 100% of balloon-frame stud bays, soffits, and top-plate bores are fireblocked (CBC 718.2) before close-in."
+      ],
+      "overlay_slot": "rough-and-attic-framing"
+    },
+    {
+      "subspec_id": "millwork-paneling-moulding",
+      "title": "Wainscot, Picture-Frame Moulding, Edwardian Trim & Coping",
+      "parent_suite_id": "carpentry",
+      "agent_ids": [
+        "millwork-specialist",
+        "finish-carpenter",
+        "historic-interiors"
+      ],
+      "skill_ids": [
+        "millwork-paneling-moulding"
+      ],
+      "research_pack": "suites/research/millwork-paneling-moulding.research.json",
+      "playbooks": [
+        "skills/millwork-paneling-moulding/references/edwardian-trim-coping-and-picture-frame-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/millwork-paneling-moulding/scripts/stick_yield_and_bay_solver.py",
+          "cli_example": "python3 \"skills/millwork-paneling-moulding/scripts/stick_yield_and_bay_solver.py\" sticks --pieces 29.25x12 --stock 96 --json",
+          "tests": "skills/millwork-paneling-moulding/tests/test_stick_yield.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Verify net clear wall span between installed casings/tile stops and check electrical cover-plate clash zero-hit before cutting stiles.",
+        "Confirm stick count via kerf+end-trim bin-packing solver (never divide raw linear feet by 8 ft)."
+      ],
+      "overlay_slot": "millwork-paneling-moulding"
+    },
+    {
+      "subspec_id": "murphy-hidden-doors",
+      "title": "Concealed Bookcase (Murphy), Panel-Hidden & Flush Access Doors",
+      "parent_suite_id": "carpentry",
+      "agent_ids": [
+        "murphy-door-builder"
+      ],
+      "skill_ids": [
+        "murphy-hidden-doors"
+      ],
+      "research_pack": "suites/research/murphy-hidden-doors.research.json",
+      "playbooks": [
+        "skills/murphy-hidden-doors/references/concealed-door-hinge-swing-and-makeup-air-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/murphy-hidden-doors/scripts/murphy_swing_and_louver_check.py",
+          "cli_example": "python3 \"skills/murphy-hidden-doors/scripts/murphy_swing_and_louver_check.py\" --jamb-width 28.4375 --case-width 27.1875 --case-depth 8.25 --pivot-inset-x 1.25 --pivot-inset-y 0.75 --lock-bevel-deg 8.0 --json",
+          "tests": "skills/murphy-hidden-doors/tests/test_murphy_check.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Move wide closet appliances (27-in stacked laundry/water heater) in and complete leak/gas tests BEFORE hanging deep bookcase doors.",
+        "Verify >= 100 sq in NET free makeup-air louver area (accounting for 50% wood vs 72% metal free-area ratio) on any gas-dryer closet."
+      ],
+      "overlay_slot": "murphy-hidden-doors"
+    },
+    {
+      "subspec_id": "cabinetry-and-countertops",
+      "title": "Kitchen & Bath Cabinetry Runs, Scribe Fillers & Stone Countertops",
+      "parent_suite_id": "carpentry",
+      "agent_ids": [
+        "cabinet-installer",
+        "cabinetmaker-millwork-shop",
+        "kitchen-designer"
+      ],
+      "skill_ids": [
+        "cabinet-schedule",
+        "trade-cabinetry-countertops",
+        "kitchen-design"
+      ],
+      "research_pack": "suites/research/cabinetry-and-countertops.research.json",
+      "playbooks": [
+        "skills/cabinet-schedule/references/cabinet-closure-filler-and-countertop-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/cabinet-schedule/scripts/cabinet_run_closure_and_filler_calc.py",
+          "cli_example": "python3 \"skills/cabinet-schedule/scripts/cabinet_run_closure_and_filler_calc.py\" --wall-in 120 --boxes 24,36,24 --appliances 30",
+          "tests": "skills/cabinet-schedule/tests/test_cabinet_run_closure.py"
+        },
+        {
+          "script": "skills/appliance-install-crosscheck/scripts/appliance_clearance_crosscheck.py",
+          "cli_example": "python3 \"skills/appliance-install-crosscheck/scripts/appliance_clearance_crosscheck.py\" --model RANGE-30 --width 30.0 --height 36.0 --depth 25.0 --json",
+          "tests": "skills/appliance-install-crosscheck/tests/test_appliance_crosscheck.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Close every wall run left-to-right mathematically against field-measured wall_to_wall and casing datums before setting boxes.",
+        "Confirm solid 2x8/2x10 blocking height bands and verify zero subpanel backside screw clashes before hanging uppers."
+      ],
+      "overlay_slot": "cabinetry-and-countertops"
+    },
+    {
+      "subspec_id": "windows-doors-and-hardware",
+      "title": "Interior/Exterior Doors, Sash Windows, Glazing & Access Hardware",
+      "parent_suite_id": "carpentry",
+      "agent_ids": [
+        "windows-doors",
+        "glazier",
+        "locksmith-access",
+        "metalwork"
+      ],
+      "skill_ids": [
+        "trade-windows-doors",
+        "trade-glass-glazing",
+        "trade-locks-access-security",
+        "trade-metalwork-railings-gates"
+      ],
+      "research_pack": "suites/research/windows-doors-and-hardware.research.json",
+      "playbooks": [
+        "skills/trade-windows-doors/references/pocket-to-swing-doors-sash-windows-and-safety-glazing-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/trade-windows-doors/scripts/rough_opening_and_egress_calc.py",
+          "cli_example": "python3 \"skills/trade-windows-doors/scripts/rough_opening_and_egress_calc.py\" door-ro --slab-w 30 --slab-h 80",
+          "tests": "skills/trade-windows-doors/tests/test_rough_opening_egress.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Verify safety tempering (2025 CBC §2406.4) on any glass within 60 in vertically of tub/shower standing surfaces or within 24 in of door arcs.",
+        "Confirm SF Planning street-visible window rules before altering exterior wood sash profiles."
+      ],
+      "overlay_slot": "windows-doors-and-hardware"
+    }
+  ]
+}

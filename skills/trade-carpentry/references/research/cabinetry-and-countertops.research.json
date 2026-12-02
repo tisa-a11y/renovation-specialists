@@ -1,0 +1,495 @@
+{
+  "schema_version": "2.0.0",
+  "pack_id": "carpentry.cabinetry-and-countertops",
+  "suite_id": "carpentry",
+  "subspec_id": "cabinetry-and-countertops",
+  "jurisdiction_baseline": "2025 California Title 24 + 2025 San Francisco amendments, operative January 1, 2026; reviewed November 30, 2026. Confirm permit edition and scope. CBC/SFBC applies to typical R-2 apartments; CRC only within its scope. Workmanship targets are explicitly proposed, not code. CALGreen applicability follows the approved alteration scope.",
+  "building_archetype": "1900-1930 San Francisco Victorian/Edwardian multi-unit wood framing: variable full-dimension Douglas fir, balloon bays, heavy lath/plaster, settlement, cast-iron stacks and shared fire/acoustic boundaries. Establish actual construction and load paths by survey; age never establishes species, grade, capacity or a fire rating.",
+  "primary_sources": [
+    {
+      "authority": "2025 San Francisco Electrical Code / Ordinance 228-25",
+      "section": "Enactment and operative date | https://sfbos.org/sites/default/files/o0228-25.pdf",
+      "verified_rule": "SF adopts the 2025 CEC with amendments, operative January 1, 2026. Reserve electrical service and outlet zones before fabricating casework; local adoption alone does not verify a proposed outlet layout."
+    },
+    {
+      "authority": "2025 California Electrical Code",
+      "section": "210.52(C)(1), (C)(3); 210.8(A)(6) | https://www.sanbruno.ca.gov/DocumentCenter/View/9042/2025-Kitchen-Remodel-Handout",
+      "verified_rule": "Wall-counter spacing leaves no point more than 24 in horizontally from an outlet; above-counter outlets are at most 20 in above the surface. Required kitchen outlets have GFCI protection. State-code guide; additionally check SF amendments."
+    },
+    {
+      "authority": "2025 California Plumbing Code / IAPMO",
+      "section": "807.3 Domestic Dishwashing Machine | https://epubs.iapmo.org/2025/CPC/ | https://www.sanbruno.ca.gov/DocumentCenter/View/9042/2025-Kitchen-Remodel-Handout",
+      "verified_rule": "A listed dishwasher drain air-gap fitting belongs above the sink flood-level rim. A high hose loop alone is insufficient. Reserve its hole and service path before stone fabrication; mounting dimensions follow the fitting listing."
+    },
+    {
+      "authority": "2025 CALGreen, Title 24 Part 11",
+      "section": "4.504.5, Table 4.504.5 and 4.504.5.1 | https://www.napacounty.gov/DocumentCenter/View/36840/CalGreen-Residential-Checklist-2025",
+      "verified_rule": "Applicable formaldehyde limits: hardwood plywood 0.05 ppm, particleboard 0.09 ppm, MDF 0.11 ppm, thin MDF 0.13 ppm. Retain compliant core certification or labels/invoices; decorative veneer is not evidence of core compliance."
+    },
+    {
+      "authority": "2025 CALGreen, Title 24 Part 11",
+      "section": "4.504.2.1, Tables 4.504.1 and 4.504.2 | https://www.napacounty.gov/DocumentCenter/View/36840/CalGreen-Residential-Checklist-2025",
+      "verified_rule": "Applicable VOC examples: wood substrate adhesive 30 g/L, multipurpose construction adhesive 70 g/L, architectural sealant 250 g/L on the stated table basis. Check the actual category and applicable local limits."
+    },
+    {
+      "authority": "Architectural Woodwork Institute, ANSI/AWI 0620-2024",
+      "section": "3.4.1.1 and 3.4.1.2, field joints | https://awinet.org/standards/requirements/3-4-aesthetic-3/",
+      "verified_rule": "Custom-grade flat wood-to-wood field-joint gap and flushness limits are 0.031 in; gaps occupy at most 30% of joint length. Contractual workmanship standard, not anchor design."
+    },
+    {
+      "authority": "Natural Stone Institute",
+      "section": "Dimension Stone Design Manual, Countertop Overhang Limits Explained | https://pubs.naturalstoneinstitute.org/resources/library/?event=getAdvancedSearch&gosearch=1&mode=advancedSearch&types=7",
+      "verified_rule": "Public institute summary: overhang limits of 6 in for 2 cm and 10 in for 3 cm stone. Use only as planning screens; material, fissures, cutouts and supports can require less. Full gated chapter was not reviewed."
+    },
+    {
+      "authority": "California Division of Occupational Safety and Health",
+      "section": "8 CCR 1532.3(b), (c), (d); 5204(a), (b) | https://www.dir.ca.gov/title8/1532_3.html | https://www.dir.ca.gov/title8/5204.html",
+      "verified_rule": "Construction silica action level 25 and PEL 50 micrograms/m3, 8-hour TWA. Section 5204 may apply to fabrication, with enhanced trigger-task controls above 0.1% silica in artificial stone or 10% in other stone. Classify the operation before cutting."
+    },
+    {
+      "authority": "US Environmental Protection Agency",
+      "section": "40 CFR 745.85; March 2026 Steps to Lead Safe Renovation | https://www.epa.gov/system/files/documents/2026-05/508-stepsbooklet_2026.pdf",
+      "verified_rule": "Covered pre-1978 work requires lead-safe practices; no open flame, heat above 1100 F or power removal without HEPA exhaust. Minor-repair limits of 6 sq ft interior/20 sq ft exterior do not exempt demolition or prohibited practices."
+    },
+    {
+      "authority": "2025 San Francisco Existing Building Code",
+      "section": "327.5.3 residential-occupant notice | https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-88070",
+      "verified_rule": "Covered pre-1979 work requires residential-occupant notice at least three business days before disturbance, subject to stated exceptions. Plan cabinet demolition around this local requirement."
+    }
+  ],
+  "field_physics_and_edwardian_traps": [
+    {
+      "trap_id": "ACTUAL_STUD_SIZE",
+      "hazard": "Screws miss backing or split old framing.",
+      "physics": "Full-dimension fir and irregular centers conceal splits and old bores; nominal modern stud dimensions do not identify sound anchorage.",
+      "pro_mitigation": "Expose safe inspection points, measure actual stud faces and back rails, and calculate screw length through finish/shims into sound wood.",
+      "tolerance": "Record centers to 1/8 in; embedment and edge distances follow the approved fastening schedule."
+    },
+    {
+      "trap_id": "PLASTER_THICKNESS",
+      "hazard": "Cabinets bow when anchors pull across a hollow wall gap.",
+      "physics": "Lath and three-coat plaster may total 3/4-1-1/8 in or more at repairs. Brittle plaster crushes under concentrated anchor loads.",
+      "pro_mitigation": "Map finish thickness at each rail; place noncompressible shims at every attachment while retaining one cabinet face plane.",
+      "tolerance": "Measure to 1/16 in; 0 unsupported anchors. The thickness range is a survey hypothesis, not a site measurement."
+    },
+    {
+      "trap_id": "FLOOR_HIGH_POINT",
+      "hazard": "An appliance becomes trapped beneath a finished counter.",
+      "physics": "Floor settlement creates local high points. New flooring raises the extraction route while the counter remains fixed.",
+      "pro_mitigation": "Survey the alcove and withdrawal route; derive counter underside height from the highest future floor plus pan and foot requirements.",
+      "tolerance": "Proposed 24-in survey grid, readings to 1/16 in; minimum opening is the appliance manual value."
+    },
+    {
+      "trap_id": "CAST_IRON_STACK",
+      "hazard": "Cutting a cabinet back strikes an active shared waste hub.",
+      "physics": "A cast-iron hub projects beyond its pipe barrel; the heavy shared stack may serve upper dwellings.",
+      "pro_mitigation": "Map hubs and independent supports before closure; provide removable access and keep the cabinet from carrying pipe loads.",
+      "tolerance": "0 box-to-pipe contact; size access for actual tool and component removal."
+    },
+    {
+      "trap_id": "BALLOON_CHASE",
+      "hazard": "A toe space or soffit connects a fire path to another story.",
+      "physics": "Continuous stud bays and soffits carry smoke between stories. A cabinet back is not a fireblock or rated membrane.",
+      "pro_mitigation": "Restore approved fireblocking and the rated assembly before boxes conceal them; photograph penetrations and material layers.",
+      "tolerance": "0 unapproved bypasses; thickness and penetrant annulus match the accepted detail."
+    },
+    {
+      "trap_id": "ACOUSTIC_BRIDGE",
+      "hazard": "New cabinetry transmits doors and drawer impacts to the next dwelling.",
+      "physics": "Rails through isolated channels short-circuit the acoustic wall; pipe slots and unsealed perimeters add flanking paths.",
+      "pro_mitigation": "Coordinate structural backing with the isolation design; restore seals and avoid fasteners bridging resilient components.",
+      "tolerance": "0 unapproved isolation bridges; numerical STC/IIC claims require assembly or field-test evidence."
+    },
+    {
+      "trap_id": "SEISMIC_OVERTURN",
+      "hazard": "Tall storage racks or islands rock under lateral load.",
+      "physics": "Tall storage and cantilevered stone elevate the center of mass; gravity and finish nails do not resist cyclic overturning.",
+      "pro_mitigation": "Anchor tall cases/islands into verified structure, map utilities and use the approved load and attachment design.",
+      "tolerance": "0 reliance on floating flooring or unspecified adhesive-only anchorage; torque follows the anchor specification."
+    },
+    {
+      "trap_id": "FOG_SWELL",
+      "hazard": "Doors bind and fillers open after installation.",
+      "physics": "Marine humidity changes wood moisture; MDF wet edges swell irreversibly and solid-wood ends move across grain.",
+      "pro_mitigation": "Condition stock, measure moisture, seal cut edges and preserve designed movement rather than gluing wide ends rigidly.",
+      "tolerance": "Suggested 35-55% RH only if supplier accepts; moisture and gaps follow the material specification."
+    },
+    {
+      "trap_id": "RETURN_COLLISION",
+      "hazard": "A perfectly closed wall run still has unusable drawers.",
+      "physics": "Casings, backbands and adjacent handles occupy the moving envelope; nominal cabinet widths omit these projections.",
+      "pro_mitigation": "Mock up real hardware and pivots; allocate fillers by wall slope and full travel instead of dividing residual width equally.",
+      "tolerance": "Proposed moving-part margin >=1/4 in unless the hardware/appliance needs more."
+    },
+    {
+      "trap_id": "BRITTLE_TOP_TWIST",
+      "hazard": "Stone cracks after seam finishing or seasonal settlement.",
+      "physics": "Brittle slabs bend over twisted rails or point shims; sink cutouts and seams concentrate stress.",
+      "pro_mitigation": "Level the box support plane before templating; install approved subtop/brackets and independent sink support.",
+      "tolerance": "Proposed <=1/16-in local mismatch, <=1/8 in over 10 ft; tighter fabricator limits control."
+    }
+  ],
+  "diagnostic_decision_trees": [
+    {
+      "question_class": "Does the left-to-right run actually close?",
+      "required_inputs": [
+        "minimum wall span at toe, rail and counter height",
+        "ordered box widths including finished ends",
+        "appliance opening widths from manuals",
+        "required filler and hardware travel"
+      ],
+      "branches": [
+        "IF boundaries are unnamed -> THEN HOLD and measure finished faces to 1/16 in.",
+        "IF wall minus boxes/openings is negative -> THEN redesign; never narrow a required appliance opening.",
+        "IF residual filler cannot cover wall taper and full hardware travel -> THEN revise boxes or layout.",
+        "IF closure and physical fit pass -> THEN freeze cut list; calculator 0.75/1.75-in defaults are screens only."
+      ],
+      "calculator_ref": "skills/cabinet-schedule/scripts/cabinet_run_closure_and_filler_calc.py"
+    },
+    {
+      "question_class": "Can an appliance be installed and later removed?",
+      "required_inputs": [
+        "future floor thickness along complete route",
+        "counter underside elevation",
+        "minimum manual opening height/width/depth",
+        "hose, cord, handle and leveling-foot envelopes"
+      ],
+      "branches": [
+        "IF finish thickness is unknown -> THEN HOLD counter elevation.",
+        "IF clear travel height is below manual minimum -> THEN revise the approved support/floor design.",
+        "IF cords or hoses occupy required clearance -> THEN resolve rough-ins before setting boxes.",
+        "IF installation and extraction fit -> THEN record dimensions; this calculator does not verify vertical or depth clearance."
+      ],
+      "calculator_ref": "skills/cabinet-schedule/scripts/cabinet_run_closure_and_filler_calc.py"
+    },
+    {
+      "question_class": "Is wall anchorage ready?",
+      "required_inputs": [
+        "loaded cabinet weight and eccentricity",
+        "rail construction",
+        "actual stud/backing map",
+        "fastener report and required embedment",
+        "utility and rated-wall details"
+      ],
+      "branches": [
+        "IF backing or load capacity is undocumented -> THEN HOLD hanging.",
+        "IF screws hit a utility zone or bridge isolation -> THEN redesign attachment with the responsible trade.",
+        "IF approved backing/shims/fasteners are verified -> THEN install; this calculator certifies neither loads nor torque."
+      ],
+      "calculator_ref": "skills/cabinet-schedule/scripts/cabinet_run_closure_and_filler_calc.py"
+    },
+    {
+      "question_class": "May the countertop be templated?",
+      "required_inputs": [
+        "final secured box positions",
+        "support-plane measurements",
+        "sink/cooktop templates and actual pieces",
+        "seam/bracket design",
+        "faucet and air-gap underside access"
+      ],
+      "branches": [
+        "IF boxes can move or the floor datum is unsettled -> THEN HOLD templating.",
+        "IF cutouts, seams, cantilevers or fixture access lack approval -> THEN resolve the fabrication drawing.",
+        "IF all prerequisites pass -> THEN document overhang and seam locations from the fixed datum."
+      ],
+      "calculator_ref": "skills/cabinet-schedule/scripts/cabinet_run_closure_and_filler_calc.py"
+    },
+    {
+      "question_class": "Will doors and drawers function through full travel?",
+      "required_inputs": [
+        "actual hinge overlays and opening angles",
+        "pull projections on both intersecting faces",
+        "wall/casing projection",
+        "filler blank width and measured taper"
+      ],
+      "branches": [
+        "IF a front or pull collides anywhere in travel -> THEN enlarge the functional filler or revise hardware.",
+        "IF hinge adjustment runs out -> THEN square and shim the box.",
+        "IF scribing removes required attachment land -> THEN widen the blank.",
+        "IF travel and attachment both pass -> THEN retest after final floor and handles."
+      ],
+      "calculator_ref": "skills/cabinet-schedule/scripts/cabinet_run_closure_and_filler_calc.py"
+    }
+  ],
+  "oem_category_physics": [
+    "Frameless boxes carry anchors through designated structural rails, not thin stapled backs. Verify rail thickness and joint capacity; longer screws cannot repair a weak cabinet back.",
+    "Face-frame fronts can exceed carcass width. Clamp frames and shim rears independently; pulling an unsupported rear gap closed twists the box and changes reveals.",
+    "European hinges have finite overlay, depth and height travel. Square the box first, center adjustments, then set reveals; do not consume hinge adjustment to hide distorted installation.",
+    "Drawer slides require category-specific clearances, notches and release access. Substituting side-mount for undermount hardware may require new drawer construction; test full travel with pulls installed.",
+    "Acrylic solid surface, natural/engineered stone and sintered slabs have different cutout radii, adhesives and support requirements. Thin sintered stock needs specified substrate and handling protection.",
+    "Solid-wood tops move across grain. Use movement-compatible attachments and seal prescribed faces/cutouts; a waterproof coating does not make wood dimensionally inert.",
+    "Dishwashers need approved mounting brackets and accessible withdrawal paths. Select brackets for the countertop category; never screw into stone or pinch hoses beneath leveling feet.",
+    "Integrated appliances require ventilation and anti-tip provisions beyond a rectangle. Preserve grille area and service screws, and verify full door swing beside walls and handles.",
+    "Undermount sinks require the specified mechanical carrier into sound structure. Sealant closes the water joint but does not replace load-bearing supports beneath the cutout."
+  ],
+  "bilingual_field_terms": [
+    {
+      "en": "cabinet box",
+      "es_mx": "caja del gabinete"
+    },
+    {
+      "en": "face frame",
+      "es_mx": "marco frontal"
+    },
+    {
+      "en": "frameless cabinet",
+      "es_mx": "gabinete sin marco frontal"
+    },
+    {
+      "en": "scribe strip",
+      "es_mx": "tira de ajuste a la pared"
+    },
+    {
+      "en": "filler",
+      "es_mx": "relleno"
+    },
+    {
+      "en": "toe kick",
+      "es_mx": "zoclo remetido"
+    },
+    {
+      "en": "countertop",
+      "es_mx": "cubierta"
+    },
+    {
+      "en": "backsplash",
+      "es_mx": "salpicadera"
+    },
+    {
+      "en": "high point",
+      "es_mx": "punto más alto"
+    },
+    {
+      "en": "finished floor",
+      "es_mx": "piso terminado"
+    },
+    {
+      "en": "subfloor",
+      "es_mx": "base del piso"
+    },
+    {
+      "en": "plumb",
+      "es_mx": "a plomo"
+    },
+    {
+      "en": "level",
+      "es_mx": "a nivel"
+    },
+    {
+      "en": "square",
+      "es_mx": "a escuadra"
+    },
+    {
+      "en": "shim",
+      "es_mx": "calza"
+    },
+    {
+      "en": "blocking",
+      "es_mx": "refuerzo de madera"
+    },
+    {
+      "en": "stud",
+      "es_mx": "poste"
+    },
+    {
+      "en": "anchor screw",
+      "es_mx": "tornillo de anclaje"
+    },
+    {
+      "en": "pilot hole",
+      "es_mx": "barreno guía"
+    },
+    {
+      "en": "clamp",
+      "es_mx": "prensa"
+    },
+    {
+      "en": "reveal",
+      "es_mx": "separación visible uniforme"
+    },
+    {
+      "en": "overlay",
+      "es_mx": "traslape de la puerta"
+    },
+    {
+      "en": "hinge",
+      "es_mx": "bisagra"
+    },
+    {
+      "en": "drawer slide",
+      "es_mx": "corredera del cajón"
+    },
+    {
+      "en": "pull",
+      "es_mx": "jaladera"
+    },
+    {
+      "en": "undermount sink",
+      "es_mx": "tarja bajo cubierta"
+    },
+    {
+      "en": "cutout",
+      "es_mx": "recorte"
+    },
+    {
+      "en": "seam",
+      "es_mx": "junta"
+    },
+    {
+      "en": "overhang",
+      "es_mx": "volado"
+    },
+    {
+      "en": "bracket",
+      "es_mx": "escuadra de soporte"
+    }
+  ],
+  "generalist_tool_and_consumable_kit": {
+    "tools": [
+      "Cross-line laser, tripod and target; check repeatability before transferring heights.",
+      "25-ft tape to 1/16 in, story pole and named datum marks.",
+      "6-ft/2-ft levels, 10-ft straightedge and feeler gauges.",
+      "Stud locator, mirror and borescope; indication alone does not authorize drilling.",
+      "Drill with depth collar, clutch driver, countersink and specified bits.",
+      "Padded clamps and cabinet lift rated for the handling load.",
+      "Scribe compass, bevel gauge, guarded saw and block plane for known clean stock.",
+      "Digital caliper, reveal blocks and material-appropriate moisture meter.",
+      "HEPA extractor and shrouded tools; stone fabrication requires its own approved controls."
+    ],
+    "consumables_and_fasteners": [
+      "Approved washer-head cabinet screws, example #10 x 3 in; verify actual rail/finish/shim thickness and required embedment.",
+      "Case connectors, example #8 x 1-1/4 in; predrill and prevent tips entering moving hardware.",
+      "Paired noncompressible shims at every specified anchor; trim after seating.",
+      "3/4-in compliant plywood filler/end blanks, matched finish and adequate attachment land.",
+      "18-gauge x 1-1/4-in brads for trim only, never cabinet structural attachment.",
+      "Hardware screws, example #8 x 5/8 in for verified 3/4-in stock; hardware schedule controls.",
+      "ASTM C834 paintable caulk for cosmetic dry joints; specified ASTM C920 product for movement joints.",
+      "Stone-compatible adhesive and edge sealer with current technical sheets and cure requirements.",
+      "6-mil containment poly, sealed waste bags and slip-resistant floor protection."
+    ],
+    "ppe_and_safety": [
+      "ANSI Z87.1 eye and suitable hearing protection.",
+      "Cut-resistant handling gloves; prevent glove entanglement at rotating tools.",
+      "Exposure-selected respiratory protection and fit testing; P100 does not protect against all vapors.",
+      "Mechanical lift and planned team handling; protect slab and cabinet pinch points.",
+      "Lead-safe containment, HEPA cleanup, handwashing and required cleaning release.",
+      "Identify utilities, isolate circuits before drilling and maintain clear exits."
+    ]
+  },
+  "step_by_step_field_procedures": [
+    {
+      "procedure_id": "cab-survey",
+      "title": "Survey and freeze the finished datums",
+      "steps": [
+        "1. Mark a durable laser benchmark and label whether heights reference subfloor or finished floor.",
+        "2. Survey a 24-in floor grid and appliance extraction route to 1/16 in; add actual future finish buildup.",
+        "3. Measure toe, rail and counter wall spans from one left datum; record taper and minimum usable span.",
+        "4. Locate backing and services after hazard clearance; mark no-drill zones and actual finish thickness.",
+        "5. List boxes, ends, openings and fillers left to right; run closure calculation, check physical travel and photograph the frozen datum."
+      ],
+      "visual_qa_cue": "A marked story pole and floor map explain every cabinet elevation and filler."
+    },
+    {
+      "procedure_id": "cab-backing",
+      "title": "Verify backing and hang upper cabinets",
+      "steps": [
+        "1. Match actual cabinet rails to the approved attachment schedule; HOLD if construction differs.",
+        "2. Transfer anchor positions with the laser and verify utilities and protected assemblies at each drill path.",
+        "3. Use a rated lift or verified temporary support at the bottom datum; never hang from finish trim.",
+        "4. Shim every anchor, predrill to specified diameter/depth and seat approved screws without crushing plaster. Use specified torque only where provided.",
+        "5. Check plumb, level and face plane before removing support; record fastener type and embedment and recheck after adjoining boxes."
+      ],
+      "visual_qa_cue": "Cabinet rails bear at each anchor, screw heads remain intact and adjacent faces stay in one plane after temporary support is removed."
+    },
+    {
+      "procedure_id": "cab-bases",
+      "title": "Set base cabinets and retain appliance removal",
+      "steps": [
+        "1. Derive top elevation from highest future floor and specified counter/subtop; compute appliance underside clearance separately.",
+        "2. Dry-place corner/end boxes and appliance spacers; shim structural sides or specified feet, not thin bottoms.",
+        "3. Clamp faces, predrill connectors and join only after supporting rear gaps.",
+        "4. Anchor by the approved wall/floor detail after utility clearance; islands require verified structural backing.",
+        "5. Check rails to proposed <=1/16-in local mismatch and <=1/8-in over 10 ft or tighter fabricator limits; prove appliance extraction with a full-height template."
+      ],
+      "visual_qa_cue": "Continuous supported rails and a removable appliance template demonstrate both a flat stone bed and an unobstructed service route."
+    },
+    {
+      "procedure_id": "cab-scribe",
+      "title": "Scribe fillers and verify moving envelopes",
+      "steps": [
+        "1. Mock up actual handles and full door/drawer travel to determine the functional filler width.",
+        "2. Clamp the oversize filler plumb, set the compass to the largest gap and trace with a constant orientation.",
+        "3. Cut outside the line, back-bevel as appropriate and plane to fit without removing required fastening land.",
+        "4. Dry-fit without twisting the box; seal exposed edges and attach by the supplier method.",
+        "5. Set reveals with a gauge block; cycle every intersecting front with real pulls and record the narrowest clearance."
+      ],
+      "visual_qa_cue": "The filler follows the wall while the box remains plumb."
+    },
+    {
+      "procedure_id": "cab-template",
+      "title": "Release countertop template and support layout",
+      "steps": [
+        "1. Confirm anchored boxes, final fillers/end panels and fixed floor datum; mark the approved front overhang.",
+        "2. Place actual fixture templates; check cutout, clamp reach, faucet travel, air-gap hole and underside tool access.",
+        "3. Obtain fabricator approval of seams, cutout radii, narrow strips, fissures and cantilever supports.",
+        "4. Install sink carrier and specified subtop/brackets without obstructing ventilation or appliance mounting.",
+        "5. Qualified fabricator templates/cuts under approved silica controls; dry-place and check support before adhesive, never forcing the slab flat."
+      ],
+      "visual_qa_cue": "Template marks, supports and service-access holes agree."
+    },
+    {
+      "procedure_id": "cab-closeout",
+      "title": "Complete operational and wet-service QA",
+      "steps": [
+        "1. Record sealant/adhesive cure start and temperature; wait the specified stage before loading or wet service.",
+        "2. Responsible trade tests supply and drains, including dishwasher air gap; check joints with dry paper during flow and draining.",
+        "3. Cycle drawers and hinges within rated loads; adjust reveals without loosening structural attachment.",
+        "4. Verify shutoffs, disconnects, cleanouts, anti-tip devices and toe panels remain accessible.",
+        "5. Check seams and scribes under final lighting; document final extraction route, concealed supports and care/cure restrictions."
+      ],
+      "visual_qa_cue": "No drips, binding fronts or concealed service points remain."
+    }
+  ],
+  "common_diy_and_generalist_mistakes": [
+    {
+      "mistake": "Dividing leftover wall width equally between ends automatically",
+      "consequence": "One return consumes hinge/pull travel while the other has unnecessary filler.",
+      "master_craft_fix": "Allocate filler by the measured swing envelope, casing projection and taper; use calculator allocation only as an initial sketch."
+    },
+    {
+      "mistake": "Using drywall screws or plastic anchors for wall cabinets",
+      "consequence": "Brittle fasteners or weak substrate fail under eccentric loaded cabinet weight.",
+      "master_craft_fix": "Use the verified cabinet attachment system into designed structural backing, including required embedment and edge distance."
+    },
+    {
+      "mistake": "Screwing a bowed cabinet tightly against old plaster",
+      "consequence": "The rail bends, doors misalign and the plaster crushes after the installer leaves.",
+      "master_craft_fix": "Place load-bearing shims at anchors and maintain a common face plane before tightening."
+    },
+    {
+      "mistake": "Installing the finished floor after lowering the countertop around an appliance",
+      "consequence": "The appliance fits initially but cannot be removed through the taller finished-floor opening.",
+      "master_craft_fix": "Design from the highest future floor on the entire withdrawal route and check the manual minimum opening."
+    },
+    {
+      "mistake": "Treating a 3-cm slab as self-supporting across any cutout or overhang",
+      "consequence": "Stress concentrates at the sink rail, seam or narrow ligament and cracks the stone.",
+      "master_craft_fix": "Obtain a material-specific support and seam plan; install the approved subtop, brackets and sink carrier before templating."
+    },
+    {
+      "mistake": "Making field stone cuts with an ordinary vacuum",
+      "consequence": "Fine respirable crystalline silica can expose the worker and occupants despite little visible dust.",
+      "master_craft_fix": "Return fabrication to the approved specialist process and apply the correct construction or general-industry exposure controls."
+    }
+  ],
+  "inspection_pass_criteria": [
+    "DBI: permit edition/occupancy and trade approvals match actual work; relevant rough inspections pass before concealment.",
+    "Lead/worker controls: required notices, certification, containment and cleaning release cover the actual disturbance.",
+    "Anchorage: rails, backing, screw type/length, embedment and location match the approved attachment; hidden backing is photographed.",
+    "Layout: wall span equals boxes, ends, openings and fillers to 1/16-in recording precision; no negative residual is hidden.",
+    "Operation: fronts achieve full intended travel with actual handles; proposed moving margin >=1/4 in unless specified otherwise.",
+    "Countertop: fabricator accepts support plane, seams, cutouts, sink carrier and cantilevers; no forced slab bending or point shims.",
+    "Electrical: counter outlets/GFCI match CEC/SFEC design; no cabinet conceals junction boxes or required service access.",
+    "Plumbing: tested drains, dishwasher air gap and shutoffs remain serviceable; cabinet members do not support shared stacks."
+  ]
+}

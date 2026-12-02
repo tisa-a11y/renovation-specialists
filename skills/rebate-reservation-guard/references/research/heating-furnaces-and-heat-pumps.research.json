@@ -1,0 +1,487 @@
+{
+  "schema_version": "2.0.0",
+  "pack_id": "mechanical-hvac.heating-furnaces-and-heat-pumps",
+  "suite_id": "mechanical-hvac",
+  "subspec_id": "heating-furnaces-and-heat-pumps",
+  "jurisdiction_baseline": "2025 California Title 24 Parts 4, 6 and 11 with 2025 SFMC, operative January 1, 2026; sources checked November 30, 2026. Establish permit edition, occupancy and alteration scope. Code minima, OEM conditions and labeled craft QA targets are separate. Calculators screen geometry; they do not approve an installation.",
+  "building_archetype": "1900–1930 San Francisco Edwardian/Victorian stacked wood-frame flats: rough full-dimension Douglas fir, possible balloon framing, wood lath and 3-coat lime/gypsum plaster about 3/4–1-1/8 in thick, shared shafts and marine exposure. Survey actual framing, utilities and rated assemblies.",
+  "primary_sources": [
+    {
+      "authority": "2025 CMC, Title 24 Part 4; municipal code application: https://library.livermoreca.gov/home/showpublisheddocument/13447/639033953249230000",
+      "section": "304.4",
+      "verified_rule": "Attic appliance access must pass its largest component and be at least 22 by 30 in. Measure clear opening after trim, hinges and ladder hardware; a nominal hatch size is insufficient."
+    },
+    {
+      "authority": "2025 CMC; municipal application: https://dublin.ca.gov/DocumentCenter/View/81/Furnace-in-Attic",
+      "section": "304.4.1–304.4.3",
+      "verified_rule": "Provide a 24-in-wide solid passage floor and a level 30-by-30-in service platform. A passage with headroom below 6 ft has a 20-ft length limit. Preserve larger listed service clearances and component removal space."
+    },
+    {
+      "authority": "2025 SFMC, Ord. 227-25; https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-85381",
+      "section": "802.8 and exceptions",
+      "verified_rule": "Through-wall vent terminations have a 4-ft property-line minimum except a public way; direct-vent appliances are specifically routed to 802.2.6 and 802.8.2. Do not apply the ordinary mechanical-draft check as a complete direct-vent approval."
+    },
+    {
+      "authority": "2025 SFMC / NFPA 54; https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-85375",
+      "section": "802.2.6; NFPA 54 12.3.5.1; SFPC 216.0 nuisance reference",
+      "verified_rule": "Listed direct-vent equipment follows its installation instructions and 802.8.2, while avoiding a prohibited nuisance. A compliant geometric minimum does not demonstrate safe plume dispersal in a lightwell; no universal 10-ft window rule is established by this source."
+    },
+    {
+      "authority": "2025 California Energy Code, Part 6; https://www.energy.ca.gov/sites/default/files/2025-07/CEC-400-2025-010-F_0.pdf",
+      "section": "160.2(b)1B–D; 150.0(m)12",
+      "verified_rule": "Applicable filters need MERV 13 or the specified equivalent efficiency, sealed bypass gaps and accessible service. The allowed 1-in filter design uses face velocity no greater than 150 ft/min; verify the applicable pressure-drop limit."
+    },
+    {
+      "authority": "California Energy Commission 2025 HVAC guidance; https://www.energy.ca.gov/programs-and-topics/programs/building-energy-efficiency-standards/energy-code-support-center/hvac-0",
+      "section": "150.2(b)1D–E; RA3.1.4.3",
+      "verified_rule": "For the described existing single-family duct alteration path, demonstrate at most 10% total leakage or 7% leakage to outside, or the specified accessible-sealing verification alternative. Equipment-only replacement can trigger this testing; do not apply these thresholds to every new or multifamily system."
+    },
+    {
+      "authority": "2025 CALGreen, Part 11; HCD checklist: https://www.hcd.ca.gov/sites/default/files/docs/building-standards/CALGreen/hcd-shl-625c.pdf",
+      "section": "4.504.1",
+      "verified_rule": "Cover duct and related air-distribution openings during construction. Keep the equipment protected until startup; zero open return boots are an enforceable field hold while demolition dust is being generated."
+    },
+    {
+      "authority": "ASHRAE Handbook 2024 HVAC Systems and Equipment; https://handbook.ashrae.org/handbooks/S24/IP/S24_Ch19/S24_Ch19_ip.aspx",
+      "section": "Chapter 19, flexible ducts and connectors",
+      "verified_rule": "Horizontal flex supports are no more than 4 ft apart; supports are at least 1-1/2 in wide. Distinguish UL-listed air ducts from air connectors and observe their installation limits; strap tension must not constrict the core."
+    },
+    {
+      "authority": "Cal/OSHA; https://www.dir.ca.gov/title8/3314.html",
+      "section": "8 CCR 3314(c), (d), (g)",
+      "verified_rule": "Before servicing, control electrical and stored mechanical energy with the equipment-specific procedure. Verify isolation and prevent restart; thermostat OFF is not an isolating device."
+    },
+    {
+      "authority": "US EPA; https://www.epa.gov/section608/section-608-technician-certification",
+      "section": "Clean Air Act 608; 40 CFR 82.161",
+      "verified_rule": "Work that can release regulated refrigerant requires the appropriate technician certification. A generalist can stage supports and document readings; opening or charging the sealed circuit belongs to the qualified commissioning technician."
+    }
+  ],
+  "field_physics_and_edwardian_traps": [
+    {
+      "trap_id": "ROUGH_FIR_LOAD_PATH",
+      "hazard": "Old joists may not support a new attic load.",
+      "physics": "Full-dimension rough Douglas fir has unknown grade, checking and prior holes; extra width is not proof of capacity.",
+      "pro_mitigation": "Survey width/depth/span/bearings; get the equipment reaction/load-path detail before placing rails.",
+      "tolerance": "0 unreviewed structural cuts; record member sizes to 1/8 in."
+    },
+    {
+      "trap_id": "PLASTER_BOOT_DEPTH",
+      "hazard": "A register flange crushes lath or leaks.",
+      "physics": "Lath and 3-coat plaster vary about 3/4–1-1/8 in; nominal drywall depth mislocates the boot.",
+      "pro_mitigation": "Measure all corners, support from framing and seal the perimeter without pulling plaster flat with grille screws.",
+      "tolerance": "Craft QA: flange within 1/16 in of specified finish plane; 0 fractured plaster keys."
+    },
+    {
+      "trap_id": "BALLOON_RETURN_CHIMNEY",
+      "hazard": "Return suction transports smoke between flats.",
+      "physics": "Balloon-framed cavities connect floors; leaks make them unintended ducts and bypass fireblocking.",
+      "pro_mitigation": "Use dedicated sealed returns and restore identified fireblocking/rated penetration systems before insulation.",
+      "tolerance": "0 shared stud-bay returns or gaps outside the accepted firestop system."
+    },
+    {
+      "trap_id": "FLOOR_SLOPE_DRAIN",
+      "hazard": "Coil drain floods despite a visually straight casing.",
+      "physics": "Settled floor and sloping rafters are independent of gravity; a reverse pitch defeats shallow pans.",
+      "pro_mitigation": "Laser the support plane and follow the allowed mounting orientation; do not twist the cabinet with anchors.",
+      "tolerance": "0 reverse-pitched drain segments; casing pitch exactly as the OEM permits."
+    },
+    {
+      "trap_id": "CAST_IRON_HUB_COLLISION",
+      "hazard": "A line-set hole collides with a cast-iron hub.",
+      "physics": "Hub diameter exceeds the barrel; heavy stacks can shift when adjoining framing is disturbed.",
+      "pro_mitigation": "Borescope the full collision zone; offset the route without removing plumbing support or cleanout access.",
+      "tolerance": "0 stack contact; record clearance to 1/8 in before covering."
+    },
+    {
+      "trap_id": "STACKED_FLAT_FLANKING",
+      "hazard": "Blower vibration reaches the flat below.",
+      "physics": "Rails, pipes and taut collars bridge isolators; IIC/STC ratings do not predict tonal machinery noise.",
+      "pro_mitigation": "Match isolators to load/frequency and keep seismic restraints, fire separation and flexible connections coordinated.",
+      "tolerance": "0 unintended hard bridges; isolator deflection within schedule; compare sound at identical positions."
+    },
+    {
+      "trap_id": "MARINE_SEALANT_CURE",
+      "hazard": "Mastic releases from damp coastal ductwork.",
+      "physics": "Fog-cooled metal can be below dew point; cold wet surfaces slow cure and reduce adhesion.",
+      "pro_mitigation": "Measure substrate/dew point, dry/clean seams and observe actual product thickness and cure limits.",
+      "tolerance": "0 condensation at application; temperature/humidity/cure within the product limits."
+    },
+    {
+      "trap_id": "SEISMIC_RELATIVE_MOTION",
+      "hazard": "Differential seismic movement tears fittings.",
+      "physics": "Wall, outdoor bracket and attic platform move differently; taut tubes load small connections.",
+      "pro_mitigation": "Provide reviewed anchors, OEM bend radii and service slack without defeating required firestop movement.",
+      "tolerance": "0 kinked/taut tubes; anchor count, embedment and edge distance match detail."
+    },
+    {
+      "trap_id": "TIGHTENED_ENVELOPE_COMBUSTION",
+      "hazard": "Air sealing causes atmospheric-appliance spillage.",
+      "physics": "Reduced infiltration plus exhaust and return leakage lowers combustion-zone pressure.",
+      "pro_mitigation": "Inventory connected fuel appliances and test worst-case exhaust operation after air sealing.",
+      "tolerance": "0 sustained spillage under the approved test; no universal negative-5-Pa pass threshold."
+    },
+    {
+      "trap_id": "FILTER_FACE_VELOCITY",
+      "hazard": "High-efficiency filtration starves an old return.",
+      "physics": "Small filter area raises pressure drop; ECM power can rise while fixed-speed airflow falls.",
+      "pro_mitigation": "Select filter area from design flow/pressure budget, seal bypass and retest with specified clean filter.",
+      "tolerance": "Applicable 1-in filter path: <=150 ft/min face velocity; blower/filter pressure limits also pass."
+    }
+  ],
+  "diagnostic_decision_trees": [
+    {
+      "question_class": "Choose an equipment concept without confusing fit with approval",
+      "required_inputs": [
+        "permit code and occupancy",
+        "room loads at design temperatures",
+        "electrical capacity",
+        "fuel/vent category",
+        "service access dimensions",
+        "equipment listing"
+      ],
+      "branches": [
+        "IF loads or structural reactions are absent -> THEN HOLD sizing/placement and obtain them.",
+        "IF heat pump is selected -> THEN check electrical, drainage, sound and service independently; calculator heat_pump approval covers none.",
+        "IF gas is retained -> THEN classify the listed vent path; no unsupported gravity sidewall conversion."
+      ],
+      "calculator_ref": "skills/trade-hvac/scripts/vent_pitch_and_clearance_check.py"
+    },
+    {
+      "question_class": "Check attic delivery and maintainability",
+      "required_inputs": [
+        "clear hatch width and length",
+        "largest removable component",
+        "passage height and centerline distance",
+        "service platform outline",
+        "coil and filter removal direction"
+      ],
+      "branches": [
+        "IF hatch is below largest component or 22 by 30 in -> THEN redesign access before ordering.",
+        "IF headroom <6 ft AND route >20 ft -> THEN relocate equipment/access or establish an approved alternative.",
+        "IF walkway <24 in OR service platform <30 by 30 in -> THEN revise layout; calculator does not check access."
+      ],
+      "calculator_ref": "skills/trade-hvac/scripts/vent_pitch_and_clearance_check.py"
+    },
+    {
+      "question_class": "Screen a sidewall route",
+      "required_inputs": [
+        "vent type",
+        "actual pitch direction and rate",
+        "horizontal run",
+        "pipe outside diameter",
+        "listed combustible clearance",
+        "property line and openings map"
+      ],
+      "branches": [
+        "IF direct vent -> THEN apply manual plus SFMC 802.2.6/802.8.2; calculator blanket 10-ft window rule is not authority.",
+        "IF ordinary mechanical-draft termination is <4 ft from non-public lot line -> THEN FAIL default route.",
+        "IF run*pitch plus actual pipe outside diameter and listed clearance exceeds envelope -> THEN reroute; replace calculator fixed 1.5-in allowance."
+      ],
+      "calculator_ref": "skills/trade-hvac/scripts/vent_pitch_and_clearance_check.py"
+    },
+    {
+      "question_class": "Diagnose low airflow before changing refrigerant",
+      "required_inputs": [
+        "measured airflow",
+        "clean-filter pressure drop",
+        "return and supply static",
+        "coil condition",
+        "blower mode",
+        "applicable energy compliance path"
+      ],
+      "branches": [
+        "IF filter drop or static exceeds OEM budget -> THEN correct obstruction/rack/ducts before charge diagnosis.",
+        "IF low flow with normal static -> THEN verify blower mode, rotation and condition.",
+        "IF alteration path applies -> THEN use its minimum airflow; this vent calculator has no airflow/charge model."
+      ],
+      "calculator_ref": "skills/trade-hvac/scripts/vent_pitch_and_clearance_check.py"
+    },
+    {
+      "question_class": "Resolve wet coil or furnace condensate",
+      "required_inputs": [
+        "primary drain route and discharge",
+        "trap diagram",
+        "pan geometry",
+        "switch circuit",
+        "measured slopes",
+        "water-test observations"
+      ],
+      "branches": [
+        "IF drain rises or has an unintended trap -> THEN reroute.",
+        "IF negative-pressure trap is unprimed/undersized -> THEN install and prime the OEM trap.",
+        "IF overflow can damage construction -> THEN prove the selected code-permitted protection; calculator cannot select a pan/neutralizer arrangement."
+      ],
+      "calculator_ref": "skills/trade-hvac/scripts/vent_pitch_and_clearance_check.py"
+    }
+  ],
+  "oem_category_physics": [
+    "Horizontal furnaces have orientation-specific trap and pressure-switch routing. Confirm left/right airflow, drain port and service-panel removal before lifting; physical fit does not establish serviceability.",
+    "Condensing furnaces require the exact listed vent material, diameter, joints, supports and slope. Neutralization depends on drain destination and applicable requirements; efficiency percentage alone establishes no universal neutralizer mandate.",
+    "Heat-pump selection uses extended capacity at heating design temperature and minimum modulation. Oversized minimum output cycles in mild weather even when peak capacity is adequate.",
+    "Ductless heads need unobstructed return/discharge patterns. Coordinate filter access, flare access and condensate fall before mounting; cabinets can short-circuit air into the head sensor.",
+    "A2L systems require compatible equipment and listed safeguards. Refrigerant charge, occupied volume, piping and any leak mitigation are design inputs; never bypass the listed detection system.",
+    "Refrigerant pipe diameter, length and elevation limits are equipment-specific. Keep ACR tubing capped and dry; tighten flares to the fitting torque table with a backup wrench, followed by qualified leak and evacuation tests.",
+    "Fan-table external static boundaries may include or exclude filters and coils. Match test taps to the rating; forcing a larger motor against a restricted return increases noise and leakage.",
+    "Flex ducts need an extended inner core, smooth bends and independent support of heavy collars. Seal the core-to-collar joint before restoring insulation and vapor jacket; outer tape is not the primary air seal."
+  ],
+  "bilingual_field_terms": [
+    {
+      "en": "furnace",
+      "es_mx": "calefactor de aire"
+    },
+    {
+      "en": "heat pump",
+      "es_mx": "bomba de calor"
+    },
+    {
+      "en": "air handler",
+      "es_mx": "manejadora de aire"
+    },
+    {
+      "en": "supply air",
+      "es_mx": "aire de suministro"
+    },
+    {
+      "en": "return air",
+      "es_mx": "aire de retorno"
+    },
+    {
+      "en": "plenum",
+      "es_mx": "caja plénum"
+    },
+    {
+      "en": "branch duct",
+      "es_mx": "ramal del ducto"
+    },
+    {
+      "en": "duct boot",
+      "es_mx": "bota del ducto"
+    },
+    {
+      "en": "register grille",
+      "es_mx": "rejilla de suministro"
+    },
+    {
+      "en": "return grille",
+      "es_mx": "rejilla de retorno"
+    },
+    {
+      "en": "balancing damper",
+      "es_mx": "compuerta de balanceo"
+    },
+    {
+      "en": "static pressure",
+      "es_mx": "presión estática"
+    },
+    {
+      "en": "airflow",
+      "es_mx": "caudal de aire"
+    },
+    {
+      "en": "temperature rise",
+      "es_mx": "aumento de temperatura"
+    },
+    {
+      "en": "condensate drain",
+      "es_mx": "desagüe de condensados"
+    },
+    {
+      "en": "condensate trap",
+      "es_mx": "trampa de condensados"
+    },
+    {
+      "en": "auxiliary drain pan",
+      "es_mx": "charola auxiliar de desagüe"
+    },
+    {
+      "en": "float switch",
+      "es_mx": "interruptor de flotador"
+    },
+    {
+      "en": "refrigerant line set",
+      "es_mx": "par de tuberías de refrigerante"
+    },
+    {
+      "en": "flare connection",
+      "es_mx": "conexión abocardada"
+    },
+    {
+      "en": "suction line",
+      "es_mx": "línea de succión"
+    },
+    {
+      "en": "liquid line",
+      "es_mx": "línea de líquido"
+    },
+    {
+      "en": "filter drier",
+      "es_mx": "filtro deshidratador"
+    },
+    {
+      "en": "service platform",
+      "es_mx": "plataforma de servicio"
+    },
+    {
+      "en": "attic hatch",
+      "es_mx": "registro de acceso al ático"
+    },
+    {
+      "en": "vibration isolator",
+      "es_mx": "aislador de vibración"
+    },
+    {
+      "en": "duct mastic",
+      "es_mx": "sellador para ductos"
+    },
+    {
+      "en": "vapor barrier jacket",
+      "es_mx": "forro barrera de vapor"
+    }
+  ],
+  "generalist_tool_and_consumable_kit": {
+    "tools": [
+      "Cross-line laser, 25-ft tape and reversible 24-in digital level.",
+      "Differential manometer with appropriate resolution and static probes.",
+      "Calibrated capture hood or airflow grid with correction data.",
+      "Matched supply/return temperature probes.",
+      "Torque and backup wrenches covering actual anchor/fitting schedule.",
+      "Snips, seamer, crimper and deburring tools.",
+      "Borescope, mirror and non-destructive moisture meter.",
+      "CAT-rated meter, proving source and lockout kit for qualified isolation."
+    ],
+    "consumables_and_fasteners": [
+      "26-ga galvanized sheet for specified small plenums; final gauge/reinforcement follows duct dimensions and pressure class.",
+      "UL 181-listed air duct in the designed diameter and required R-value; do not substitute an air connector for a full duct.",
+      "UL 181B-FX tape for compatible flex-jacket closures and UL 181B-M mastic for compatible joints, applied per listing.",
+      "At least 1-1/2-in-wide flex support straps, spaced no more than 4 ft unless a stricter listing applies.",
+      "No. 8 by 1/2-in sheet-metal screws for approved supply/return collar joints, minimum engagement per assembly; never use these in a dryer airway.",
+      "Structural screws selected by the support detail, for example 1/4-in diameter with 2-in effective wood penetration when specifically designed; drywall screws are not structural substitutes.",
+      "Closed-cell gasket tape, nominal 1/8-in thick by 3/4-in wide, for compatible filter-rack seals without obstructing doors.",
+      "Type ACR copper tube of exact specified outside diameter and wall thickness, kept capped; no plumbing tube substitution at refrigerant flares."
+    ],
+    "ppe_and_safety": [
+      "ANSI Z87.1 eye protection and cut-resistant gloves.",
+      "Material-specific dust controls and respiratory protection; masks do not authorize asbestos disturbance.",
+      "Personal lockout; discharge stored energy and verify isolation.",
+      "Secure ladder and supported attic boards; never step on plaster or ducts.",
+      "Ambient CO monitoring during combustion tests; hearing protection and a planned equipment lift."
+    ]
+  },
+  "step_by_step_field_procedures": [
+    {
+      "procedure_id": "HEAT_SURVEY",
+      "title": "Survey the equipment envelope and delivery route",
+      "steps": [
+        "1. Mark a fixed laser benchmark on sound framing and record its offset from finished floor; measure all elevations from that mark.",
+        "2. Measure clear hatch, turns and largest removable equipment component after trim and ladder hardware; record dimensions to 1/8 in.",
+        "3. Tape out the 24-in walkway and 30-by-30-in service platform; record lowest headroom and centerline distance.",
+        "4. Survey actual joists, bearings, cable routes, plumbing hubs and fire separations before locating support reactions or holes.",
+        "5. Draw filter/coil removal envelopes and utility routes; photograph tape endpoints and resolve every collision before ordering."
+      ],
+      "visual_qa_cue": "A labeled datum, continuous access path and unobstructed component-removal arrows are visible together."
+    },
+    {
+      "procedure_id": "HEAT_SUPPORT",
+      "title": "Set the platform and equipment on approved supports",
+      "steps": [
+        "1. Verify the support/anchor detail against actual equipment weight, reactions and sound wood at every fixing point.",
+        "2. Transfer centerlines from the datum; measure diagonals and anchor edge distances before drilling.",
+        "3. Use specified pilots, structural fasteners and embedment; seat without crushing timber or substituting drywall screws.",
+        "4. Fit scheduled isolators, orient equipment and tighten anchors to the actual listed torque; log value and calibrated tool.",
+        "5. Check cabinet in both axes, maintain required drain pitch and verify isolation travel/seismic restraint clearance; never twist the casing."
+      ],
+      "visual_qa_cue": "Cabinet is untwisted, isolator deflection is uniform for its design load, and marked anchor locations match the detail."
+    },
+    {
+      "procedure_id": "HEAT_DUCTS",
+      "title": "Connect and seal supply and return ducts",
+      "steps": [
+        "1. Label every branch diameter and design airflow before cutting; support heavy plenums independently of cabinet flanges.",
+        "2. Extend flex core, cut square and fully seat over collar bead; use the listed clamp method without crushing the core.",
+        "3. Seal the air joint with compatible listed materials; record substrate/cure conditions before insulation conceals it.",
+        "4. Restore insulation and vapor jacket; install at least 1-1/2-in-wide supports no more than 4 ft apart and remove kinks.",
+        "5. Keep boots covered during dusty work; after cure, record the specified leakage test and the applicable code threshold."
+      ],
+      "visual_qa_cue": "Inner-core seals are photographed before insulation, and the finished jacket shows no tears, pinched bends or open boots."
+    },
+    {
+      "procedure_id": "HEAT_DRAIN",
+      "title": "Prove condensate disposal and overflow shutdown",
+      "steps": [
+        "1. Mark primary/auxiliary ports and drain destination using the actual equipment orientation diagram.",
+        "2. Measure fall along every segment; install trap, vent and cleanout in OEM sequence, supported without sags.",
+        "3. Prime the trap; pour a measured water volume at the approved pan test point and confirm discharge without wet joints.",
+        "4. Under the commissioning procedure, simulate high water and prove the selected protection stops equipment before overflow.",
+        "5. Restore normal drains/switches, repeat normal operation and retain both shutdown and leak-free discharge evidence."
+      ],
+      "visual_qa_cue": "Labeled drainage routes, visible positive fall and a documented shutdown test replace a photograph of an empty pan alone."
+    },
+    {
+      "procedure_id": "HEAT_AIRFLOW",
+      "title": "Measure airflow, static pressure and furnace temperature rise",
+      "steps": [
+        "1. Install the scheduled clean filter and set dampers/doors to the defined test state; record blower mode.",
+        "2. Confirm manufacturer static-pressure boundary and test tap locations, then zero the manometer.",
+        "3. Record signed supply and return pressures; total external static equals supply positive minus return negative.",
+        "4. Measure airflow with the approved instrument setup and compare against design and the actual alteration/new-system energy path.",
+        "5. Have the qualified technician measure stable simultaneous furnace supply/return temperatures; verify nameplate rise and correct restrictions before charge changes."
+      ],
+      "visual_qa_cue": "A commissioning sheet shows signed static readings, measured airflow and temperature rise beside the applicable limits."
+    },
+    {
+      "procedure_id": "HEAT_FINAL",
+      "title": "Close out functional controls and maintenance access",
+      "steps": [
+        "1. Obtain qualified refrigerant/gas, electrical and listed startup records before release.",
+        "2. Test heating, applicable cooling, thermostat response and every condensate interlock; confirm fault reset per manual.",
+        "3. Check outdoor clearances, pipe supports, weather seals and defrost disposal during operation.",
+        "4. Operate relevant exhaust fans and complete the required combustion-safety test for remaining atmospheric appliances.",
+        "5. Demonstrate filter/drain/disconnect access; replace contaminated startup filters, retain maintenance records and obtain required inspection sign-off."
+      ],
+      "visual_qa_cue": "Labels, maintenance access and completed test records remain readable after all service panels are reinstalled."
+    }
+  ],
+  "common_diy_and_generalist_mistakes": [
+    {
+      "mistake": "Matching replacement heat output to old gas input.",
+      "consequence": "Oversizing causes short cycling and makes duct defects look like thermostat problems.",
+      "master_craft_fix": "Calculate post-renovation loads, distinguish input from output and select capacity from the applicable design-temperature data."
+    },
+    {
+      "mistake": "Assuming a heat pump needs no condensate plan.",
+      "consequence": "Indoor cooling and outdoor defrost water damage plaster, foundations or walkways.",
+      "master_craft_fix": "Document both water sources, disposal routes and overflow protection before setting equipment."
+    },
+    {
+      "mistake": "Adding thick filtration to an unchanged small return.",
+      "consequence": "Higher resistance reduces flow or raises fan wattage and noise.",
+      "master_craft_fix": "Use measured filter drop and face area; expand return/filter capacity while preserving required filtration."
+    },
+    {
+      "mistake": "Pulling only the outer jacket of flexible duct taut.",
+      "consequence": "Compressed inner helix creates concealed friction and low terminal airflow.",
+      "master_craft_fix": "Extend and inspect the inner core before insulation and jacket closure."
+    },
+    {
+      "mistake": "Using a flue calculator green result as commissioning approval.",
+      "consequence": "The tool does not verify structural, refrigerant, electrical, load or direct-vent listing compliance.",
+      "master_craft_fix": "Retain its geometry output with explicit exclusions and separately record each acceptance test."
+    },
+    {
+      "mistake": "Running the HVAC during sanding with uncovered boots.",
+      "consequence": "Dust fouls coils and spreads lead or other contaminants through occupied rooms.",
+      "master_craft_fix": "Isolate equipment, cover all air openings and clean/inspect before first operation."
+    }
+  ],
+  "inspection_pass_criteria": [
+    "Permit edition, occupancy and alteration classification are recorded; the energy documentation matches the actual equipment and scope.",
+    "Clear access opening, passage width/headroom, service platform and equipment removal routes meet code plus larger listing requirements.",
+    "Structural supports, seismic restraints and anchor torque/embedding records match the reviewed detail; no field-cut structural members.",
+    "Gas, refrigerant and electrical connections have the required qualified test/inspection records and accessible disconnect/shutoff points.",
+    "Listed combustion vent system, termination, combustion air and nuisance assessment are complete where fuel appliances remain.",
+    "Primary condensate route drains without leakage and the chosen overflow protection passes an actual functional test.",
+    "Supply/return ducts are supported, air sealed, insulated and protected; duct leakage results use the correct new or altered-system acceptance path.",
+    "Measured airflow, filter pressure drop, total external static and furnace rise satisfy the applicable equipment/energy criteria with the test setup documented."
+  ]
+}

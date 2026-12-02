@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.1.0",
+  "suite_id": "walls-floors-and-finishes",
+  "general_trade": "Drywall, Historic Plaster, Acoustics, Architectural Paint & Flooring",
+  "license_class": "CSLB C-9 Drywall / C-35 Lathing & Plastering / C-33 Painting / C-15 Flooring",
+  "general_agent_id": "drywall-plaster",
+  "general_skill_id": "trade-drywall-plaster",
+  "prohibited_project_hardcoding": true,
+  "general_invariants": [
+    "Never hang board on any opened wall/ceiling before rough framing, electrical, plumbing, mechanical, blocking, and @verification-photo gates pass.",
+    "Specify explicit GA-214 finish levels per room (Level 2 under tile, Level 4 standard, Level 5 under raking SF window light or satin enamels).",
+    "Treat inter-unit and common stair walls/ceilings as fire-rated (GA-600 / CBC §711) until proven otherwise; enforce pre-1979 lead/asbestos wet/HEPA controls.",
+    "Measure subfloor buildup thickness 't' so all trades convert H_subfloor = H_AFF + t consistently.",
+    "Isolate all project-specific paint palettes, drywall delivery counts, and floor SKUs inside removable ProjectContextOverlay files."
+  ],
+  "cross_trade_interfaces": [
+    {
+      "partner_suite_id": "appliances-and-roughin-gates",
+      "handoff_contract": "Require signed pre-close-in checklist and open-wall tape-measure photos before hanging a single sheet."
+    },
+    {
+      "partner_suite_id": "carpentry",
+      "handoff_contract": "Match historic plaster thickness at casing/baseboard returns and verify floor flatness (<=3/16 in/10 ft) before flooring/trim."
+    }
+  ],
+  "subspecializations": [
+    {
+      "subspec_id": "drywall-edwardian-plaster-and-acoustics",
+      "title": "Gypsum Board, 1900s Wood-Lath Plaster Tie-Ins, Fire Assemblies & Sound Control",
+      "parent_suite_id": "walls-floors-and-finishes",
+      "agent_ids": [
+        "drywall-plaster",
+        "acoustic",
+        "hazmat-demolition",
+        "mason-chimney",
+        "concrete-foundation"
+      ],
+      "skill_ids": [
+        "trade-drywall-plaster",
+        "trade-acoustic-soundproofing",
+        "trade-demolition-hazmat",
+        "trade-masonry-chimney",
+        "trade-concrete-foundation"
+      ],
+      "research_pack": "skills/specialist-consultation/references/research/drywall-edwardian-plaster-and-acoustics.research.json",
+      "playbooks": [
+        "skills/trade-drywall-plaster/references/edwardian-plaster-drywall-and-winter-cure-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/trade-drywall-plaster/scripts/board_shim_and_stc_assembly_calc.py",
+          "cli_example": "python3 \"skills/trade-drywall-plaster/scripts/board_shim_and_stc_assembly_calc.py\" --plaster-in 0.875 --board-in 0.5 --glancing-light",
+          "tests": "skills/trade-drywall-plaster/tests/test_board_shim_stc.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Confirm 100% open-wall rough-in sign-off and blocking photos before hanging drywall.",
+        "Perform raking-light inspection after PVA primer before applying color topcoats."
+      ],
+      "overlay_slot": "drywall-edwardian-plaster-and-acoustics"
+    },
+    {
+      "subspec_id": "architectural-paint-and-color",
+      "title": "Architectural Primers, Enamel Trim Systems, Sheen Cohesion & SF Light Testing",
+      "parent_suite_id": "walls-floors-and-finishes",
+      "agent_ids": [
+        "painter",
+        "color-and-finishes"
+      ],
+      "skill_ids": [
+        "trade-painting-finishes",
+        "design-color-cohesion"
+      ],
+      "research_pack": "skills/specialist-consultation/references/research/architectural-paint-and-color.research.json",
+      "playbooks": [
+        "skills/trade-painting-finishes/references/sf-architectural-paint-sheen-and-prep-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/trade-flooring/scripts/subfloor_flatness_and_coating_spread_calc.py",
+          "cli_example": "python3 \"skills/trade-flooring/scripts/subfloor_flatness_and_coating_spread_calc.py\" paint --sqft 600 --coats 2",
+          "tests": "skills/trade-flooring/tests/test_subfloor_coating_calc.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Verify substrate primer match (PVA on new gypsum, shellac/alkyd on redwood/fir tannins, urethane bonding primer on glossy old trim) before topcoat.",
+        "Confirm physical 18x24 sample-board light check across fog, midday, and 2700K LED sightlines before buying full room gallons."
+      ],
+      "overlay_slot": "architectural-paint-and-color"
+    },
+    {
+      "subspec_id": "hardwood-and-resilient-flooring",
+      "title": "Douglas Fir Subfloors/Refinishing, Uncoupling Membranes, Transitions & Floor Buildup (+t)",
+      "parent_suite_id": "walls-floors-and-finishes",
+      "agent_ids": [
+        "flooring",
+        "landscape"
+      ],
+      "skill_ids": [
+        "trade-flooring",
+        "trade-landscape-hardscape"
+      ],
+      "research_pack": "skills/specialist-consultation/references/research/hardwood-and-resilient-flooring.research.json",
+      "playbooks": [
+        "skills/trade-flooring/references/douglas-fir-subfloor-leveling-stc-underlayment-and-transitions-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/trade-flooring/scripts/subfloor_flatness_and_coating_spread_calc.py",
+          "cli_example": "python3 \"skills/trade-flooring/scripts/subfloor_flatness_and_coating_spread_calc.py\" floor --sqft 240 --dip-10ft 0.125 --wide-plank",
+          "tests": "skills/trade-flooring/tests/test_subfloor_coating_calc.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Measure and publish exact finished-floor buildup thickness 't' per room before final electrical/plumbing/appliance rough-in heights.",
+        "Acclimate wood flooring to equilibrium moisture content (within 2% of subfloor) and screw-squeak subfloor to joists before laying."
+      ],
+      "overlay_slot": "hardwood-and-resilient-flooring"
+    }
+  ]
+}

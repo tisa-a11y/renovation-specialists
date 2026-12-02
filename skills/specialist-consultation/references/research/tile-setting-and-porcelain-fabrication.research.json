@@ -1,0 +1,490 @@
+{
+  "schema_version": "2.0.0",
+  "pack_id": "wet-areas-and-tile.tile-setting-and-porcelain-fabrication",
+  "suite_id": "wet-areas-and-tile",
+  "subspec_id": "tile-setting-and-porcelain-fabrication",
+  "jurisdiction_baseline": "2025 California Title 24 + 2025 San Francisco amendments, operative January 1, 2026; verify permit vesting/supplements. Checked November 30, 2026. Code, OEM rules and field targets differ; public ANSI/TCNA interpretations do not replace full standards.",
+  "building_archetype": "1900–1930 SF Edwardian/Victorian timber housing and stacked R-2 flats. Measure actual Douglas fir, altered framing and lath/plaster; R-3 prescriptive details do not automatically apply.",
+  "primary_sources": [
+    {
+      "authority": "2025 San Francisco Building Code; Board of Supervisors Ordinance 231-25",
+      "section": "Publisher note and ordinance Section 4; https://sfbos.org/sites/default/files/o0231-25.pdf",
+      "verified_rule": "Adopts 2025 CBC/CRC with local amendments, operative January 1, 2026. Establish the governing permit cycle and occupancy before choosing an assembly; existing residential work is not automatically within CRC scope."
+    },
+    {
+      "authority": "2025 California Building Code, Title 24 Part 2",
+      "section": "1206.1–1206.3; https://codes.iccsafe.org/content/CABC2025P1/chapter-12-interior-environment",
+      "verified_rule": "Applicable separations: laboratory STC/IIC >=50, or field NNIC/NISR >=45 under ASTM E336/E1007 respectively, subject to stated exceptions. Preserve penetrations and complete assemblies; concrete membrane ratings do not establish timber-floor performance."
+    },
+    {
+      "authority": "CUSTOM Building Products; ANSI A108 preparation",
+      "section": "TB108, Surface Flatness table; https://www.custombuildingproducts.com/wp-content/uploads/2021/11/tb108-general-requirements-for-installing-finishes.pdf",
+      "verified_rule": "Edge >=15 in or gauged panel: maximum departure 1/8 in in 10 ft and 1/16 in in 2 ft. Smaller ceramic: 1/4 in in 10 ft and 1/16 in in 1 ft. Measure from high points of the required plane, including sloped planes."
+    },
+    {
+      "authority": "CUSTOM Building Products; ANSI A108.5 coverage",
+      "section": "FAQ, mortar coverage; https://www.custombuildingproducts.com/frequently-asked-questions",
+      "verified_rule": "Mortar contact: >=80% interior dry, >=95% wet/exterior. Pull fresh tiles to examine transfer; a specified notch alone does not prove coverage."
+    },
+    {
+      "authority": "Tile Council of North America",
+      "section": "Grout FAQ; ANSI A108.02 Section 4.3.8; https://tcnatile.com/resource-center/faq/grout/",
+      "verified_rule": "ANSI A108.02 §4.3.8 addresses straight, consistent nominal joint centerlines with allowances for tile variation. Verify actual caliber and product minimum joint width; rectified edges do not automatically permit a 1/16-in joint."
+    },
+    {
+      "authority": "TCNA EJ171 / CUSTOM specification",
+      "section": "Movement joints, Part 3 installation; https://www.custombuildingproducts.com/media/765490/3_part_csi_specification_12-11.pdf",
+      "verified_rule": "Published specification uses interior field joints every 20–25 ft and exterior every 8–12 ft. Current EJ171 and exposure may require closer spacing. Joint width depends on movement/sealant/substrate joint; 1/8 in is not universal."
+    },
+    {
+      "authority": "CUSTOM Building Products; ANSI A137.3/A108.19",
+      "section": "TB60, Surface Preparation and Where and How to Install; https://www.custombuildingproducts.com/media/61147216/TB60-Gauged-Porcelain-Tile-Panels-R1018.pdf",
+      "verified_rule": "TB60 reports GPTP abrupt substrate irregularities <=1/32 in and A108.19 adjacent-tile lippage <=1/32 in. Use trained installers and approved handling; these thin-panel provisions do not establish countertop slab support."
+    },
+    {
+      "authority": "MSI; slab-specific example",
+      "section": "2 cm Fabrication Guide, page 3; https://cdn.msisurfaces.com/files/flyers/porcelain-fabrication-installation-guide-2cm.pdf",
+      "verified_rule": "Specific 2 cm slab example: trim 3/8–3/4 in from all four sides; inside radius >=3/16 in (5 mm). These are not universal porcelain limits. Use the selected slab manual for radius, support and cutting sequence."
+    },
+    {
+      "authority": "Cal/OSHA, California Code of Regulations Title 8",
+      "section": "1532.3(c), Table 1 rows i, ii and xii; https://www.dir.ca.gov/title8/1532_3.html",
+      "verified_rule": "Table 1: stationary saws need continuous water feed; indoor handheld saws require APF10 protection. Qualifying shrouded grinding requires >=25 cfm per inch wheel diameter plus specified filtration/cleaning: 5-in wheel needs >=125 cfm."
+    },
+    {
+      "authority": "US Environmental Protection Agency, Renovation Repair and Painting program",
+      "section": "40 CFR 745.85 and 745.86; https://www.epa.gov/lead/renovation-repair-and-painting-program-work-practices",
+      "verified_rule": "Covered pre-1978 work requires certified-firm/renovator practices, containment, controlled tools and cleaning verification. Retain required records 3 years; evaluate painted plaster/trim disturbance before tile demolition."
+    }
+  ],
+  "field_physics_and_edwardian_traps": [
+    {
+      "trap_id": "ACTUAL_LUMBER_AND_LONG_SPAN",
+      "hazard": "Tile cracks over an apparently massive old floor.",
+      "physics": "Full-dimension rough Douglas fir may exceed modern nominal size, but notches, rot and span control stiffness. Between-joist bending is separate.",
+      "pro_mitigation": "Measure actual section, spacing and bearing span; record pipe cuts. Approve structural repairs and tile assembly before heavy topping.",
+      "tolerance": "0 unassessed damaged members; common ceramic design criterion L/360 must be confirmed for the assembly."
+    },
+    {
+      "trap_id": "PLASTER_THICKNESS_DRIFT",
+      "hazard": "Tile and valve trim miss the finish plane.",
+      "physics": "Wood lath/3-coat lime or gypsum plaster may vary 3/4–1-1/8 in; broken keys can hide behind a sound finish. Out-of-plumb corners and settled floors require independent laser datums.",
+      "pro_mitigation": "Measure top/middle/bottom layers; build a backer/membrane/mortar/tile sample. Correct backing before waterproofing.",
+      "tolerance": "Survey range is not an assumed thickness; field repeatability target 1/16 in."
+    },
+    {
+      "trap_id": "BALLOON_FRAME_DRAFT_PATH",
+      "hazard": "Demolition opens smoke and air bypasses.",
+      "physics": "Continuous stud bays and pipe chases connect floors to attic; a tile-face patch leaves concealed bypasses open.",
+      "pro_mitigation": "Identify fireblocks/rated penetrations, retain inspection access and install approved details; ordinary foam/grout proves no rating.",
+      "tolerance": "0 missing required fireblocks; annulus and fill depth exactly per listed system."
+    },
+    {
+      "trap_id": "MARINE_FOG_CURE",
+      "hazard": "Grout covers weak uncured bedding.",
+      "physics": "Cool coastal air slows evaporation; dense porcelain over membrane traps moisture. Dry edges do not prove center cure.",
+      "pro_mitigation": "Log surface temperature/humidity; condition within product limits. Follow the actual cure instructions, using a witness sample where useful.",
+      "tolerance": "0 applications below OEM minimum temperature; no universal 24/48-hour release."
+    },
+    {
+      "trap_id": "SEISMIC_JUNCTION",
+      "hazard": "Tile tents at a moving junction.",
+      "physics": "Timber diaphragms rack; intersecting planes and repaired framing move differently. Hard grout transfers strain to tile.",
+      "pro_mitigation": "Continue structural joints through tile and provide designed soft joints; investigate differential vertical displacement.",
+      "tolerance": "0 rigid bridges across movement joints; width/depth per approved design."
+    },
+    {
+      "trap_id": "ACOUSTIC_FLANKING",
+      "hazard": "Footsteps transmit into the flat below.",
+      "physics": "Mortar or fasteners bridging a resilient layer bypass isolation; concrete test ratings do not describe timber/plaster floors.",
+      "pro_mitigation": "Preserve the approved full assembly and perimeter separation; prevent screed, grout and screws from bridging isolation.",
+      "tolerance": "Where applicable: STC/IIC >=50 lab or NNIC/NISR >=45 field; 0 rigid perimeter bridges."
+    },
+    {
+      "trap_id": "CAST_IRON_STACK_VIBRATION",
+      "hazard": "A niche hides a moving hub stack.",
+      "physics": "Hub-and-spigot cast iron is heavy; removing old lath or wall restraint can expose unknown support and leakage.",
+      "pro_mitigation": "Have piping support and joints verified before closure; preserve cleanout access and listed penetration treatment.",
+      "tolerance": "0 backer/tile used as pipe support; full required service opening remains accessible."
+    },
+    {
+      "trap_id": "CALIBER_ACCUMULATION",
+      "hazard": "Niche lands on a fragile strip.",
+      "physics": "A 0.02-in pitch error over 25 courses shifts the last joint 1/2 in; bowed spacers add drift.",
+      "pro_mitigation": "Measure 10 tiles from 3 boxes; verify exact joint count and physical story pole before mortar.",
+      "tolerance": "Field sample repeatability 1/32 in; half-tile edge and 1-in obstacle leg are design heuristics."
+    },
+    {
+      "trap_id": "PORCELAIN_REENTRANT_CORNER",
+      "hazard": "An L-cut splits during lifting.",
+      "physics": "Sharp corners concentrate stress; blade chips initiate cracks and thin ligaments bend during transport.",
+      "pro_mitigation": "Form OEM-approved radii before joining cuts, support both sides and plan frame lifting; split the layout if necessary.",
+      "tolerance": "0 square corners where radii are required; radius follows actual material manual."
+    },
+    {
+      "trap_id": "HISTORIC_CONTAMINATED_SUBSTRATE",
+      "hazard": "Tile detaches with old paint attached.",
+      "physics": "The weakest layer controls bond; old paint, adhesive and flooring can introduce lead or asbestos hazards.",
+      "pro_mitigation": "Assess suspect materials before abrasion; prepare by approved methods and trial adhesion on the intended sound substrate.",
+      "tolerance": "0 unassessed suspect layers power-abraded; no single moisture reading releases covering."
+    }
+  ],
+  "diagnostic_decision_trees": [
+    {
+      "question_class": "Avoid fragile end cuts",
+      "required_inputs": [
+        "clear span after movement gaps, in",
+        "actual tile height and joint width, in",
+        "obstacle coordinates from one datum"
+      ],
+      "branches": [
+        "IF any dimension is unknown -> THEN HOLD and measure.",
+        "IF inputs are complete -> THEN run actual caliber/pitch through the calculator.",
+        "IF passes_all_sliver_gates is false -> THEN revise starter or permissible boundary and approve compromise.",
+        "IF true -> THEN verify physical dry strip; script checks 1-D geometry, not radius, joint compliance or support."
+      ],
+      "calculator_ref": "skills/trade-tile/scripts/tile_layout_and_sliver_check.py"
+    },
+    {
+      "question_class": "Release substrate for tile format",
+      "required_inputs": [
+        "largest tile edge, in",
+        "10-ft/local gap map",
+        "soundness and assembly approval",
+        "waterproofing release"
+      ],
+      "branches": [
+        "IF loose, leaking or structurally unapproved -> THEN HOLD regardless of flatness.",
+        "IF edge >=15 in and deviation exceeds 1/8 in/10 ft or 1/16 in/2 ft -> THEN flatten and remeasure.",
+        "IF smaller tile exceeds its approved tolerance -> THEN prepare before bonding.",
+        "IF substrate passes -> THEN use calculator for course layout only; it does not inspect flatness/waterproofing."
+      ],
+      "calculator_ref": "skills/trade-tile/scripts/tile_layout_and_sliver_check.py"
+    },
+    {
+      "question_class": "Resolve running-bond lippage",
+      "required_inputs": [
+        "tile warpage",
+        "offset percentage",
+        "OEM limits",
+        "mockup acceptance criteria"
+      ],
+      "branches": [
+        "IF OEM limits are missing -> THEN HOLD pattern approval.",
+        "IF chosen offset exceeds allowance -> THEN reduce it or follow the permitted mockup-approval route.",
+        "IF crown-to-end mismatch remains -> THEN change offset/joint/tile rather than forcing it flat.",
+        "IF approved -> THEN run layout spans separately; calculator does not simulate warpage or lippage."
+      ],
+      "calculator_ref": "skills/trade-tile/scripts/tile_layout_and_sliver_check.py"
+    },
+    {
+      "question_class": "Approve porcelain cutout fabrication",
+      "required_inputs": [
+        "category/thickness",
+        "OEM radius/bridge/support requirements",
+        "template and kerf",
+        "lifting capacity and route"
+      ],
+      "branches": [
+        "IF radius/support/manual data are absent -> THEN HOLD fabrication.",
+        "IF radius or ligament is below OEM minimum -> THEN enlarge radius or revise opening/seams.",
+        "IF a cut leaves fragile unsupported material -> THEN design support/lift sequence before final cut.",
+        "IF approved -> THEN coordinate surrounding joints with calculator; it does not certify slab strength or machining."
+      ],
+      "calculator_ref": "skills/trade-tile/scripts/tile_layout_and_sliver_check.py"
+    },
+    {
+      "question_class": "Release grout or wet service",
+      "required_inputs": [
+        "batch/water record",
+        "surface temperature/humidity/time",
+        "fresh coverage photos",
+        "OEM cure intervals"
+      ],
+      "branches": [
+        "IF mortar has skinned or coverage fails -> THEN replace fresh bedding and repeat pull check.",
+        "IF conditions exceed product limits -> THEN HOLD and condition the space; do not retemper expired mortar.",
+        "IF cure or movement-joint inspection is incomplete -> THEN HOLD next operation.",
+        "IF all pass -> THEN document release; calculator retains layout data only and gives no cure approval."
+      ],
+      "calculator_ref": "skills/trade-tile/scripts/tile_layout_and_sliver_check.py"
+    }
+  ],
+  "oem_category_physics": [
+    "Dense porcelain needs compatible mortar wetting and contact. Remove back dust/release powder without leaving film; a clean tile back on a fresh pull indicates poor transfer.",
+    "ANSI A118.4/A118.15 mortar classifications do not set one universal water ratio or bed thickness. Follow the actual bag data, substrate and membrane approval; cold slows hydration and polymer development.",
+    "Large-and-heavy-tile mortar supports its permitted bed range; notch height is not compressed bed thickness. Flatten first rather than floating individual tiles on thick blobs.",
+    "Premixed organic adhesive relies on evaporation and can remain soft behind large porcelain over membrane. Use only where its actual tile-size, substrate and water-exposure limits permit.",
+    "Cement, rapid, epoxy and ready-to-use grouts have different mixing and washing windows. Excess wash water changes cement-grout color; partial epoxy batches require explicit manufacturer permission.",
+    "Gauged panels require full handling support and approved ANSI A108.19 bedding. Match suction capacity, backing compatibility and access route; panel bending can unseat an already bedded edge.",
+    "Thick counter slabs need their own radius, trimming, span and sink-support rules. Thin-panel installation data cannot authorize countertop overhangs or corner details.",
+    "Crack isolation, uncoupling, waterproofing and sound control are distinct claims. Verify each for the assembly; no membrane repairs defective joists or permits differential vertical displacement.",
+    "ASTM C920 sealant needs suitable class, two-sided adhesion and controlled depth. Use approved rod/bond-breaker to avoid third-side adhesion; color alone is not a selection criterion."
+  ],
+  "bilingual_field_terms": [
+    {
+      "en": "tile",
+      "es_mx": "azulejo / loseta"
+    },
+    {
+      "en": "large-format tile",
+      "es_mx": "loseta de gran formato"
+    },
+    {
+      "en": "gauged porcelain panel",
+      "es_mx": "panel delgado de porcelanato calibrado"
+    },
+    {
+      "en": "tile caliber",
+      "es_mx": "calibre de la loseta"
+    },
+    {
+      "en": "story pole",
+      "es_mx": "regla de modulación"
+    },
+    {
+      "en": "finished floor level",
+      "es_mx": "nivel de piso terminado"
+    },
+    {
+      "en": "plumb",
+      "es_mx": "a plomo"
+    },
+    {
+      "en": "flatness",
+      "es_mx": "planeidad"
+    },
+    {
+      "en": "slope to drain",
+      "es_mx": "pendiente hacia la coladera"
+    },
+    {
+      "en": "notched trowel",
+      "es_mx": "llana dentada"
+    },
+    {
+      "en": "thin-set mortar",
+      "es_mx": "mortero adhesivo / pegazulejo"
+    },
+    {
+      "en": "back-buttering",
+      "es_mx": "embadurnado del reverso de la loseta"
+    },
+    {
+      "en": "directional troweling",
+      "es_mx": "peinado del adhesivo en un solo sentido"
+    },
+    {
+      "en": "mortar coverage",
+      "es_mx": "cobertura del adhesivo"
+    },
+    {
+      "en": "collapsed ridges",
+      "es_mx": "surcos del adhesivo aplastados"
+    },
+    {
+      "en": "grout",
+      "es_mx": "boquilla"
+    },
+    {
+      "en": "grout joint",
+      "es_mx": "junta para boquilla"
+    },
+    {
+      "en": "movement joint",
+      "es_mx": "junta de movimiento"
+    },
+    {
+      "en": "backer rod",
+      "es_mx": "cordón de respaldo"
+    },
+    {
+      "en": "silicone sealant",
+      "es_mx": "sellador de silicón"
+    },
+    {
+      "en": "lippage",
+      "es_mx": "ceja entre losetas"
+    },
+    {
+      "en": "sliver cut",
+      "es_mx": "tira angosta de loseta"
+    },
+    {
+      "en": "inside-corner radius",
+      "es_mx": "radio de esquina interior"
+    },
+    {
+      "en": "miter cut",
+      "es_mx": "corte a inglete"
+    },
+    {
+      "en": "wet saw",
+      "es_mx": "cortadora de disco con agua"
+    },
+    {
+      "en": "diamond blade",
+      "es_mx": "disco diamantado"
+    },
+    {
+      "en": "niche sill",
+      "es_mx": "repisa inferior del nicho"
+    },
+    {
+      "en": "suction lifting frame",
+      "es_mx": "bastidor de ventosas"
+    }
+  ],
+  "generalist_tool_and_consumable_kit": {
+    "tools": [
+      "10-ft and 24-in straightedges with 1/32-in gap gauge.",
+      "Reversal-checked laser, 1/16-in tape, and 1/32-in-or-finer caliper/steel rule. Surface thermometer/hygrometer for logged cure conditions.",
+      "Wet bridge saw with continuous water feed, matching porcelain blade/arbor/RPM and outfeed support.",
+      "Specified mixer/paddle, graduated water jug, clean buckets and scale for approved partial batches.",
+      "1/4 x 1/4, 1/4 x 3/8 and 1/2 x 1/2-in notch trowels; select by transfer trial.",
+      "Rated suction cups and panel frame; inspect seals and capacity before each lift.",
+      "Wet-rated diamond core bits, radius templates and guarded variable-speed polishing equipment.",
+      "Nonmarring grout float, sponges, microfiber cloths and separate rinse buckets."
+    ],
+    "consumables_and_fasteners": [
+      "ANSI A118.4/A118.15 mortar approved for membrane/tile; current shelf life and specified water ratio.",
+      "ANSI A118.6/A118.7 cement grout or A118.3 epoxy with approved joint-width range.",
+      "ASTM C920 silicone, specified movement class, wet-service compatibility and required primer.",
+      "Closed-cell rod in 1/4, 3/8 or 1/2-in stock; select compression/depth per sealant instructions.",
+      "Rigid 1/16, 1/8 and 3/16-in spacers for mockups; use only approved final width.",
+      "OEM-approved corrosion-resistant backer screws, commonly 1-1/4 or 1-5/8 in for wood; no drywall screws.",
+      "Nominal 2-in alkali-resistant board mesh with compatible cementitious bedding where required.",
+      "Noncompressible removable horseshoe shims in 1/16 and 1/8-in sizes; no permanent movement-joint bridging."
+    ],
+    "ppe_and_safety": [
+      "ANSI Z87.1 glasses plus face shield for chip-producing work.",
+      "Cut-resistant handling gloves and alkali-resistant cement gloves; keep clear of blades.",
+      "Hearing protection, nonslip footwear and knee protection.",
+      "Task/exposure-selected respirator with required medical evaluation and fit test; appearance is not APF.",
+      "GFCI supply, wet-rated tools and drip loops; keep electrical connections above slurry.",
+      "Water/extraction controls and HEPA cleanup; no dry sweeping or compressed-air silica cleanup."
+    ]
+  },
+  "step_by_step_field_procedures": [
+    {
+      "procedure_id": "survey-substrate",
+      "title": "Survey and release substrate",
+      "steps": [
+        "1. Verify approved assembly and concealed structural, plumbing, fire and waterproofing releases before receiving the surface.",
+        "2. Mark one laser benchmark outside wet work; label finished-floor elevation and planned build-up separately from subfloor.",
+        "3. Map the 10-ft straightedge gap along, across and diagonally through each field; measure from high points without forcing it.",
+        "4. Check local humps with a 24-in straightedge and inspect loose board/keys. Assess suspect coatings before abrasion.",
+        "5. Flatten with approved patch/primer within thickness and cure limits; do not grind membrane or erase shower slope.",
+        "6. Remeasure long/local flatness and drainage planes; photograph gauge, straightedge and named location."
+      ],
+      "visual_qa_cue": "Corrected gap map matches visible readings and retains drainward planes."
+    },
+    {
+      "procedure_id": "story-pole",
+      "title": "Build and check a physical story pole",
+      "steps": [
+        "1. Sample 10 actual tiles from at least 3 boxes; choose joint from actual variation and OEM/approved mockup requirements.",
+        "2. Lay 10 tiles with 9 internal joints. Mean tile height = (strip length minus 9 times joint width) divided by 10.",
+        "3. Deduct designed movement gaps from field span; mark zero and tape all niche, window and trim coordinates from it.",
+        "4. Run actual height/joint/obstacles through the calculator. Its 1/16-in search and half-tile/1-in defaults are heuristics.",
+        "5. Transfer chosen courses to a stick; check both wall ends and every opening, including actual cutout-edge ligament.",
+        "6. Photograph approved strip and story pole; label starter. Repeat horizontal analysis separately before wrapping corners."
+      ],
+      "visual_qa_cue": "Physical strip and story pole agree at end cuts and each fixed obstacle."
+    },
+    {
+      "procedure_id": "mortar-coverage",
+      "title": "Mix and verify full bedding",
+      "steps": [
+        "1. Check shelf life, compatibility and temperature. Measure water per bag, record batch start and preserve the ratio.",
+        "2. Mix at specified RPM, slake/remix as directed and discard beyond pot life; do not revive with extra water.",
+        "3. Key mortar into clean substrate; comb straight parallel ridges providing short air-escape paths, not swirls.",
+        "4. Key into tile back as required; set fresh and move across ridges enough to collapse them while holding joints.",
+        "5. Lift first tile and samples after condition/tool changes; inspect both faces for required coverage and edge support.",
+        "6. Replace skinned/poorly transferred fresh mortar; adjust notch or spread area, reset and photograph a passing pull."
+      ],
+      "visual_qa_cue": "Lifted tile shows collapsed ridges and documented required contact."
+    },
+    {
+      "procedure_id": "porcelain-fabrication",
+      "title": "Template and fabricate porcelain",
+      "steps": [
+        "1. Identify panel versus slab and obtain actual radius, bridge, support and handling requirements before marking.",
+        "2. Mark finished opening, kerf, internal radii and waste side; dry-fit fixture template including required clearance.",
+        "3. Support piece and waste fully on a stable table; set approved blade speed and continuous water delivery.",
+        "4. Form approved radii first, then join tangent cuts without overrunning them; follow required tension-relief order.",
+        "5. Trial edge finish on spare material; ease edges without razor miters or overheating. Do not clamp ligaments into bending.",
+        "6. Inspect both faces for cracks, lift with planned frame and dry-fit. Release only after support and clearance pass."
+      ],
+      "visual_qa_cue": "Visible rounded corners and intact ligaments match the actual manual/template."
+    },
+    {
+      "procedure_id": "niche-and-trim",
+      "title": "Set niche and trim interfaces",
+      "steps": [
+        "1. Verify waterproofing, pipe tests and drainward substrate sill; tile is not the sole waterproof layer.",
+        "2. Measure front/back opening including mortar/tile thickness; dry-fit all parts without forcing a racked box square.",
+        "3. Select a reachable bedding sequence retaining movement gaps; back-first is one option, not a universal rule.",
+        "4. Set designed sill pitch; example 1/4 in/ft gives 1/8-in fall across 6 in. Confirm applicable OEM detail before using.",
+        "5. Fully bed and brace head/jambs without membrane punctures; protect edges and clean flexible-joint squeeze-out.",
+        "6. After permitted cure, test local drainage and check trim/hardware fit without pinching tile or blocking drainage."
+      ],
+      "visual_qa_cue": "Measured sill pitch drains outward; joints remain clean and membrane intact."
+    },
+    {
+      "procedure_id": "grout-seal-release",
+      "title": "Grout, seal and release service",
+      "steps": [
+        "1. Confirm actual cure-to-grout conditions; remove required spacers and clean joint depth without cutting membrane.",
+        "2. Protect adjoining materials; mix per grout instructions, trial cleaning and pack manageable areas diagonally.",
+        "3. Wash at required stage with well-wrung sponge; do not flood soft joints. Remove residue only by compatible methods.",
+        "4. Keep movement joints free of mortar/grout; prepare dry sides and install rod/bond-breaker at specified depth.",
+        "5. Apply compatible sealant continuously, tool within open time for two-sided adhesion and remove masking carefully.",
+        "6. Record slowest cure-to-water/traffic requirement; inspect drainage, lippage, sharp edges and access before release."
+      ],
+      "visual_qa_cue": "Full grout and continuous flexible joints show no rigid bridges, gaps or residue."
+    }
+  ],
+  "common_diy_and_generalist_mistakes": [
+    {
+      "mistake": "Using nominal carton size",
+      "consequence": "Caliber error accumulates into niche/end slivers.",
+      "master_craft_fix": "Measure sample and spacer pitch; confirm calculator with physical story pole."
+    },
+    {
+      "mistake": "Lifting tile with clips over uneven bedding",
+      "consequence": "Aligned edges hide voids and unsupported corners.",
+      "master_craft_fix": "Flatten first, fully bed and prove transfer; clips only align within approved system."
+    },
+    {
+      "mistake": "Grouting movement joints",
+      "consequence": "Differential movement cracks grout or tile.",
+      "master_craft_fix": "Reserve designed gaps and use approved sealant/backing geometry."
+    },
+    {
+      "mistake": "Setting into skinned mortar",
+      "consequence": "Flattened ridges never wet the tile back.",
+      "master_craft_fix": "Reduce spread area, replace skinned mortar and repeat fresh pull checks."
+    },
+    {
+      "mistake": "Square porcelain inside corners",
+      "consequence": "Corner microcracks propagate during lift or tightening.",
+      "master_craft_fix": "Use actual OEM radii/support, core first or change seams/opening."
+    },
+    {
+      "mistake": "Universal 24-hour cure release",
+      "consequence": "Cold damp bedding remains weak under grout or water.",
+      "master_craft_fix": "Log conditions and obey each product cure restriction."
+    }
+  ],
+  "inspection_pass_criteria": [
+    "Governing permit cycle/occupancy and required concealed-work releases are documented; distinguish DBI code approval from master-craft aesthetic acceptance.",
+    "Long/local flatness readings pass; drainage planes have no backfall. Level alone does not certify flatness.",
+    "Product compatibility, shelf life, batch water, temperature, bed thickness and cure records match actual installed components.",
+    "Fresh pull photos establish required coverage and edge support; finished tapping is supplementary evidence only.",
+    "Designed movement joints have correct width/depth, two-sided adhesion and no rigid bridges; required structural joints continue through finish.",
+    "Porcelain radii, ligaments, overhang and sink support match actual manual; no visible cracks/chips or unknown support details.",
+    "Required fire/acoustic assemblies remain complete at repairs, niches and penetrations; product-only sound claims are insufficient.",
+    "Traffic/water release follows the slowest component cure under recorded conditions; retain photos and maintenance instructions."
+  ]
+}

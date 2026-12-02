@@ -1,0 +1,6 @@
+interface:
+  display_name: "Magicplan Web Editing"
+  short_description: "Read, duplicate, edit, and export floor plans, recessed wall..."
+  default_prompt: "Use $magicplan-web-editing, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
+policy:
+  allow_implicit_invocation: true

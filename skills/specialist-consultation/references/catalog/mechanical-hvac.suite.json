@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.1.0",
+  "suite_id": "mechanical-hvac",
+  "general_trade": "Mechanical Heating, Heat Pumps & Exhaust Venting (C-20)",
+  "license_class": "CSLB C-20 Warm-Air Heating, Ventilating and Air-Conditioning",
+  "general_agent_id": "hvac",
+  "general_skill_id": "trade-hvac",
+  "prohibited_project_hardcoding": true,
+  "general_invariants": [
+    "Enforce written energy-rebate reservation prerequisite checks (BayREN/EASE/GoGreen) BEFORE ordering or starting heating/panel/insulation scope.",
+    "Under flat-roof zero-penetration constraints, ban Category I horizontal gravity sidewall vents; require listed power venter, Cat IV direct-vent w/ condensate pan, or electric heat pump.",
+    "Enforce SFMC §802.8 >= 4.0 ft interior property-line sidewall flue clearance and CMC §504.4 14-ft rigid metal dryer exhaust rule.",
+    "Keep heating contractor scope cleanly separated from owner-crew kitchen hood and bath exhaust scope unless explicitly contracted.",
+    "Isolate all project-specific furnace coordinates, cavity heights, and contractor names inside removable ProjectContextOverlay files."
+  ],
+  "cross_trade_interfaces": [
+    {
+      "partner_suite_id": "carpentry",
+      "handoff_contract": "Lock 1:1 coordinates between attic hatch, <=20 ft 24-in OSB catwalk, and 30x30 furnace service platform."
+    },
+    {
+      "partner_suite_id": "electrical",
+      "handoff_contract": "Provide dedicated furnace branch circuit + local disconnect + line-side independent 15A GFCI <=25 ft + switched entry LED."
+    }
+  ],
+  "subspecializations": [
+    {
+      "subspec_id": "heating-furnaces-and-heat-pumps",
+      "title": "Horizontal Attic Furnaces, Ducted/Split Heat Pumps, Supply Ducts & Rebate Gates",
+      "parent_suite_id": "mechanical-hvac",
+      "agent_ids": [
+        "hvac",
+        "insulation-weatherization",
+        "mep-energy-consultant",
+        "rebates-and-financing"
+      ],
+      "skill_ids": [
+        "trade-hvac",
+        "trade-insulation-weatherization",
+        "rebate-reservation-guard"
+      ],
+      "research_pack": "skills/specialist-consultation/references/research/heating-furnaces-and-heat-pumps.research.json",
+      "playbooks": [
+        "skills/trade-hvac/references/horizontal-attic-furnace-heat-pump-and-duct-commissioning-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/trade-hvac/scripts/vent_pitch_and_clearance_check.py",
+          "cli_example": "python3 \"skills/trade-hvac/scripts/vent_pitch_and_clearance_check.py\" sidewall --mode mechanical_draft_power_venter --run-ft 14.5 --pitch 0.25 --property-line-ft 12.0",
+          "tests": "skills/trade-hvac/tests/test_vent_check.py"
+        }
+      ],
+      "hold_point_gates": [
+        "STOP any equipment purchase or installation before BayREN/GoGreen pre-approval reservation is verified in writing.",
+        "Confirm 30x30 level platform, vibration isolation per OEM, and R-6+ sealed attic ducts."
+      ],
+      "overlay_slot": "heating-furnaces-and-heat-pumps"
+    },
+    {
+      "subspec_id": "flues-hood-dryer-and-bath-exhaust",
+      "title": "Sidewall Combustion Flues, 14-ft Dryer Ducts, 6-in Range Hoods & Bath Fans",
+      "parent_suite_id": "mechanical-hvac",
+      "agent_ids": [
+        "hvac-venting-flue"
+      ],
+      "skill_ids": [
+        "hvac-venting-flue",
+        "trade-hvac"
+      ],
+      "research_pack": "skills/specialist-consultation/references/research/flues-hood-dryer-and-bath-exhaust.research.json",
+      "playbooks": [
+        "skills/trade-hvac/references/sfmc-flat-roof-sidewall-vent-and-duct-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/trade-hvac/scripts/exhaust_duct_and_makeup_air_calc.py",
+          "cli_example": "python3 \"skills/trade-hvac/scripts/exhaust_duct_and_makeup_air_calc.py\" hood --cfm 600 --duct-in 6",
+          "tests": "skills/trade-hvac/tests/test_exhaust_makeup_air.py"
+        },
+        {
+          "script": "skills/trade-hvac/scripts/vent_pitch_and_clearance_check.py",
+          "cli_example": "python3 \"skills/trade-hvac/scripts/vent_pitch_and_clearance_check.py\" --help",
+          "tests": "skills/trade-hvac/tests/test_vent_check.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Inspect dryer duct before close-in: 28-ga smooth rigid 4-in metal, UL 181B foil tape, ZERO screws in airstream, ZERO screen at exterior damper.",
+        "Verify bath fan uses 6-in rigid duct (<= 0.25 iwc static pressure) sloped toward exterior cap with R-4+ attic wrap."
+      ],
+      "overlay_slot": "flues-hood-dryer-and-bath-exhaust"
+    }
+  ]
+}

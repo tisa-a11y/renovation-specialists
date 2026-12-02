@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.1.0",
+  "suite_id": "wet-areas-and-tile",
+  "general_trade": "Wet-Area Waterproofing, Ceramic/Porcelain Tile & Slab Fabrication (C-54)",
+  "license_class": "CSLB C-54 Ceramic and Mosaic Tile Contractor",
+  "general_agent_id": "tile-setter",
+  "general_skill_id": "trade-tile",
+  "prohibited_project_hardcoding": true,
+  "general_invariants": [
+    "Measure real 10-tile + 10-spacer caliber pitch on site before snapping starter lines and check EVERY fixed obstacle (niches, sills, valves) against <1.5 in slivers.",
+    "Check wall/floor flatness (<=1/4 in/10 ft standard; <=1/8 in/10 ft large-format >=15 in, max 33% offset) BEFORE waterproofing — never blob >3/16 in thinset.",
+    "Never drive temporary ledger screws through cured low wet-zone waterproofing; use horseshoe shims off protected tub/floor decks.",
+    "Double/quadruple drying & cure clocks (24-48h) in unheated 52-60 F damp winter weather; leave 1/8 in clean corners for 100% silicone (TCNA EJ171).",
+    "Isolate all project-specific tile SKUs, bullnose counts, and zero-metal aesthetic locks inside removable ProjectContextOverlay files."
+  ],
+  "cross_trade_interfaces": [
+    {
+      "partner_suite_id": "plumbing-and-piping",
+      "handoff_contract": "Verify mortar-bedded tub rim level, separate inner tub-to-stone silicone bead on rimless drop-in tubs, and scrap-tile valve guard depth check before tiling."
+    },
+    {
+      "partner_suite_id": "walls-floors-and-finishes",
+      "handoff_contract": "Reconcile 0.42-in 1/2 HardieBacker vs 0.50-in 1/2 drywall plane step via 10-12 in feathering or thinset absorption."
+    }
+  ],
+  "subspecializations": [
+    {
+      "subspec_id": "membranes-substrates-and-moisture",
+      "title": "Cement Backers, Sheet/Liquid Waterproofing, Rimless Tub Tie-Ins & Moisture Control",
+      "parent_suite_id": "wet-areas-and-tile",
+      "agent_ids": [
+        "waterproofing-moisture",
+        "roofer-exterior"
+      ],
+      "skill_ids": [
+        "trade-waterproofing-moisture-mold",
+        "trade-tile",
+        "trade-roofing-exterior"
+      ],
+      "research_pack": "skills/specialist-consultation/references/research/membranes-substrates-and-moisture.research.json",
+      "playbooks": [
+        "skills/trade-waterproofing-moisture-mold/references/shower-pan-preslope-sheet-liquid-membranes-and-24h-flood-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/trade-waterproofing-moisture-mold/scripts/shower_pan_preslope_and_flood_calc.py",
+          "cli_example": "python3 \"skills/trade-waterproofing-moisture-mold/scripts/shower_pan_preslope_and_flood_calc.py\" --width-in 36 --length-in 60 --drain-x 18 --drain-y 30",
+          "tests": "skills/trade-waterproofing-moisture-mold/tests/test_shower_pan_calc.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Gate 1 (Pre-Membrane): Straightedge flatness, alkali-resistant mesh + thinset taped HardieBacker joints, and window/niche framing verified.",
+        "Gate 2 (Cured Membrane STOP): Pinhole-free cured membrane mil thickness across all seams, screws, niches, and rimless tub deck tie-in photographed before thinset."
+      ],
+      "overlay_slot": "membranes-substrates-and-moisture"
+    },
+    {
+      "subspec_id": "tile-setting-and-porcelain-fabrication",
+      "title": "Subway & Large-Format Tile Layout, Anti-Sliver Story Poles, Porcelain Niches & EJ171 Grout/Silicone",
+      "parent_suite_id": "wet-areas-and-tile",
+      "agent_ids": [
+        "tile-setter"
+      ],
+      "skill_ids": [
+        "trade-tile"
+      ],
+      "research_pack": "skills/specialist-consultation/references/research/tile-setting-and-porcelain-fabrication.research.json",
+      "playbooks": [
+        "skills/trade-tile/references/field-limitations-and-crew-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/trade-tile/scripts/tile_layout_and_sliver_check.py",
+          "cli_example": "python3 \"skills/trade-tile/scripts/tile_layout_and_sliver_check.py\" --span 71.25 --tile-h 2.94 --joint 0.0625 --obstacles 21.0,36.0",
+          "tests": "skills/trade-tile/tests/test_tile_layout_and_sliver_check.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Gate 3 (Story-Pole & 95% Wet Coverage): Story pole verified against all niches/sills + 1 pulled wet tile back photographed (>=95% collapsed ridges).",
+        "Gate 4 (Clean EJ171 Movement Joints): Scrape 1/8-in corner/deck gaps clean while wet; apply 100% silicone 24-48h AFTER grout dries."
+      ],
+      "overlay_slot": "tile-setting-and-porcelain-fabrication"
+    }
+  ]
+}

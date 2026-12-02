@@ -1,0 +1,85 @@
+{
+  "schema": "specialist-context-packet-v1",
+  "packet_id": null,
+  "created_at": null,
+  "parent_session": null,
+  "worker_job": null,
+  "package_version": "0.2.1",
+  "bindings": {
+    "package_root": {
+      "kind": null,
+      "locator": null,
+      "observed_at": null,
+      "verification_evidence": null,
+      "note": "Actual receiving extraction/upload mount/verified repository checkout; never assumed parent cwd or the project owner Mac path."
+    },
+    "project_root": {
+      "kind": "google_drive_folder",
+      "provider_id": "DRIVE_FILE_ID",
+      "provider_url": "https://drive.google.com/drive/folders/DRIVE_FILE_ID",
+      "observed_at": null,
+      "local_mirror_binding": null
+    }
+  },
+  "question": {
+    "request": null,
+    "decision_stage": null,
+    "human_stated_options_and_why": [],
+    "latest_user_scope_and_corrections": [],
+    "known_uncertainty": []
+  },
+  "selected_specialists": [],
+  "instruction_entries": [],
+  "source_entries": [],
+  "field_evidence": [],
+  "cross_trade_impacts": [],
+  "primary_manual_code_references": [],
+  "scope": {
+    "allowed_actions": [
+      "read_only_consultation"
+    ],
+    "owned_write_targets": [],
+    "existing_owners_and_writers": [],
+    "audience": null,
+    "original_minutes_or_receipt_anchor": null,
+    "output_destination": null
+  },
+  "output_contract": {
+    "deliverable": null,
+    "question_acceptance_criteria": [],
+    "prohibited_guesses": [],
+    "unresolved_critical_inputs": []
+  },
+  "worker_read_receipt": {
+    "package_base_resolved": null,
+    "project_provider_bindings_resolved": [],
+    "entries_actually_read": [],
+    "missing_or_conflicting": [],
+    "context_loaded": "unverified"
+  },
+  "freshness": {
+    "invalidated_by": [],
+    "required_final_source_recheck": []
+  },
+  "checked_for_this_question": "unverified",
+  "entry_template": {
+    "entry_id": null,
+    "kind": null,
+    "namespace": null,
+    "provider_kind": null,
+    "relative_path": null,
+    "provider_id": null,
+    "provider_url": null,
+    "provider_revision": null,
+    "revision_missing_reason": null,
+    "content_sha256": null,
+    "fetched_at": null,
+    "audience": null,
+    "sections_or_objects": [],
+    "delivery_mode": null,
+    "content": null,
+    "attachment_locator": null,
+    "read_evidence": null
+  },
+  "gate_note": "Instruction/review contract only; not runtime enforcement. Do not dispatch consequential advice with unbound required base, unread required body or unresolved critical evidence. No all-53 preload."
+}

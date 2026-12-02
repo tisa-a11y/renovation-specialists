@@ -1,0 +1,6 @@
+interface:
+  display_name: "SF Code Check"
+  short_description: "Check 2025 California Title 24 and San Francisco Building..."
+  default_prompt: "Use $sf-code-check, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
+policy:
+  allow_implicit_invocation: true

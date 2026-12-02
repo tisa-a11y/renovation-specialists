@@ -1,0 +1,346 @@
+{
+  "author": "🎨 the active project Interior Designer, Codex, the owner's account, session <session_id>",
+  "created_at": "2026-11-10T00:10:49Z",
+  "revision": "R1",
+  "kind": "declarative_routing_reference_not_runtime_dispatch",
+  "operating_guide": "2026-<configured_source_id>.md",
+  "inventory": "2026-<configured_source_id>.json",
+  "existing_consultation_catalog": "2026-<configured_source_id>.json",
+  "route_priority": [
+    "explicit_user_target",
+    "current_owner_and_source_controls",
+    "purpose_built_connected_or_builtin_capability",
+    "task_relevant_skill",
+    "bounded_consultation_if_needed",
+    "UI_fallback"
+  ],
+  "routes": [
+    {
+      "id": "project-context",
+      "when": [
+        "current decisions",
+        "room source documents",
+        "role instructions"
+      ],
+      "load_skills": [
+        "project:interior-designer",
+        "project:renovation-governing-docs"
+      ],
+      "tool_names": [
+        "exec_command"
+      ],
+      "readiness": "verified_current_read",
+      "required_checks": [
+        "canonical_root",
+        "owner_decisions_override_examples",
+        "preserve_private_material"
+      ],
+      "fallback": "Connected Drive canonical folder; never retired folders."
+    },
+    {
+      "id": "drive-files",
+      "when": [
+        "find Drive file",
+        "revision history",
+        "read stored document"
+      ],
+      "load_skills": [
+        "google-drive:google-drive"
+      ],
+      "tool_names": [
+        "mcp__codex_apps__google_drive_get_file_metadata",
+        "mcp__codex_apps__google_drive_list_folder",
+        "mcp__codex_apps__google_drive_fetch"
+      ],
+      "readiness": "verified_current_metadata_and_folder_listing_only",
+      "required_checks": [
+        "exact_file_identity",
+        "mime_before_export",
+        "no_sharing_change"
+      ],
+      "fallback": "Use authorized canonical local copy, disclosing its date; do not infer access to every file."
+    },
+    {
+      "id": "magicplan-records",
+      "when": [
+        "plan objects",
+        "room fields",
+        "photos",
+        "exported plans",
+        "areas and volumes"
+      ],
+      "load_skills": [
+        "project:scan-to-plan-merge",
+        "project:renovation-governing-docs"
+      ],
+      "tool_names": [
+        "mcp__codex_apps__magicplan_get_project_plan",
+        "mcp__codex_apps__magicplan_get_plan_statistics",
+        "mcp__codex_apps__magicplan_list_project_files",
+        "mcp__codex_apps__magicplan_list_project_photos"
+      ],
+      "readiness": "verified_current_get_project_plan_only",
+      "required_checks": [
+        "inspect_actual_response_units",
+        "no_bbox_to_wall_geometry",
+        "no_master_mutation",
+        "paginate_before_claiming_missing"
+      ],
+      "fallback": "Canonical documents/exports and existing Plans owner; description alone is not complete geometry."
+    },
+    {
+      "id": "product-research",
+      "when": [
+        "manufacturer details",
+        "current availability",
+        "product substitution",
+        "published specification"
+      ],
+      "load_skills": [
+        "project:millwork-paneling-moulding",
+        "project:custom-collected-sourcing"
+      ],
+      "tool_names": [
+        "web__run"
+      ],
+      "readiness": "successful_prior_session_web_read_not_retested_this_pass",
+      "required_checks": [
+        "primary_sources",
+        "variant_and_store_specific",
+        "no_duplicate_sourcing",
+        "no_purchase"
+      ],
+      "fallback": "Use verified existing sourcing findings and explicitly date them; stock stays unverified without evidence."
+    },
+    {
+      "id": "raster-concepts",
+      "when": [
+        "render a concept",
+        "edit room photograph",
+        "compare visual design options"
+      ],
+      "load_skills": [
+        "imagegen"
+      ],
+      "tool_names": [
+        "image_gen__imagegen"
+      ],
+      "readiness": "catalog_only_not_render_tested",
+      "required_checks": [
+        "reference_image_inspected",
+        "concept_not_geometry",
+        "same_view_for_comparison",
+        "no_physical_color_match_claim"
+      ],
+      "fallback": "Measured linework or written options; do not claim an unavailable image was produced."
+    },
+    {
+      "id": "measured-drawings",
+      "when": [
+        "scaled plan",
+        "wall elevation",
+        "profile section",
+        "dimensioned detail"
+      ],
+      "load_skills": [
+        "project:builder-drawings",
+        "project:scan-to-plan-merge",
+        "pdf:pdf"
+      ],
+      "tool_names": [
+        "exec_command",
+        "view_image",
+        "mcp__codex_app__load_workspace_dependencies"
+      ],
+      "readiness": "authoring_read_access_verified_render_toolchain_limited",
+      "required_checks": [
+        "datum_and_units",
+        "dimension_provenance",
+        "separate_EN_ES",
+        "numeric_checks",
+        "visual_QA_actual_output"
+      ],
+      "fallback": "Deliver editable SVG/source if appropriate and disclose unrendered/unverified export; consult existing Plans & Documentation seat for supported production route."
+    },
+    {
+      "id": "editable-office",
+      "when": [
+        "editable document",
+        "finish spreadsheet",
+        "design presentation"
+      ],
+      "load_skills": [
+        "documents:documents",
+        "spreadsheets:Spreadsheets",
+        "presentations:Presentations"
+      ],
+      "tool_names": [
+        "mcp__codex_app__load_workspace_dependencies"
+      ],
+      "readiness": "skills_available_local_dependency_helper_rejects_durable_chat",
+      "required_checks": [
+        "load_only_format_needed",
+        "verify_supported_artifact_route",
+        "recalculate_formulas",
+        "open_and_check_output"
+      ],
+      "fallback": "Use an available authorized cloud artifact workflow from the format skill, or an honest simpler file; no automatic installation."
+    },
+    {
+      "id": "google-native-content",
+      "when": [
+        "edit Google Doc",
+        "edit Google Sheet",
+        "edit Google Slides"
+      ],
+      "load_skills": [
+        "google-drive:google-docs",
+        "google-drive:google-sheets",
+        "google-drive:google-slides"
+      ],
+      "tool_names": [
+        "mcp__codex_apps__google_drive_get_document",
+        "mcp__codex_apps__google_drive_get_spreadsheet_range",
+        "mcp__codex_apps__google_drive_get_presentation"
+      ],
+      "readiness": "catalog_only_for_content_tools_this_pass",
+      "required_checks": [
+        "read_target_first",
+        "choose_one_format_skill",
+        "follow_import_workflow",
+        "readback_write"
+      ],
+      "fallback": "Resolve target and follow the available format skill; never silently create a duplicate artifact."
+    },
+    {
+      "id": "pages-field-guide",
+      "when": [
+        "update named Page",
+        "private field guide"
+      ],
+      "load_skills": [
+        "pages:write-page",
+        "pages:maintain-space"
+      ],
+      "tool_names": [
+        "mcp__codex_apps__chatgpt_space_read_page",
+        "mcp__codex_apps__chatgpt_space_edit_page"
+      ],
+      "readiness": "catalog_present_prior_session_page_work_no_current_page_selected",
+      "required_checks": [
+        "current_page_read",
+        "exact_selection_boundary",
+        "no_inferred_page",
+        "not_crew_release"
+      ],
+      "fallback": "Local/private design brief; do not create a public Page or change sharing as a workaround."
+    },
+    {
+      "id": "interactive-comparison",
+      "when": [
+        "interactive proportion study",
+        "option explorer"
+      ],
+      "load_skills": [
+        "visualize:visualize"
+      ],
+      "tool_names": [
+        "mcp__codex_apps__chatgpt_space_create_page_visualization"
+      ],
+      "readiness": "catalog_only_not_executed",
+      "required_checks": [
+        "interaction_materially_useful",
+        "schematic_inputs_labeled",
+        "no_private_publication",
+        "test_visual_output"
+      ],
+      "fallback": "Static SVG/table when clearer; not a substitute for a measured drawing."
+    },
+    {
+      "id": "computer-use-fallback",
+      "when": [
+        "connector lacks needed UI action"
+      ],
+      "load_skills": [
+        "anthropic-skills:computer-use",
+        "anthropic-skills:chrome-browser",
+        "project:magicplan-web-editing"
+      ],
+      "tool_names": [
+        "mcp__cua_repl.js"
+      ],
+      "readiness": "prior_browser_attempt_debugger_unattached_current_not_retested",
+      "required_checks": [
+        "connector_first",
+        "current_UI_observation",
+        "no_permission_bypass",
+        "verify_outcome"
+      ],
+      "fallback": "State exact UI blocker and continue independent source/design work."
+    },
+    {
+      "id": "consult-and-record",
+      "when": [
+        "specialist knowledge gap",
+        "attributed work record",
+        "scope coordination"
+      ],
+      "load_skills": [
+        "roles-and-routing",
+        "cross-device-dispatch",
+        "beads-work-record"
+      ],
+      "tool_names": [
+        "mcp__codex_app__list_threads",
+        "mcp__codex_app__read_thread",
+        "mcp__codex_app__send_message_to_thread",
+        "exec_command"
+      ],
+      "readiness": "current_session_inventory_and_reads_verified_message_history_separate",
+      "required_checks": [
+        "read_latest_scope",
+        "parked_is_not_idle_authorization",
+        "bounded_brief",
+        "existing_owner",
+        "message_receipt_not_delivery",
+        "existing_ledger_only"
+      ],
+      "fallback": "Designer continues supported work; send proposed Beads update through existing coordinator if lock writes are blocked."
+    },
+    {
+      "id": "plugin-inspection",
+      "when": [
+        "a necessary external capability is missing",
+        "explicit named plugin"
+      ],
+      "load_skills": [
+        "plugin-management:plugin-management"
+      ],
+      "tool_names": [
+        "mcp__codex_apps__plugin_management_get_app_permissions"
+      ],
+      "readiness": "catalog_only_search_plugins_and_suggest_plugins_absent",
+      "required_checks": [
+        "existing_builtin_or_connected_first",
+        "no_install_or_permissions_without_scope",
+        "discover_actual_tool_contract"
+      ],
+      "fallback": "Explain the specific capability gap. Do not invent search tools or suggest unrelated digital-design plugins."
+    }
+  ],
+  "availability_states": [
+    "catalog_only",
+    "read_verified",
+    "write_verified",
+    "artifact_produced",
+    "artifact_visually_checked",
+    "blocked",
+    "not_tested"
+  ],
+  "source_notes": [
+    "Tools were discovered from this session's actual catalog. Re-discover on future use.",
+    "Do not assume provider or plugin access from an installed role definition.",
+    "Project skill identifiers resolve to the source_skill_map in specialists.json. Plugin skill names resolve through the current skills catalog; aliases are not universal."
+  ],
+  "readiness_evidence_scope": "Route readiness labels below are the original durable-seat snapshot. Native replacement <session_id> has successful workspace-helper, PDF module-import and renderer-version checks; actual artifact production/visual QA is untested. See 2026-<configured_source_id>.json. Recheck relevant actions on each seat."
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.1.0",
+  "suite_id": "electrical",
+  "general_trade": "Electrical Power, Title 24 Lighting & Low-Voltage Systems (C-10)",
+  "license_class": "CSLB C-10 Electrical Contractor",
+  "general_agent_id": "electrician",
+  "general_skill_id": "trade-electrical",
+  "prohibited_project_hardcoding": true,
+  "general_invariants": [
+    "Enforce strict wire-gauge-to-breaker matching (CEC 240.4(D): 100% #12 AWG on every leg of a 20A circuit; never mix #14 branch wire onto 20A).",
+    "Execute UL 486C Wago 221 cage-clamp splices at 11 mm (7/16 in) strip length, 1 wire per port, chaining two 221-415s with a 6-in solid jumper when 6-8 conductors meet.",
+    "Keep multi-circuit neutrals 100% separate and tagged; leave LOAD factory tape ON line-only Slim GFCIs; never double-stack panel GFCI + wall GFCI.",
+    "Enforce 2025 SFEC 110.26(A) 30x36x78 in working space (deleted existing-dwelling height reduction), CEC 314.16 box fill, and backside panel no-screw zones.",
+    "Isolate all project-specific panel names, circuit numbers, and box coordinates inside removable ProjectContextOverlay files."
+  ],
+  "cross_trade_interfaces": [
+    {
+      "partner_suite_id": "wet-areas-and-tile",
+      "handoff_contract": "Set mud-ring depths (~1 in proud for cement-board + tile walls vs 1/2 in for drywall) so finished boxes sit 0 to -1/4 in per CEC 314.20."
+    },
+    {
+      "partner_suite_id": "carpentry",
+      "handoff_contract": "Publish panel backside stud-bay red zones and device centerlines so cabinet screws and wainscot stiles never hit live boxes."
+    }
+  ],
+  "subspecializations": [
+    {
+      "subspec_id": "power-panels-and-branch-wiring",
+      "title": "Subpanels, Branch Circuits, Wago 221 Splices, Slim GFCIs & Deep Attic J-Boxes",
+      "parent_suite_id": "electrical",
+      "agent_ids": [
+        "electrician",
+        "solar-ev"
+      ],
+      "skill_ids": [
+        "trade-electrical",
+        "trade-solar-ev-battery"
+      ],
+      "research_pack": "skills/specialist-consultation/references/research/power-panels-and-branch-wiring.research.json",
+      "playbooks": [
+        "skills/trade-electrical/references/field-wiring-wago-and-jbox-handbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/trade-electrical/scripts/cec_box_fill_and_clearance_check.py",
+          "cli_example": "python3 \"skills/trade-electrical/scripts/cec_box_fill_and_clearance_check.py\" --help",
+          "tests": "skills/trade-electrical/tests/test_cec_box_fill.py"
+        },
+        {
+          "script": "skills/trade-electrical/scripts/dwelling_load_and_voltage_drop_calc.py",
+          "cli_example": "python3 \"skills/trade-electrical/scripts/dwelling_load_and_voltage_drop_calc.py\" load --sqft 1200 --appliances-va 1400,1200,5000",
+          "tests": "skills/trade-electrical/tests/test_dwelling_load_vdrop.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Hold close-in until every metal box has UL 3/8-in NM clamps, green #10-32 ground pigtail, verified CEC 314.16 fill, and tug-tested Wago 221s.",
+        "Verify 1/16-in steel nail plates (<1.25 in setback), intumescent top-plate firestopping, and zero screws in subpanel backside zone."
+      ],
+      "overlay_slot": "power-panels-and-branch-wiring"
+    },
+    {
+      "subspec_id": "lighting-and-title24-controls",
+      "title": "Title 24 JA8 High-Efficacy Lighting, Vacancy Dimmers & Wet-Zone Luminaires",
+      "parent_suite_id": "electrical",
+      "agent_ids": [
+        "lighting-designer"
+      ],
+      "skill_ids": [
+        "lighting-designer",
+        "trade-electrical"
+      ],
+      "research_pack": "skills/specialist-consultation/references/research/lighting-and-title24-controls.research.json",
+      "playbooks": [
+        "skills/lighting-designer/references/title24-ja8-vacancy-dimmer-and-wet-zone-lighting-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/trade-electrical/scripts/dwelling_load_and_voltage_drop_calc.py",
+          "cli_example": "python3 \"skills/trade-electrical/scripts/dwelling_load_and_voltage_drop_calc.py\" vdrop --awg 12 --amps 12 --feet 65 --fins-removed 1",
+          "tests": "skills/trade-electrical/tests/test_dwelling_load_vdrop.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Confirm neutral wire present in every switch box (CEC 404.2(C)) and Title 24 §160.5(a) manual-ON vacancy sensor in bathrooms/utility rooms.",
+        "Keep general room lighting off GFCI LOAD terminals unless luminaire sits inside a wet shower/tub zone requiring GFCI per OEM."
+      ],
+      "overlay_slot": "lighting-and-title24-controls"
+    },
+    {
+      "subspec_id": "low-voltage-comms-and-life-safety",
+      "title": "Low-Voltage Data/Coax/Closet Pre-Wire, Doorbells & Smoke/CO Life Safety",
+      "parent_suite_id": "electrical",
+      "agent_ids": [
+        "low-voltage"
+      ],
+      "skill_ids": [
+        "trade-low-voltage",
+        "trade-electrical"
+      ],
+      "research_pack": "skills/specialist-consultation/references/research/low-voltage-comms-and-life-safety.research.json",
+      "playbooks": [
+        "skills/trade-low-voltage/references/cat6a-poe-structured-media-and-520hz-smoke-co-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/trade-low-voltage/scripts/alarm_interconnect_and_poe_budget_calc.py",
+          "cli_example": "python3 \"skills/trade-low-voltage/scripts/alarm_interconnect_and_poe_budget_calc.py\" --bedrooms 2 --hallways 1 --fuel-gas --poe-classes af,at",
+          "tests": "skills/trade-low-voltage/tests/test_alarm_poe_calc.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Maintain >= 2 in separation (or listed barrier) between Class 2 low-voltage cables and 120V NM-B conductors (CEC 725.136).",
+        "Verify CSFM-listed 10-year sealed-battery dual-sensor Smoke/CO alarm placement at final inspection."
+      ],
+      "overlay_slot": "low-voltage-comms-and-life-safety"
+    }
+  ]
+}

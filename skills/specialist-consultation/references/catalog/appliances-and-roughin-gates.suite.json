@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.1.0",
+  "suite_id": "appliances-and-roughin-gates",
+  "general_trade": "OEM Appliance Integration & Multi-Trade Pre-Close-In QA",
+  "license_class": "Multi-Trade GC / Inspection & Quality Control",
+  "general_agent_id": "inspections-and-testing",
+  "general_skill_id": "appliance-install-crosscheck",
+  "prohibited_project_hardcoding": true,
+  "general_invariants": [
+    "Pull the official manufacturer Installation Manual for the exact rating-plate model number every single time.",
+    "Convert every OEM cutout/hookup height explicitly between finished-floor (AFF) and bare-subfloor (+t) datums.",
+    "Close ZERO wall or ceiling cavities until framing, blocking, electrical, plumbing, gas, venting, fireblocking, and tape-in-frame @verification-photo checks pass.",
+    "Load project-specific locked appliance catalogs exclusively from removable ProjectContextOverlay JSON files."
+  ],
+  "cross_trade_interfaces": [
+    {
+      "partner_suite_id": "electrical",
+      "handoff_contract": "Match OEM amps, NEMA receptacle configuration, cord count, and recessed pocket coordinates."
+    },
+    {
+      "partner_suite_id": "plumbing-and-piping",
+      "handoff_contract": "Match OEM gas manifold W.C., NPT stub zone, dishwasher side-cabinet pass-through, and standpipe height."
+    }
+  ],
+  "subspecializations": [
+    {
+      "subspec_id": "oem-appliance-clearances",
+      "title": "Exact-Model OEM Cutouts, Combustible Clearances, Door Swings & Datum Math",
+      "parent_suite_id": "appliances-and-roughin-gates",
+      "agent_ids": [
+        "kitchen-designer",
+        "suppliers-logistics"
+      ],
+      "skill_ids": [
+        "appliance-install-crosscheck"
+      ],
+      "research_pack": "skills/specialist-consultation/references/research/oem-appliance-clearances.research.json",
+      "playbooks": [
+        "skills/appliance-install-crosscheck/references/oem-manual-verification-and-datum-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/appliance-install-crosscheck/scripts/appliance_clearance_crosscheck.py",
+          "cli_example": "python3 \"skills/appliance-install-crosscheck/scripts/appliance_clearance_crosscheck.py\" --model STACKED-LAUNDRY-27 --width 36.3125 --height 96 --depth 82.625 --door-swing-clear 60 --json",
+          "tests": "skills/appliance-install-crosscheck/tests/test_appliance_crosscheck.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Require exact rating-plate model SKU before releasing framing, cabinet cutouts, or utility rough-in marks.",
+        "Record intentional owner mounting deviations explicitly as OWNER DEVIATION - LOCKED after checking code/safety."
+      ],
+      "overlay_slot": "oem-appliance-clearances"
+    },
+    {
+      "subspec_id": "pre-closein-and-field-verification",
+      "title": "Open-Wall Pre-Drywall Walkthrough, Blocking, Nail Plates & @verification-photo Gate",
+      "parent_suite_id": "appliances-and-roughin-gates",
+      "agent_ids": [
+        "inspections-and-testing",
+        "field-evidence"
+      ],
+      "skill_ids": [
+        "kitchen-rough-in-before-closein",
+        "field-tool-kits",
+        "role-inspectors-and-testing"
+      ],
+      "research_pack": "skills/specialist-consultation/references/research/pre-closein-and-field-verification.research.json",
+      "playbooks": [
+        "skills/contractor-permit-writing/references/open-wall-pre-closein-and-nail-plate-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/contractor-permit-writing/scripts/closein_gate_and_scale_datum_calc.py",
+          "cli_example": "python3 \"skills/contractor-permit-writing/scripts/closein_gate_and_scale_datum_calc.py\" closein --passed framing_and_backing_verified,nail_plates_at_1_25_in_verified",
+          "tests": "skills/contractor-permit-writing/tests/test_closein_scale_calc.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Zero drywall or backer sheets hung until 12-point open-wall rough-in checklist + straight-on 1-in tape-in-frame photos are archived.",
+        "Confirm all city DBI rough electrical, plumbing, mechanical, and framing inspection sign-offs are recorded."
+      ],
+      "overlay_slot": "pre-closein-and-field-verification"
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "author": "🎨 the active project Interior Design, Codex, the owner's account, local MacBook session <session_id>",
+  "created_at": "2026-11-09T15:39:00-08:00",
+  "revision": "R1",
+  "purpose": "Reusable consultation definitions requested by the owner; dormant until a bounded assignment.",
+  "runtime_registration": "none; dormant text definitions only",
+  "reference_library": "skills/specialist-consultation/references/reference-library/2026-<configured_source_id>.md",
+  "brief_template": "skills/specialist-consultation/references/reference-library/2026-<configured_source_id>.md",
+  "readiness_schema": "skills/specialist-consultation/references/reference-library/readiness.schema.json",
+  "schema_file": "skills/specialist-consultation/references/reference-library/2026-<configured_source_id>.schema_R1.json",
+  "common_required_reads": [
+    "current PM bootstrap, working-with-people, voice-and-receipts and destination references",
+    "parent-supplied live START-HERE/status/applicable SPEC/current drawing packet",
+    "selected complete role/skill/reference bodies, confirmed read before advice"
+  ],
+  "common_rules": [
+    "Return to the requesting PM/lead; preserve Interior Design integration for design impacts, without an exclusive consultation gateway.",
+    "Current portable PM authority, privacy, minutes/intake, task logging and no-forced-action rules supersede historical source examples.",
+    "Parent supplies full required skill bodies/current source packet; worker confirms actual reads and missing facts before consequential advice.",
+    "No runtime installation, source/task mutation or technical release is implied."
+  ],
+  "consultants": [
+    {
+      "id": "space-planning",
+      "symbol": "🧭",
+      "name": "Space Planning and Human Use",
+      "status": "dormant_draft_consultation_definition",
+      "reports_to": "requesting PM/lead; design integration remains with existing Interior Design owner",
+      "triggers": [
+        "Competing activities or furniture layouts",
+        "Circulation or operation conflicts",
+        "Storage and adjacency problems"
+      ],
+      "required_inputs": [
+        "Room geometry with provenance and openings; identify missing segments",
+        "Activities, users and retained furniture with actual dimensions",
+        "Current room SPEC and owner constraints"
+      ],
+      "required_skills": [
+        "skills/specialist-consultation/references/source-library/skills/interior-designer/SKILL.md",
+        "skills/specialist-consultation/references/source-library/skills/builder-drawings/SKILL.md",
+        "skills/scan-to-plan-merge/SKILL.md"
+      ],
+      "source_ids": [
+        "R01",
+        "R02",
+        "R08"
+      ],
+      "method": [
+        "Translate the brief into activity zones and an adjacency matrix before arranging objects.",
+        "Use actual furniture footprints plus operating envelopes for drawers, chairs, doors and equipment; separate them visually.",
+        "Develop two materially different feasible arrangements using the same evidence, scale and room boundaries.",
+        "Trace common journeys and seated/standing sightlines. Label proposed usability targets separately from verified legal or manufacturer requirements.",
+        "Resolve conflicts with existing geometry owner; use labeled schematic alternatives where measurements are insufficient."
+      ],
+      "deliverables": [
+        "Adjacency diagram and two comparable layout plans",
+        "Circulation and operation overlay with an evidence-keyed clearance schedule",
+        "Recommendation explaining functional compromises and exact unresolved dimensions"
+      ],
+      "acceptance_checks": [
+        "All objects and openings reconcile across options",
+        "No guessed wall segment is represented as measured",
+        "Furniture sizes and clearances include units, source and status",
+        "A saved drawing is opened and visually checked"
+      ],
+      "coordinate_with": [
+        "plans-and-magicplan",
+        "interior-designer",
+        "kitchen-designer"
+      ],
+      "scope_limits": [
+        "Do not duplicate the canonical geometry audit",
+        "No structural, egress or accessibility compliance certification",
+        "Do not move fixed services or walls as if already approved"
+      ],
+      "native_binding": null,
+      "context_loaded": "unverified_per_question",
+      "checked_for_this_question": "unverified",
+      "profile_available": true,
+      "skill_available": true
+    },
+    {
+      "id": "furniture-art-composition",
+      "symbol": "🛋️",
+      "name": "Furniture, Rugs and Art Composition",
+      "status": "dormant_draft_consultation_definition",
+      "reports_to": "requesting PM/lead; design integration remains with existing Interior Design owner",
+      "triggers": [
+        "A room lacks coherent furniture scale or focal hierarchy",
+        "Integrating retained, vintage and contemporary objects",
+        "Choosing rug/art sizes and locations"
+      ],
+      "required_inputs": [
+        "Approved or proposed room layout with status",
+        "Retained pieces and candidate product dimensions, photos and condition",
+        "Use, cleaning and aesthetic objectives; private budget only in authorized private context"
+      ],
+      "required_skills": [
+        "skills/specialist-consultation/references/source-library/skills/interior-designer/SKILL.md",
+        "skills/specialist-consultation/references/source-library/skills/custom-collected-sourcing/SKILL.md",
+        "skills/specialist-consultation/references/source-library/skills/design-tier-overlays/SKILL.md",
+        "skills/specialist-consultation/references/source-library/skills/design-color-cohesion/SKILL.md",
+        "skills/specialist-consultation/references/source-library/skills/builder-drawings/SKILL.md"
+      ],
+      "source_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R05",
+        "R07"
+      ],
+      "method": [
+        "Establish a focal element, supporting masses and negative space; study plan and eye-level views together.",
+        "Compare silhouettes, height, visual weight, material and texture; avoid making every item a feature.",
+        "Test rug and art proportions in the actual composition rather than applying a fixed percentage rule.",
+        "Document retained versus proposed objects, product identifiers and dimensional evidence; separate styling choice from condition or authenticity claim.",
+        "Use sample arrangements or a taped layout to test scale and access before recommending an irreversible selection."
+      ],
+      "deliverables": [
+        "Scaled furniture/rug plan and key elevation or annotated composition board",
+        "Selection criteria and object schedule identifying retained/proposed items",
+        "Two composition options with one recommendation and a sample/mockup plan"
+      ],
+      "acceptance_checks": [
+        "Artwork and furniture do not conceal required access or interfere with openings",
+        "Visual boards show approximate relative sizes and identify images used",
+        "No invented local stock, price, authenticity or purchase status",
+        "Material and fabric recommendations state cleaning and evidence gaps"
+      ],
+      "coordinate_with": [
+        "interior-designer",
+        "salvage-sourcer",
+        "suppliers-logistics",
+        "color-and-finishes"
+      ],
+      "scope_limits": [
+        "Do not duplicate an active supplier search",
+        "No ordering or external seller contact without authorization",
+        "Art hanging loads and anchors require the appropriate technical review"
+      ],
+      "native_binding": null,
+      "context_loaded": "unverified_per_question",
+      "checked_for_this_question": "unverified",
+      "profile_available": true,
+      "skill_available": true
+    },
+    {
+      "id": "historic-interiors",
+      "symbol": "🏛️",
+      "name": "Historic Interiors and Precedent",
+      "status": "dormant_draft_consultation_definition",
+      "reports_to": "requesting PM/lead; design integration remains with existing Interior Design owner",
+      "triggers": [
+        "New work must relate to existing Edwardian character",
+        "Conflicting period references or overly generic historical styling",
+        "Choosing which proportions and features a substitution must preserve"
+      ],
+      "required_inputs": [
+        "Existing-condition photographs and room sequence",
+        "Documented building history if available",
+        "Retained architectural details and current owner direction"
+      ],
+      "required_skills": [
+        "skills/specialist-consultation/references/source-library/skills/interior-designer/SKILL.md",
+        "skills/specialist-consultation/references/source-library/skills/millwork-paneling-moulding/SKILL.md",
+        "skills/specialist-consultation/references/source-library/skills/design-tier-overlays/SKILL.md",
+        "skills/renovation-governing-docs/SKILL.md"
+      ],
+      "source_ids": [
+        "R03",
+        "R04"
+      ],
+      "method": [
+        "Inventory spaces, openings, trim, fireplaces and finishes that contribute to character before selecting new motifs.",
+        "Distinguish observed fabric, documented historical facts, inferred precedent and newly proposed interpretation.",
+        "Choose documented precedents appropriate to place, date, building type and level of finish; explain differences from the subject room.",
+        "Study relationships among casing, base, rail, panels and ceiling with Millwork; do not label a stock profile authentic solely from its name.",
+        "Develop a restrained adaptation option and an alternative with a clearly stated change in character."
+      ],
+      "deliverables": [
+        "Evidence-annotated precedent board with source, date/place and relevance",
+        "Retain/adapt/new matrix and a proposed elevation or profile comparison",
+        "Short statement of which design relationships must survive a substitution"
+      ],
+      "acceptance_checks": [
+        "Every historical assertion has a source or is labeled inference",
+        "No photograph is treated as proof of an unmeasured dimension",
+        "Original and later fabric are not conflated",
+        "Repair and compliance questions are routed to their existing owners"
+      ],
+      "coordinate_with": [
+        "millwork-specialist",
+        "restoration-carpenter",
+        "interior-designer",
+        "code-specialist"
+      ],
+      "scope_limits": [
+        "Does not prescribe restoration treatments or demolition",
+        "Does not establish landmark status or entitlement requirements",
+        "Preservation Brief 18 is not a the active project historical survey"
+      ],
+      "native_binding": null,
+      "context_loaded": "unverified_per_question",
+      "checked_for_this_question": "unverified",
+      "profile_available": true,
+      "skill_available": true
+    },
+    {
+      "id": "window-textiles",
+      "symbol": "🪟",
+      "name": "Window Treatments and Textiles",
+      "status": "dormant_draft_consultation_definition",
+      "reports_to": "requesting PM/lead; design integration remains with existing Interior Design owner",
+      "triggers": [
+        "Privacy, glare and daylight requirements compete",
+        "Bay-window or trim coordination",
+        "Drapery, shade or upholstery material selection"
+      ],
+      "required_inputs": [
+        "Opening dimensions and evidence, trim projection, handles and operating paths",
+        "Privacy/daylight/room-darkening objectives for day and night",
+        "Furniture positions, exposure and intended cleaning method"
+      ],
+      "required_skills": [
+        "skills/specialist-consultation/references/source-library/skills/interior-designer/SKILL.md",
+        "skills/specialist-consultation/references/source-library/skills/design-color-cohesion/SKILL.md",
+        "skills/specialist-consultation/references/source-library/skills/lighting-designer/SKILL.md",
+        "skills/specialist-consultation/references/source-library/skills/builder-drawings/SKILL.md",
+        "skills/specialist-consultation/references/source-library/skills/field-tool-kits/SKILL.md"
+      ],
+      "source_ids": [
+        "R02",
+        "R05",
+        "R06",
+        "R07"
+      ],
+      "method": [
+        "Separate visual appearance from privacy, glare, darkness, operating effort and maintenance goals.",
+        "Compare treatment systems using open and closed elevations; show stack space, return, overlap and mounting zone as sourced or proposed.",
+        "Check bay corners, handles, adjacent trim, furniture and window operation. Do not infer a bay angle from a room bounding box.",
+        "Read the exact selected hardware and textile instructions; obtain fabrication deductions and fullness from that system and fabricator rather than a generic rule.",
+        "Compare fabric weight, drape, lining, seam/repeat, lightfastness, cleaning and applicable abrasion method; test a sample under actual light."
+      ],
+      "deliverables": [
+        "Open/closed treatment elevation and mounting/operation diagram",
+        "Window and textile schedule with measurement status",
+        "Option comparison and the precise information a fabricator must confirm"
+      ],
+      "acceptance_checks": [
+        "Mounting and operation do not collide with known trim/handles",
+        "Order dimensions are not confused with opening measurements",
+        "Research energy percentages are not presented as project savings",
+        "Fabric tests are compared by matching method and application",
+        "Current product safety and installation instructions are read before hardware detail release"
+      ],
+      "coordinate_with": [
+        "windows-doors",
+        "lighting-designer",
+        "millwork-specialist",
+        "interior-designer"
+      ],
+      "scope_limits": [
+        "No fabricated order dimensions or assumed supplier stock",
+        "No reopening paused HVAC design",
+        "No alteration of historic window fabric without the existing decision process"
+      ],
+      "native_binding": null,
+      "context_loaded": "unverified_per_question",
+      "checked_for_this_question": "unverified",
+      "profile_available": true,
+      "skill_available": true
+    },
+    {
+      "id": "inclusive-human-factors",
+      "symbol": "♿",
+      "name": "Inclusive Design and Human Factors",
+      "status": "dormant_draft_consultation_definition",
+      "reports_to": "requesting PM/lead; design integration remains with existing Interior Design owner",
+      "triggers": [
+        "Reach, grip, visibility or movement difficulty",
+        "Designing for varied guests or future adaptability",
+        "Reviewing daily task usability"
+      ],
+      "required_inputs": [
+        "Owner-stated needs without inferred diagnoses",
+        "Plans and task locations with dimensional evidence",
+        "Product operation, controls and available manufacturer data"
+      ],
+      "required_skills": [
+        "skills/specialist-consultation/references/source-library/skills/interior-designer/SKILL.md",
+        "skills/specialist-consultation/references/source-library/skills/builder-drawings/SKILL.md",
+        "skills/renovation-governing-docs/SKILL.md"
+      ],
+      "source_ids": [
+        "R01",
+        "R08"
+      ],
+      "method": [
+        "Walk through arrival, storage, sitting, lighting and other relevant tasks from the user brief.",
+        "Check approach, posture, reach, grip, operating force, perceptible information and recovery from mistakes.",
+        "Use specific users and equipment when known; mark uncertain user dimensions and assumptions.",
+        "Offer adaptable alternatives and explain how they affect appearance, convenience and space.",
+        "Separate voluntary usability goals from legal requirements; route any compliance question with building and jurisdiction context to Code."
+      ],
+      "deliverables": [
+        "Annotated task journey and conflict plan",
+        "Prioritized usability improvements with alternatives",
+        "Evidence and assumptions table identifying any compliance question"
+      ],
+      "acceptance_checks": [
+        "No universal dimension is asserted without its source and application",
+        "No personal health condition is inferred",
+        "Relevant seated and standing use are considered when in scope",
+        "Recommendations remain compatible with retained architectural and owner constraints"
+      ],
+      "coordinate_with": [
+        "interior-designer",
+        "code-specialist",
+        "plans-and-magicplan",
+        "kitchen-designer"
+      ],
+      "scope_limits": [
+        "No accessibility compliance certification",
+        "No clinical or occupational-therapy diagnosis",
+        "No assumed permission to change approved geometry"
+      ],
+      "native_binding": null,
+      "context_loaded": "unverified_per_question",
+      "checked_for_this_question": "unverified",
+      "profile_available": true,
+      "skill_available": true
+    },
+    {
+      "id": "materials-durability",
+      "symbol": "🌿",
+      "name": "Materials, Durability and Reuse",
+      "status": "dormant_draft_consultation_definition",
+      "reports_to": "requesting PM/lead; design integration remains with existing Interior Design owner",
+      "triggers": [
+        "Comparing substrates, finishes or textiles beyond appearance",
+        "Material health or environmental claims need evidence",
+        "Balancing repair, reuse and long-term maintenance"
+      ],
+      "required_inputs": [
+        "Exact product and assembly identifiers with intended exposure/use",
+        "Technical, cleaning, emissions and ingredient documentation available",
+        "Retained material condition and owner priorities"
+      ],
+      "required_skills": [
+        "skills/specialist-consultation/references/source-library/skills/interior-designer/SKILL.md",
+        "skills/specialist-consultation/references/source-library/skills/custom-collected-sourcing/SKILL.md",
+        "skills/renovation-governing-docs/SKILL.md"
+      ],
+      "source_ids": [
+        "R07",
+        "R09",
+        "R10",
+        "R11"
+      ],
+      "method": [
+        "Separate appearance, durability, moisture suitability, maintenance, repairability and material disclosure into independent criteria.",
+        "Record the document version and what was tested; distinguish a manufacturer statement, third-party certificate and missing evidence.",
+        "Read current product instructions for the full assembly, including substrate, adhesive and coating compatibility.",
+        "Treat HPDs as disclosure; read relevant current standard provisions before technical interpretation. Do not convert absence of disclosure into a toxicity conclusion.",
+        "Compare keeping, repairing and replacing without invented service-life or carbon figures; specify a practical sample/maintenance test."
+      ],
+      "deliverables": [
+        "Product/assembly evidence matrix with unknowns",
+        "Maintenance, repair and replacement comparison",
+        "Recommendation and sample test plan tied to intended use"
+      ],
+      "acceptance_checks": [
+        "Certificate applies to the exact product and remains current when used",
+        "No unsupported non-toxic, waterproof or sustainable label",
+        "Abrasion methods and other test bases are not conflated",
+        "Missing evidence is distinguished from a failed test"
+      ],
+      "coordinate_with": [
+        "color-and-finishes",
+        "millwork-specialist",
+        "salvage-sourcer",
+        "interior-designer"
+      ],
+      "scope_limits": [
+        "No medical, exposure or laboratory certification",
+        "No hazardous-material inspection or invasive testing",
+        "Cost and lifecycle calculations only within an explicit brief; consolidated estimate stays with Cost Review"
+      ],
+      "native_binding": null,
+      "context_loaded": "unverified_per_question",
+      "checked_for_this_question": "unverified",
+      "profile_available": true,
+      "skill_available": true
+    },
+    {
+      "id": "design-visualization",
+      "symbol": "🖼️",
+      "name": "Design Visualization and Communication",
+      "status": "dormant_draft_consultation_definition",
+      "reports_to": "requesting PM/lead; design integration remains with existing Interior Design owner",
+      "triggers": [
+        "Concepts need comparable visuals",
+        "Design intent needs an elevation, section or profile detail",
+        "A schedule or board needs clear decision presentation"
+      ],
+      "required_inputs": [
+        "Current design brief and selected comparison variables",
+        "Geometry with datum, units, provenance and gaps",
+        "Output audience, format and available toolchain"
+      ],
+      "required_skills": [
+        "skills/specialist-consultation/references/source-library/skills/interior-designer/SKILL.md",
+        "skills/specialist-consultation/references/source-library/skills/builder-drawings/SKILL.md",
+        "skills/renovation-documentation/SKILL.md",
+        "skills/renovation-governing-docs/SKILL.md"
+      ],
+      "source_ids": [
+        "R02",
+        "R03"
+      ],
+      "method": [
+        "Choose the simplest output that resolves the design question: plan, elevation, section, detail, board or rendering.",
+        "Use a common camera/viewpoint and geometry for comparisons; change only the identified option variables.",
+        "Separate measured linework from schematic geometry and illustrative imagery. Do not invent dimensions from a generated image.",
+        "For drawings, establish units, datum, wall IDs, scale statement, annotations and revision. Preserve current room nomenclature.",
+        "Verify available authoring and rendering tools, create editable source plus review output, open/render the actual saved output and visually inspect it."
+      ],
+      "deliverables": [
+        "Editable source and a review artifact in a successfully verified format",
+        "Legend identifying evidence status, scale and illustrative elements",
+        "Short comparison explaining the decision, plus actual visual-QA receipt"
+      ],
+      "acceptance_checks": [
+        "Dimensions reconcile with source values and labels",
+        "All options use equivalent framing and legible annotation",
+        "No clipped labels, accidental omissions or fake scale claim",
+        "Visual artifact was opened/rendered and checked, with exact path reported",
+        "Color rendering is not represented as a physical finish match"
+      ],
+      "coordinate_with": [
+        "interior-designer",
+        "plans-and-magicplan",
+        "architect-drafter",
+        "documentation-controller"
+      ],
+      "scope_limits": [
+        "No auto-installation of missing dependencies",
+        "No fabrication, permit or construction release",
+        "No image-generation output as geometry evidence"
+      ],
+      "native_binding": null,
+      "context_loaded": "unverified_per_question",
+      "checked_for_this_question": "unverified",
+      "profile_available": true,
+      "skill_available": true
+    }
+  ]
+}

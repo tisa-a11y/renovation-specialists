@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.1.0",
+  "suite_id": "plumbing-and-piping",
+  "general_trade": "Plumbing, Drainage/Vent & Fuel-Gas Fitting (C-36)",
+  "license_class": "CSLB C-36 Plumbing Contractor",
+  "general_agent_id": "plumber",
+  "general_skill_id": "trade-plumbing",
+  "prohibited_project_hardcoding": true,
+  "general_invariants": [
+    "Keep Potable/DWV Plumbing (CPC Ch. 6-10) and Fuel-Gas Fitting (CPC Ch. 12) as distinct verification scopes.",
+    "Measure toilet rough-ins and shower mixing-valve plaster guards strictly from FINISHED wall/floor buildup planes, never bare studs.",
+    "Enforce SFPC §901.1 atmospheric venting (zero unapproved Studor/AAV valves) and SFPC §606 accessible per-unit/per-fixture shutoffs.",
+    "Verbal leak reports never release close-in: require gauge/water-head @verification-photo proof for supply, overflow static head, and 10 psi / 15 min gas.",
+    "Isolate all project-specific fixture SKUs and room coordinates inside removable ProjectContextOverlay files."
+  ],
+  "cross_trade_interfaces": [
+    {
+      "partner_suite_id": "wet-areas-and-tile",
+      "handoff_contract": "Confirm exact wall buildup thickness (backer + membrane + thinset + tile) before locking shower valve stringer depth and mortar-bedding rimless tubs."
+    },
+    {
+      "partner_suite_id": "carpentry",
+      "handoff_contract": "Coordinate joist/stud bore limits (CBC R502.8.1) and shared-partition access before sheetrock or backer closes either face."
+    }
+  ],
+  "subspecializations": [
+    {
+      "subspec_id": "water-supply-dwv-and-fixtures",
+      "title": "Potable Supply, DWV Slope/Venting, Mixing Valves, Skirted Toilets & Standpipes",
+      "parent_suite_id": "plumbing-and-piping",
+      "agent_ids": [
+        "plumber",
+        "fire-protection"
+      ],
+      "skill_ids": [
+        "trade-plumbing",
+        "trade-fire-protection"
+      ],
+      "research_pack": "suites/research/water-supply-dwv-and-fixtures.research.json",
+      "playbooks": [
+        "skills/trade-plumbing/references/sf-edwardian-plumbing-and-gas-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/trade-plumbing/scripts/plumbing_roughin_and_slope_check.py",
+          "cli_example": "python3 \"skills/trade-plumbing/scripts/plumbing_roughin_and_slope_check.py\" --mode valve --actual-setback 2.0",
+          "tests": "skills/trade-plumbing/tests/test_plumbing_roughin.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Hold wet-wall backer/tile until shower valve plaster guard sits 0.00 to -0.25 in relative to scrap tile + thinset stack.",
+        "Hold tub surround closure until mortar bed cure and static overflow-rim water test are photo-documented."
+      ],
+      "overlay_slot": "water-supply-dwv-and-fixtures"
+    },
+    {
+      "subspec_id": "fuel-gas-fitting",
+      "title": "Fuel-Gas Piping, Shutoffs, Sediment Traps & Manometer Pressure Testing",
+      "parent_suite_id": "plumbing-and-piping",
+      "agent_ids": [
+        "gas-fitter"
+      ],
+      "skill_ids": [
+        "trade-gas-fitting",
+        "trade-plumbing"
+      ],
+      "research_pack": "suites/research/fuel-gas-fitting.research.json",
+      "playbooks": [
+        "skills/trade-gas-fitting/references/fuel-gas-sizing-sediment-traps-csst-bonding-and-pressure-test-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/trade-gas-fitting/scripts/gas_pipe_btu_sizing_calc.py",
+          "cli_example": "python3 \"skills/trade-gas-fitting/scripts/gas_pipe_btu_sizing_calc.py\" --longest-ft 60 --btu 65000",
+          "tests": "skills/trade-gas-fitting/tests/test_gas_pipe_sizing.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Hold close-in until air/N2 gauge test (>=10.0 psi for >=15 min, 0.00 psi drop) is photographed with timestamp.",
+        "Confirm accessible appliance shutoff within 6 ft + >=3 in sediment trap + rear range pocket clearance."
+      ],
+      "overlay_slot": "fuel-gas-fitting"
+    }
+  ]
+}

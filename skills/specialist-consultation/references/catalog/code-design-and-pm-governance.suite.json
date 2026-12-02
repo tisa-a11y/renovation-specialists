@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.1.0",
+  "suite_id": "code-design-and-pm-governance",
+  "general_trade": "SF/CA Building Codes, Interior Architecture, 1:1 Drawings & Project Governance",
+  "license_class": "California Architect / SF Permit Expediter / Renovation PM",
+  "general_agent_id": "code-specialist",
+  "general_skill_id": "sf-code-check",
+  "prohibited_project_hardcoding": true,
+  "general_invariants": [
+    "Look up the current 2025 California Title 24 section AND local San Francisco Municipal/Building/Electrical/Plumbing/Mechanical amendment every time.",
+    "Produce 100% programmatic 1:1 (scaleX === scaleY) SVGs and single-language EN/ES PDFs using true interior face-on orientation — NEVER AI/diffusion rasters for shop drawings.",
+    "Enforce 1 Room + 1 Focused Job per crew guide/sheet, zero hardcoded crew names or shift dates in plans, and zero currency pricing on shared/crew surfaces.",
+    "Owner direction is the sole source of locked decisions; non-owner scope ideas stay clamped to Open — Needs Owner until locked.",
+    "Isolate all project-specific addresses, Drive IDs, Todoist IDs, and room specs inside removable ProjectContextOverlay files."
+  ],
+  "cross_trade_interfaces": [
+    {
+      "partner_suite_id": "carpentry",
+      "handoff_contract": "Supply true 1:1 face-on wall elevations with explicit measure_boundary and compass rose."
+    },
+    {
+      "partner_suite_id": "electrical",
+      "handoff_contract": "Verify SFEC local amendments, C-10 permit boundaries, and 1:1 device coordinate parity."
+    }
+  ],
+  "subspecializations": [
+    {
+      "subspec_id": "sf-ca-codes-permits-and-rebates",
+      "title": "2025 CA Title 24, San Francisco Code Amendments, Trade Permits & Energy Rebates",
+      "parent_suite_id": "code-design-and-pm-governance",
+      "agent_ids": [
+        "code-specialist",
+        "permit-expediter"
+      ],
+      "skill_ids": [
+        "sf-code-check",
+        "sf-ca-building-code-specialist",
+        "permits-adu-legalization",
+        "contractor-permit-writing",
+        "rebate-reservation-guard"
+      ],
+      "research_pack": "skills/specialist-consultation/references/research/sf-ca-codes-permits-and-rebates.research.json",
+      "playbooks": [
+        "skills/sf-code-check/references/california-title24-otc-permits-and-rebate-sequencing-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/contractor-permit-writing/scripts/closein_gate_and_scale_datum_calc.py",
+          "cli_example": "python3 \"skills/contractor-permit-writing/scripts/closein_gate_and_scale_datum_calc.py\" closein --passed framing_and_backing_verified",
+          "tests": "skills/contractor-permit-writing/tests/test_closein_scale_calc.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Cite exact 2025 CA Title 24 Part + SF local amendment section; never substitute un-adopted IRC rules.",
+        "Confirm OTC vs plan-check route and trade-specific C-10/C-20/C-36 permit pulls before work."
+      ],
+      "overlay_slot": "sf-ca-codes-permits-and-rebates"
+    },
+    {
+      "subspec_id": "interior-architecture-and-1to1-drawings",
+      "title": "Interior Design Cohesion, 1:1 Programmatic SVGs, Interactive Crew Guides & Single-Language PDFs",
+      "parent_suite_id": "code-design-and-pm-governance",
+      "agent_ids": [
+        "interior-designer",
+        "architect-drafter",
+        "design-visualization",
+        "plans-and-magicplan",
+        "space-planning",
+        "furniture-art-composition",
+        "window-textiles",
+        "materials-durability",
+        "inclusive-human-factors",
+        "salvage-sourcer"
+      ],
+      "skill_ids": [
+        "interior-designer",
+        "builder-drawings",
+        "frontend-design",
+        "architectural-elevation-mockups",
+        "magicplan-web-editing",
+        "scan-to-plan-merge",
+        "design-tier-overlays",
+        "custom-collected-sourcing"
+      ],
+      "research_pack": "skills/specialist-consultation/references/research/interior-architecture-and-1to1-drawings.research.json",
+      "playbooks": [
+        "skills/builder-drawings/references/face-on-1to1-svg-elevations-and-datum-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/contractor-permit-writing/scripts/closein_gate_and_scale_datum_calc.py",
+          "cli_example": "python3 \"skills/contractor-permit-writing/scripts/closein_gate_and_scale_datum_calc.py\" datum --wall-w 120 --wall-h 96 --x-in 30 --y-aff 48",
+          "tests": "skills/contractor-permit-writing/tests/test_closein_scale_calc.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Verify scaleX === scaleY (1:1 proportion), true interior face-on orientation, compass rose, and 0 text overlaps by visually inspecting rendered PDFs.",
+        "Enforce 1 Room + 1 Job per plan/PDF, separate single-language _EN / _ES files, 0 crew names/dates, and 0 currency pricing."
+      ],
+      "overlay_slot": "interior-architecture-and-1to1-drawings"
+    },
+    {
+      "subspec_id": "pm-triage-and-crew-coordination",
+      "title": "Project Management, Single to-triage/ Gate, Spec Sync, Materials & Crew Shift Briefs",
+      "parent_suite_id": "code-design-and-pm-governance",
+      "agent_ids": [
+        "project-lead-gc",
+        "sprint-planning",
+        "todoist-operator",
+        "minutes-intake",
+        "documentation-controller",
+        "briefing-preparation",
+        "estimator",
+        "independent-review",
+        "owner-advisors",
+        "leasing-launch",
+        "publication-follow-through",
+        "research-support",
+        "source-revision"
+      ],
+      "skill_ids": [
+        "project-manager-agent",
+        "project-sprint-planning",
+        "renovation-todoist-pm",
+        "renovation-governing-docs",
+        "renovation-status-rollup",
+        "role-suppliers-and-logistics",
+        "renovation-documentation",
+        "specialist-consultation",
+        "renovation-bid-comparison",
+        "construction-estimating"
+      ],
+      "research_pack": "skills/specialist-consultation/references/research/pm-triage-and-crew-coordination.research.json",
+      "playbooks": [
+        "skills/renovation-production/references/make-ready-triage-stock-and-single-language-crew-brief-playbook.md"
+      ],
+      "calculators": [
+        {
+          "script": "skills/renovation-inventory-and-accounting/scripts/inventory_and_takeoff_calc.py",
+          "cli_example": "python3 \"skills/renovation-inventory-and-accounting/scripts/inventory_and_takeoff_calc.py\" --help",
+          "tests": "skills/renovation-inventory-and-accounting/tests/test_inventory_and_takeoff_calc.py"
+        }
+      ],
+      "hold_point_gates": [
+        "Route 100% of session minutes, field notes, pins, and completed-task checks through to-triage/ first with speaker_role authority clamping.",
+        "Preserve file inodes (r+b / the project-approved in-place writer) on living docs and keep Private costs/leases/payroll 100% out of shared/crew surfaces."
+      ],
+      "overlay_slot": "pm-triage-and-crew-coordination"
+    }
+  ]
+}
