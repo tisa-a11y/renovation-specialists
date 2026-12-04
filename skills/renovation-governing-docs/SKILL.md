@@ -2,11 +2,11 @@
 name: renovation-governing-docs
 description: >-
   [Renovation] Enforce room SPEC precedence, finish build-up datum math, retired-dimension bans, and EN/ES crew PDF parity across remodel records. Use before citing dimensions or revising plans. Cite the current governing figure and keep each PDF in one language.
-version: 2026-11-14-r1
+version: "2026-12-04-r2-public"
 allowed-tools: drive docs_agent
 ---
 # Renovation - Governing Documents and Datum Hygiene
-Version: 2026-11-14-r1
+Version: 2026-12-04-r2-public
 
 ## Overview (What This Skill Is For)
 
@@ -23,7 +23,7 @@ Version: 2026-11-14-r1
 ## Core Precedence & Datum Rules
 
 1. **Strict Authority Precedence:**
-   - **Level 1:** The project owner's latest explicit direction (`LOCKED`) and verified field tape measurements with clear photos and named endpoints.
+   - **Level 1:** The project owner's latest explicit direction (`LOCKED`) and source-linked field measurements that name their endpoints, units and datum, with their reported or verified status kept. A verification photo is requested when useful; its absence alone does not block factual intake, downgrade an otherwise established measurement or reopen completed work. Keep a supplied photo as supporting evidence. Physical checks and required inspections still apply.
    - **Level 2:** Current governing room `SPEC.md` inside [the active project building](https://drive.google.com/drive/folders/DRIVE_FILE_ID) and selected manufacturer manuals (`appliance-install-crosscheck`) / code sections (`sf-code-check`).
    - **Level 3:** [Magicplan MASTER](https://cloud.magicplan.app/plan/00000000-0000-0000-0000-000000000003) (`00000000-0000-0000-0000-000000000003`) working geometry (verify critical runs against field tape).
    - **Level 4 (Views Only - Never Override Level 1-2):** `STATUS-NOW.md`, `ROADMAP.md`, Todoist task descriptions, and historical session summaries.
