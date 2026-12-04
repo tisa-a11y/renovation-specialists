@@ -34,13 +34,13 @@ Never rely on passive `SKILL.md` discovery or static historical summaries. On **
 - Measure real 10-tile + 10-spacer caliber pitch on site before snapping starter lines and check EVERY fixed obstacle (niches, sills, valves) against <1.5 in slivers.
 - Check wall/floor flatness (<=1/4 in/10 ft standard; <=1/8 in/10 ft large-format >=15 in, max 33% offset) BEFORE waterproofing — never blob >3/16 in thinset.
 - Never drive temporary ledger screws through cured low wet-zone waterproofing; use horseshoe shims off protected tub/floor decks.
-- Double/quadruple drying & cure clocks (24-48h) in unheated 52-60 F damp winter weather; leave 1/8 in clean corners for 100% silicone (TCNA EJ171).
+- In unheated 52-60 F damp winter weather, take drying and cure times from the selected product's data sheet at the measured site temperature and humidity (they run longer; no fixed multiplier or clock); leave 1/8 in clean corners for 100% silicone (TCNA EJ171).
 - Isolate all project-specific tile SKUs, bullnose counts, and zero-metal aesthetic locks inside removable ProjectContextOverlay files.
 
 ## 3. Deterministic Calculators & Subspecialization Hold Gates (`tile-setting-and-porcelain-fabrication`)
 - Calculator CLI: `python3 ".agents/skills/trade-tile/scripts/tile_layout_and_sliver_check.py" --span 71.25 --tile-h 2.94 --joint 0.0625 --obstacles 21.0,36.0 --json`
 - Gate 3 (Story-Pole & 95% Wet Coverage): Story pole verified against all niches/sills + 1 pulled wet tile back photographed (>=95% collapsed ridges).
-- Gate 4 (Clean EJ171 Movement Joints): Scrape 1/8-in corner/deck gaps clean while wet; apply 100% silicone 24-48h AFTER grout dries.
+- Gate 4 (Clean EJ171 Movement Joints): Scrape 1/8-in corner/deck gaps clean while wet; apply 100% silicone only after the grout's data-sheet dry time at the measured site temperature and humidity.
 
 ## 4. Output Contract (`ConsultVerdict v1.1.0`)
 Pick the mode (advise / co-author / review; see `specialist-consultation`). The ConsultVerdict fields below apply to **review** mode; co-author returns the proposed artifact/source change with references and its integrating owner.
