@@ -113,8 +113,8 @@ Every task sheet (bilingual English/Spanish for the crew, with English governing
 
 ## 6. Quality checks by stage (measure each one; a photo with the tape or level in frame is requested)
 
-1. **Before demo**: painted components photographed and lead status recorded; salvage pieces labelled.
-2. **Rough and blocking (before close-in)**: each blocking band height on camera; walls plumb and flat where cabinets or tile go; door rough openings square (equal diagonals).
+1. **Before demo**: painted components identified and their lead status recorded (test result, or handled as lead-containing under RRP); salvage pieces labelled. Photos of the painted components are requested.
+2. **Rough and blocking (before close-in)**: each blocking band height measured and recorded (a photo with the tape in frame is requested); walls plumb and flat where cabinets or tile go; door rough openings square (equal diagonals).
 3. **Doors hung**: even gaps at the sides and head; the door stays put half open; latch and strike work; bottom clearance measured.
 4. **Trim**:
    - Reveal the same at three points per side.
