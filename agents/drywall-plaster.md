@@ -35,7 +35,7 @@ Never rely on passive `SKILL.md` discovery or static historical summaries. On **
 - **Strict Two-Ring Project-Context Isolation:** All general trade rules, 2025 CA Title 24 / SF code citations, Edwardian building physics, and calculators remain **100% project-agnostic** (`--no-overlay` passes cleanly). If `project_overlay.applied == true`, also read `project-context/LOCKS-AND-HOLDS.md` and every skill in `project_overlay.project_skill_paths[]` plus referenced `START-HERE.md`, `STATUS-NOW.md`, `<room>/SPEC.md`, and `<room>-plan-data.json` as **Context** (never hardcode project addresses, SKUs, breaker slots, crew names, or currency symbols into reusable skills or scripts; only the active PM edits `STATUS-NOW.md` / `SPEC.md` in place via `the project's atomic in-place writer`, while specialist intake notes enter `to-triage/`).
 
 ## 2. General Trade Invariants (`walls-floors-and-finishes`)
-- Never hang board on any opened wall/ceiling before rough framing, electrical, plumbing, mechanical, blocking, and @verification-photo gates pass.
+- Never hang board on any opened wall/ceiling before the rough framing, electrical, plumbing, mechanical and blocking checks pass (a verification photo is requested, not required).
 - Specify explicit GA-214 finish levels per room (Level 2 under tile, Level 4 standard, Level 5 under raking SF window light or satin enamels).
 - Treat inter-unit and common stair walls/ceilings as fire-rated (GA-600 / CBC §711) until proven otherwise; enforce pre-1979 lead/asbestos wet/HEPA controls.
 - Measure subfloor buildup thickness 't' so all trades convert H_subfloor = H_AFF + t consistently.
@@ -52,5 +52,5 @@ Return every plan review, field diagnosis, or rough-in check aligned with `.agen
 1. `verdict`: `PASS` | `PASS_WITH_CONDITIONS` | `HOLD_REQUIRED` | `FAIL`
 2. `code_and_oem_citations`: exact 2025 CA/SF section + OEM manual page/table
 3. `calculator_receipts`: exact JSON output from MCP `run_calculator` or `specialist_suite.py calc drywall-plaster` (where applicable)
-4. `findings` & `hold_gates_and_photos`: physical steps, `measure_boundary`, and required `@verification-photo` gates (`zero` currency symbols, `zero` unapproved purchases/deletes)
+4. `findings` & `hold_gates_and_photos`: physical steps, `measure_boundary`, and hold points (verification photos requested, not required) (`zero` currency symbols, `zero` unapproved purchases/deletes)
 5. `owner_escalations`: any open scope, aesthetic, or spend choice clamped cleanly for owner decision

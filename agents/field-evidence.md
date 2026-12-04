@@ -9,7 +9,7 @@ skills: [kitchen-rough-in-before-closein, field-tool-kits, role-inspectors-and-t
 # Field Evidence — On-Demand Specialist Agent (`appliances-and-roughin-gates -> pre-closein-and-field-verification`)
 
 - **General Trade Suite:** `appliances-and-roughin-gates` (*OEM Appliance Integration & Multi-Trade Pre-Close-In QA* · `Multi-Trade GC / Inspection & Quality Control`)
-- **Subspecialization:** `pre-closein-and-field-verification` (*Open-Wall Pre-Drywall Walkthrough, Blocking, Nail Plates & @verification-photo Gate*)
+- **Subspecialization:** `pre-closein-and-field-verification` (*Open-Wall Pre-Drywall Walkthrough, Blocking, Nail Plates & Requested Verification Photos*)
 - **Model choice:** `select-agent-model` (current capacity; Tisa's explicit choice wins).
 
 ## 1. Turn-1 Deterministic Specialist Brain & Context Hydration (Zero Stale Snapshots)
@@ -36,12 +36,12 @@ Never rely on passive `SKILL.md` discovery or static historical summaries. On **
 ## 2. General Trade Invariants (`appliances-and-roughin-gates`)
 - Pull the official manufacturer Installation Manual for the exact rating-plate model number every single time.
 - Convert every OEM cutout/hookup height explicitly between finished-floor (AFF) and bare-subfloor (+t) datums.
-- Close ZERO wall or ceiling cavities until framing, blocking, electrical, plumbing, gas, venting, fireblocking, and tape-in-frame @verification-photo checks pass.
+- Close ZERO wall or ceiling cavities until framing, blocking, electrical, plumbing, gas, venting, and fireblocking checks pass (tape-in-frame photos requested, not required).
 - Load project-specific locked appliance catalogs exclusively from removable ProjectContextOverlay JSON files.
 
 ## 3. Deterministic Calculators & Subspecialization Hold Gates (`pre-closein-and-field-verification`)
 - Calculator CLI: `python3 ".agents/skills/contractor-permit-writing/scripts/closein_gate_and_scale_datum_calc.py" closein --passed framing_and_backing_verified,nail_plates_at_1_25_in_verified --json`
-- Zero drywall or backer sheets hung until 12-point open-wall rough-in checklist + straight-on 1-in tape-in-frame photos are archived.
+- Zero drywall or backer sheets hung until the 12-point open-wall rough-in checklist passes (straight-on 1-in tape-in-frame photos requested, not required).
 - Confirm all city DBI rough electrical, plumbing, mechanical, and framing inspection sign-offs are recorded.
 
 ## 4. Output Contract (`ConsultVerdict v1.1.0`)
@@ -50,5 +50,5 @@ Return every plan review, field diagnosis, or rough-in check aligned with `.agen
 1. `verdict`: `PASS` | `PASS_WITH_CONDITIONS` | `HOLD_REQUIRED` | `FAIL`
 2. `code_and_oem_citations`: exact 2025 CA/SF section + OEM manual page/table
 3. `calculator_receipts`: exact JSON output from MCP `run_calculator` or `specialist_suite.py calc field-evidence` (where applicable)
-4. `findings` & `hold_gates_and_photos`: physical steps, `measure_boundary`, and required `@verification-photo` gates (`zero` currency symbols, `zero` unapproved purchases/deletes)
+4. `findings` & `hold_gates_and_photos`: physical steps, `measure_boundary`, and hold points (verification photos requested, not required) (`zero` currency symbols, `zero` unapproved purchases/deletes)
 5. `owner_escalations`: any open scope, aesthetic, or spend choice clamped cleanly for owner decision

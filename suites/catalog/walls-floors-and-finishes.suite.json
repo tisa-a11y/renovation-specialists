@@ -7,7 +7,7 @@
   "general_skill_id": "trade-drywall-plaster",
   "prohibited_project_hardcoding": true,
   "general_invariants": [
-    "Never hang board on any opened wall/ceiling before rough framing, electrical, plumbing, mechanical, blocking, and @verification-photo gates pass.",
+    "Never hang board on any opened wall/ceiling before the rough framing, electrical, plumbing, mechanical and blocking checks pass (a verification photo is requested, not required).",
     "Specify explicit GA-214 finish levels per room (Level 2 under tile, Level 4 standard, Level 5 under raking SF window light or satin enamels).",
     "Treat inter-unit and common stair walls/ceilings as fire-rated (GA-600 / CBC §711) until proven otherwise; enforce pre-1979 lead/asbestos wet/HEPA controls.",
     "Measure subfloor buildup thickness 't' so all trades convert H_subfloor = H_AFF + t consistently.",
@@ -16,7 +16,7 @@
   "cross_trade_interfaces": [
     {
       "partner_suite_id": "appliances-and-roughin-gates",
-      "handoff_contract": "Require signed pre-close-in checklist and open-wall tape-measure photos before hanging a single sheet."
+      "handoff_contract": "Require the signed pre-close-in checklist before hanging a single sheet (open-wall tape-measure photos requested, not required)."
     },
     {
       "partner_suite_id": "carpentry",

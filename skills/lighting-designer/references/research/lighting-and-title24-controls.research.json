@@ -362,6 +362,18 @@
     {
       "en": "ceiling",
       "es_mx": "plafón"
+    },
+    {
+      "en": "vacancy sensor dimmer (manual-ON)",
+      "es_mx": "atenuador con sensor de vacancia (encendido manual)"
+    },
+    {
+      "en": "neutral block",
+      "es_mx": "bloque de neutros"
+    },
+    {
+      "en": "Vacancy sensor (manual ON, automatic OFF)",
+      "es_mx": "Sensor de vacancia (encendido manual, apagado automático)"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -517,6 +529,7 @@
     "Box depth/gaps meet finish rules and all junction/driver access remains available.",
     "IC, airtight and rated/acoustic assembly details each pass; no unapproved penetrations or resilient-channel bridges.",
     "Cold-start and warm-minimum operation are stable; connected driver count/watts meet OEM ganged ratings.",
-    "Final control settings, photos, cleanup and complete covers are ready for lead and inspector review."
+    "Final control settings, photos, cleanup and complete covers are ready for lead and inspector review.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

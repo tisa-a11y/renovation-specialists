@@ -369,6 +369,18 @@
     {
       "en": "lockout tag",
       "es_mx": "etiqueta de bloqueo"
+    },
+    {
+      "en": "final sign-off",
+      "es_mx": "firma final"
+    },
+    {
+      "en": "fire-rated R-2 separation",
+      "es_mx": "separación cortafuego entre unidades (R-2)"
+    },
+    {
+      "en": "Rough-in inspection card sign-off before covering walls",
+      "es_mx": "Firma de inspección de obra negra antes de cerrar muros"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -521,6 +533,7 @@
     "Correct energy forms, equipment certification and required field verification match installation.",
     "Hazard controls/cleaning evidence complete; exits and essential services safe for authorized occupancy.",
     "Program approvals, substitutions and deadlines documented; claim/funding status is separate from DBI sign-off.",
-    "Final building/trade approval, manuals and commissioning retained; remaining corrections or claims explicitly pending."
+    "Final building/trade approval, manuals and commissioning retained; remaining corrections or claims explicitly pending.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

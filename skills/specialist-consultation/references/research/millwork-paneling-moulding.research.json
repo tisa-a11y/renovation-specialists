@@ -388,6 +388,18 @@
     {
       "en": "outlet cover plate",
       "es_mx": "placa del contacto"
+    },
+    {
+      "en": "coped inside joint",
+      "es_mx": "unión interior copada"
+    },
+    {
+      "en": "stile (vertical)",
+      "es_mx": "montante vertical"
+    },
+    {
+      "en": "cap",
+      "es_mx": "riel superior"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -550,6 +562,7 @@
     "Panels and heavy mouldings remain supported under light manual inspection; no crushed plaster, stripped screws, missed studs or unsupported projecting ends.",
     "Electrical covers remain removable, box interfaces are accepted by the electrical installer and all appliance/valve cleanout access is preserved.",
     "Movement joints remain free and perimeter acoustic seals are continuous; no nail or screw unintentionally defeats resilient isolation.",
-    "Final coating is compatible, cured to its stated stage and continuous over vulnerable edges; material compliance documents and maintenance instructions accompany the release."
+    "Final coating is compatible, cured to its stated stage and continuous over vulnerable edges; material compliance documents and maintenance instructions accompany the release.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

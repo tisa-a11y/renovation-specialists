@@ -340,6 +340,22 @@
     {
       "en": "air gap",
       "es_mx": "separación de aire del desagüe"
+    },
+    {
+      "en": "rating-plate model number",
+      "es_mx": "número de modelo en placa"
+    },
+    {
+      "en": "recessed rear pocket",
+      "es_mx": "hueco trasero empotrado"
+    },
+    {
+      "en": "noncombustible rear wall",
+      "es_mx": "pared trasera incombustible"
+    },
+    {
+      "en": "90-degree door swing",
+      "es_mx": "apertura libre a 90 grados"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -486,6 +502,7 @@
     "Anti-tip anchorage and engagement are demonstrated after final appliance positioning; mounting hardware suits the actual substrate.",
     "Electrical supply, grounding, protection and termination checks are signed by the responsible trade; a plug-in indicator is not proof of all circuit conditions.",
     "Gas/water connections, isolation and drainage arrangement have the required trade tests and approvals; no field bypass of listing instructions.",
-    "Outdoor exhaust route, termination, duct material, allowable equivalent length and applicable airflow/capture checks have documented evidence."
+    "Outdoor exhaust route, termination, duct material, allowable equivalent length and applicable airflow/capture checks have documented evidence.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

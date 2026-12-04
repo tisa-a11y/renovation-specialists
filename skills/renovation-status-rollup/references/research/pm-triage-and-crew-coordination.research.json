@@ -370,6 +370,18 @@
     {
       "en": "moisture content",
       "es_mx": "contenido de humedad"
+    },
+    {
+      "en": "hold point — wait for owner approval",
+      "es_mx": "punto de espera — esperar aprobación"
+    },
+    {
+      "en": "verification photo with tape measure (requested, not required)",
+      "es_mx": "foto de verificación con cinta métrica (solicitada, no obligatoria)"
+    },
+    {
+      "en": "Hold point — stop until the required check or decision clears the hold; add a verification photo if available",
+      "es_mx": "Punto de espera — detenerse hasta que se cumpla el requisito para continuar; agregar una foto de verificación si está disponible"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -461,7 +473,7 @@
       "title": "Collect evidence before concealment",
       "steps": [
         "1. List required framing, electrical, plumbing, mechanical, fire/acoustic and energy checks for the affected area.",
-        "2. Walk bays and penetrations with the responsible trades; photograph routes, backing and labels before cover.",
+        "2. Walk bays and penetrations with the responsible trades; confirm routes, backing and labels before cover (photos requested, not required).",
         "3. Log actual tests, instruments and results; torque/pressure values come from exact hardware and approved methods.",
         "4. Where applicable, document three or more random moisture readings; no framing above 19% or stricter product limit.",
         "5. Compare city records with the exact area: booking, photos or verbal promises are not inspection approval.",
@@ -532,6 +544,7 @@
     "Energy: required signed installed-measure certificates and verification results available.",
     "PM: all predecessors evidenced, stock physically ready and receiving trade accepts scope/holds.",
     "Handoff: one source revision governs quantities and translated geometry; public files exclude private records.",
-    "Closeout: punch repairs rechecked, manuals match equipment and delivery status is separately evidenced."
+    "Closeout: punch repairs rechecked, manuals match equipment and delivery status is separately evidenced.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

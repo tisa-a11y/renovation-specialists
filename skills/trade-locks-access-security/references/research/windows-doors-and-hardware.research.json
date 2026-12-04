@@ -339,6 +339,22 @@
     {
       "en": "tempered glass",
       "es_mx": "vidrio templado"
+    },
+    {
+      "en": "tempered safety glass",
+      "es_mx": "vidrio templado de seguridad"
+    },
+    {
+      "en": "hinge side",
+      "es_mx": "lado de bisagras"
+    },
+    {
+      "en": "latch side",
+      "es_mx": "lado de manija"
+    },
+    {
+      "en": "Hinge jamb plumb & reveal (even 1/8-in margin)",
+      "es_mx": "Jamba de bisagras a plomo y holgura uniforme de 1/8 pulg"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -490,6 +506,7 @@
     "Rated openings retain legible labels, permitted hardware preparations, positive closing/latching and assembly-specific gaps.",
     "Hardware gives required free egress without keys/tools and meets applicable accessibility force/clearance requirements from the approved scope.",
     "Final floor and paint have not created binding or blocked seals; casing, pockets and utilities remain serviceable.",
-    "Containment cleanup and safe opening guards are complete; no sash or unsecured heavy leaf can fall on an occupant."
+    "Containment cleanup and safe opening guards are complete; no sash or unsecured heavy leaf can fall on an occupant.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

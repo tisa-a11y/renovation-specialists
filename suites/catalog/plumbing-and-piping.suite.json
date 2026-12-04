@@ -10,7 +10,7 @@
     "Keep Potable/DWV Plumbing (CPC Ch. 6-10) and Fuel-Gas Fitting (CPC Ch. 12) as distinct verification scopes.",
     "Measure toilet rough-ins and shower mixing-valve plaster guards strictly from FINISHED wall/floor buildup planes, never bare studs.",
     "Enforce SFPC §901.1 atmospheric venting (zero unapproved Studor/AAV valves) and SFPC §606 accessible per-unit/per-fixture shutoffs.",
-    "Verbal leak reports never release close-in: require gauge/water-head @verification-photo proof for supply, overflow static head, and 10 psi / 15 min gas.",
+    "Verbal leak reports never release close-in: require the gauge/water-head test result for supply, overflow static head, and 10 psi / 15 min gas (a gauge photo is requested, not required).",
     "Isolate all project-specific fixture SKUs and room coordinates inside removable ProjectContextOverlay files."
   ],
   "cross_trade_interfaces": [

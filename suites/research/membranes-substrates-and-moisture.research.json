@@ -350,6 +350,18 @@
     {
       "en": "inside corner",
       "es_mx": "esquina interior"
+    },
+    {
+      "en": "alkali-resistant mesh tape",
+      "es_mx": "cinta de malla resistente al álcali"
+    },
+    {
+      "en": "rimless drop-in tub deck joint",
+      "es_mx": "junta de cubierta de tina sin pestaña"
+    },
+    {
+      "en": "24-hour plugged-drain shower pan flood test",
+      "es_mx": "Prueba de inundación de charola de regadera por 24 horas"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -495,6 +507,7 @@
     "Board support/fasteners meet OEM instructions; membrane laps or measured coat records meet the selected application without unapproved hybrid interfaces.",
     "All corners, collars and repairs are continuous and fully cured; no ledger/accessory fasteners puncture containment.",
     "Flood record proves plug position, depth, elapsed hold, start/end waterline and underside checks with zero unexplained loss or new dampness.",
-    "Tub wet-use/tie-in approval, service access and flexible movement joints are preserved; dated product data, lots and concealed-condition photos accompany handoff."
+    "Tub wet-use/tie-in approval, service access and flexible movement joints are preserved; dated product data, lots and concealed-condition photos accompany handoff.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

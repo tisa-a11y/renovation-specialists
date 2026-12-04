@@ -343,6 +343,22 @@
     {
       "en": "sounder",
       "es_mx": "sirena"
+    },
+    {
+      "en": "low-voltage ring",
+      "es_mx": "marco de bajo voltaje"
+    },
+    {
+      "en": "Class 2 LED driver",
+      "es_mx": "transformador LED Clase 2"
+    },
+    {
+      "en": "10-year sealed-battery smoke & CO alarm",
+      "es_mx": "alarma de humo y monóxido con batería sellada de 10 años"
+    },
+    {
+      "en": "Interconnected smoke & carbon monoxide alarm traveler",
+      "es_mx": "Cable viajero de interconexión para alarma de humo y monóxido"
     }
   ],
   "generalist_tool_and_consumable_kit": {

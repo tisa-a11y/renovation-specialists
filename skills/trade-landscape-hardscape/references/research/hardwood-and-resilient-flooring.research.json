@@ -331,6 +331,26 @@
     {
       "en": "level",
       "es_mx": "nivel"
+    },
+    {
+      "en": "finished floor buildup (+t)",
+      "es_mx": "espesor total de piso terminado (+t)"
+    },
+    {
+      "en": "threshold saddle",
+      "es_mx": "umbral de transición"
+    },
+    {
+      "en": "vertical-grain Douglas fir",
+      "es_mx": "pino Douglas de veta vertical"
+    },
+    {
+      "en": "subfloor squeak screws",
+      "es_mx": "tornillos contra rechinidos"
+    },
+    {
+      "en": "Perimeter expansion gap & undercut door jamb",
+      "es_mx": "Junta perimetral de expansión y marco de puerta rebajado"
     }
   ],
   "generalist_tool_and_consumable_kit": {

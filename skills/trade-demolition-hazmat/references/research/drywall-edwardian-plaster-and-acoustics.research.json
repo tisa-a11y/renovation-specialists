@@ -83,7 +83,7 @@
       "trap_id": "BALLOON_FLANK",
       "hazard": "Smoke and speech bypass a finished face patch.",
       "physics": "Balloon bays and furred spaces connect floors and attic through concealed stack paths.",
-      "pro_mitigation": "Trace cavity boundaries; install the approved fireblocking or rated-penetration detail and photograph before insulation.",
+      "pro_mitigation": "Trace cavity boundaries; install the approved fireblocking or rated-penetration detail, and photograph it before insulation if you can (requested, not required).",
       "tolerance": "0 open paths at required barriers; material thickness and sealant depth follow the approved detail."
     },
     {
@@ -330,6 +330,22 @@
     {
       "en": "mineral wool",
       "es_mx": "lana mineral"
+    },
+    {
+      "en": "setting-type joint compound (hot mud)",
+      "es_mx": "pasta de fraguado rápido"
+    },
+    {
+      "en": "plaster washer",
+      "es_mx": "arandela para yeso"
+    },
+    {
+      "en": "raking light check",
+      "es_mx": "revisión con luz rasante"
+    },
+    {
+      "en": "Level 5 full skim coat for glancing window light",
+      "es_mx": "Empaste fino completo Nivel 5 para luz rasante"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -483,6 +499,7 @@
     "Environmental and material-specific dryness records support coating release; no active water source remains.",
     "Hazard controls, waste handling and applicable cleaning verification are complete before reopening occupied areas.",
     "Finish matches agreed painted sample; required sound acceptance uses qualifying STC/NNIC or IIC/NISR evidence, not calculator estimates.",
-    "Required cleanouts, boxes and service access remain operable; trim does not clamp specified movement joints."
+    "Required cleanouts, boxes and service access remain operable; trim does not clamp specified movement joints.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

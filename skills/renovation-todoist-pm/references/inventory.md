@@ -13,7 +13,7 @@ A single ordered status ladder loses information. Keep procurement, delivery and
 Requested delivery is not confirmed arrival. Keep separate requested and confirmed dates, each with evidence. If the source provides only a window or an estimate, retain that precision. Never invent a date to fill a cell. A new conflicting report adds a flagged discrepancy; it does not silently downgrade a known purchase to needs order.
 
 ## Known-purchase regression
-When a current source records an item purchased, preserve that provenance. Check actual delivery/location evidence rather than creating another shopping or purchase-verification workflow. At most create a genuine remaining delivery action after duplicate search. A conflicting new report is a discrepancy to resolve, not automatic loss of known procurement history.
+When a current source records an item purchased, preserve that provenance. Check actual delivery/location evidence rather than creating another shopping or purchase-verification workflow. If a genuine delivery action remains, update the matching existing card with the fact; otherwise, after duplicate search, prepare a proposal in the project intake for the project owner to approve. A purchase fact alone is not a request to create a card. A conflicting new report is a discrepancy to resolve, not automatic loss of known procurement history.
 
 ## Across the project
 Apply the same model to appliances, fixtures, tile, hardware, panels and other materials, not just the refrigerator. Group related inventory updates when useful. Separate material availability from install readiness. An authorized purchase action is not authority to spend money; orders, payment, substitutions and consequential commitments still need the applicable approval.

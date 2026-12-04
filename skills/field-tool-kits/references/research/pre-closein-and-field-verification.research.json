@@ -341,6 +341,18 @@
     {
       "en": "grounding",
       "es_mx": "puesta a tierra"
+    },
+    {
+      "en": "STOP — do not close the wall before inspection (tape-in-frame photo requested, not required)",
+      "es_mx": "ALTO — no cerrar la pared antes de la inspección (foto con cinta solicitada, no obligatoria)"
+    },
+    {
+      "en": "solid wood blocking",
+      "es_mx": "refuerzo sólido de madera"
+    },
+    {
+      "en": "Steel protective nail plate (1/16-in min thickness)",
+      "es_mx": "Placa metálica protectora contra clavos (calibre 1/16 pulg mín)"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -428,7 +440,7 @@
       "steps": [
         "1. Identify approved fire/acoustic assemblies and every penetration or joint crossing them.",
         "2. Match actual penetrant, backing, annular gap, seal depth and collar to the listed system before application.",
-        "3. Inspect fireblocking at cavity transitions separately from rated penetration firestop; photograph before concealment.",
+        "3. Inspect fireblocking at cavity transitions separately from rated penetration firestop; photograph it before concealment if you can (requested, not required).",
         "4. Check insulation fit, resilient attachments and no rigid acoustic bridges; map moisture readings including known wet pockets.",
         "5. Obtain required inspection and keep framing above applicable moisture limit or wet insulation on hold."
       ],
@@ -487,6 +499,7 @@
     "Exhaust routes, joints, supports, terminations and applicable makeup-air provisions match approved design/OEM conditions; later performance verification remains scheduled.",
     "Fireblocking, rated penetrations and joints match approved details and receive required inspections while visible; sealant color is not acceptance.",
     "Thermal/acoustic layers remain continuous as designed, without crushed insulation or unintended rigid bridges; no lab rating is claimed from visual inspection alone.",
-    "Moisture readings satisfy applicable enclosure/material limits and all known water sources are corrected; wet insulation is dried or replaced."
+    "Moisture readings satisfy applicable enclosure/material limits and all known water sources are corrected; wet insulation is dried or replaced.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

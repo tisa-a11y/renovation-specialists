@@ -333,6 +333,18 @@
     {
       "en": "suction lifting frame",
       "es_mx": "bastidor de ventosas"
+    },
+    {
+      "en": "95% mortar coverage (directional troweling)",
+      "es_mx": "95% de cobertura de mortero (llaneado direccional)"
+    },
+    {
+      "en": "pitched niche sill",
+      "es_mx": "repisa de nicho con pendiente"
+    },
+    {
+      "en": "diamond polishing pad",
+      "es_mx": "almohadilla de diamante"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -481,10 +493,11 @@
     "Governing permit cycle/occupancy and required concealed-work releases are documented; distinguish DBI code approval from master-craft aesthetic acceptance.",
     "Long/local flatness readings pass; drainage planes have no backfall. Level alone does not certify flatness.",
     "Product compatibility, shelf life, batch water, temperature, bed thickness and cure records match actual installed components.",
-    "Fresh pull photos establish required coverage and edge support; finished tapping is supplementary evidence only.",
+    "A fresh pulled-tile check establishes required coverage and edge support (photograph it if you can); finished tapping is supplementary evidence only.",
     "Designed movement joints have correct width/depth, two-sided adhesion and no rigid bridges; required structural joints continue through finish.",
     "Porcelain radii, ligaments, overhang and sink support match actual manual; no visible cracks/chips or unknown support details.",
     "Required fire/acoustic assemblies remain complete at repairs, niches and penetrations; product-only sound claims are insufficient.",
-    "Traffic/water release follows the slowest component cure under recorded conditions; retain photos and maintenance instructions."
+    "Traffic/water release follows the slowest component cure under recorded conditions; retain photos and maintenance instructions.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

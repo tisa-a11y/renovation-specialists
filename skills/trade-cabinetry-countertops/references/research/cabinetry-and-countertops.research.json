@@ -342,6 +342,18 @@
     {
       "en": "bracket",
       "es_mx": "escuadra de soporte"
+    },
+    {
+      "en": "scribe filler strip",
+      "es_mx": "tira de ajuste recortable"
+    },
+    {
+      "en": "high-point laser datum",
+      "es_mx": "nivel láser desde el punto más alto del piso"
+    },
+    {
+      "en": "Scribe filler strip (scribed to out-of-plumb plaster)",
+      "es_mx": "Tira de ajuste / relleno cepillado a plomo contra yeso"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -490,6 +502,7 @@
     "Operation: fronts achieve full intended travel with actual handles; proposed moving margin >=1/4 in unless specified otherwise.",
     "Countertop: fabricator accepts support plane, seams, cutouts, sink carrier and cantilevers; no forced slab bending or point shims.",
     "Electrical: counter outlets/GFCI match CEC/SFEC design; no cabinet conceals junction boxes or required service access.",
-    "Plumbing: tested drains, dishwasher air gap and shutoffs remain serviceable; cabinet members do not support shared stacks."
+    "Plumbing: tested drains, dishwasher air gap and shutoffs remain serviceable; cabinet members do not support shared stacks.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

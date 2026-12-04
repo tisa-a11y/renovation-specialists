@@ -91,7 +91,7 @@
       "trap_id": "BALLOON_CHIMNEY",
       "hazard": "Continuous balloon bays carry smoke between stories.",
       "physics": "Studs bypass floor platforms; soffits and furring connect vertical and horizontal cavities.",
-      "pro_mitigation": "Trace each bay and install approved retained blocking at every required interconnection; photograph before insulation.",
+      "pro_mitigation": "Trace each bay and install approved retained blocking at every required interconnection; photograph it before insulation if you can (requested, not required).",
       "tolerance": "Floor/ceiling closures and <=10-ft horizontal intervals where required; zero bypasses."
     },
     {
@@ -204,7 +204,7 @@
         "fireblocking map",
         "rated assembly and penetration details",
         "moisture readings",
-        "photographs before insulation"
+        "photographs before insulation, if available"
       ],
       "branches": [
         "IF framing/trade/penetration approval is absent -> THEN keep work exposed under SFBC 108A.",
@@ -370,6 +370,14 @@
     {
       "en": "subfloor",
       "es_mx": "subpiso"
+    },
+    {
+      "en": "double header trimmer",
+      "es_mx": "cabezal doble de refuerzo"
+    },
+    {
+      "en": "steel nail plate",
+      "es_mx": "placa protectora de acero (1/16 pulg)"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -461,7 +469,7 @@
         "2. Choose the approved fireblocking detail; use a rated penetration system where required.",
         "3. Fit solid blocks without forcing old framing; mechanically retain permitted fiber material.",
         "4. Seal approved gaps to stated depth while preserving chimney/vent clearances.",
-        "5. Photograph both faces and obtain required inspection before insulation or finishes hide the work."
+        "5. Obtain the required inspection before insulation or finishes hide the work; photograph both faces if you can (requested, not required)."
       ],
       "visual_qa_cue": "No daylight or bypass is visible around a completed block; material labels and penetration-system dimensions are available."
     },
@@ -521,6 +529,7 @@
     "Applicable moisture <=19%, required readings recorded, wet insulation/leaks resolved.",
     "Rough-trade, framing and penetration approvals precede concealment under SFBC 108A.",
     "Chimney clearances, protected utilities, acoustic isolation and accessible junctions remain intact.",
-    "Guarding, light and safe access remain; next trade has the utility/no-fastener map."
+    "Guarding, light and safe access remain; next trade has the utility/no-fastener map.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

@@ -28,7 +28,7 @@ Unknown remains unknown. Store sensitive receipt/account data only in its author
 - Request/input identity, authority and source:
 - Live read timestamp; task IDs and expected before-state:
 - Minimal changed fields, expected after and reason:
-- New tasks only after duplicate search; completion actions listed separately:
+- Creates: only from a traceable human request within its scope, after duplicate search (anything else stays a proposal in the project intake); factual updates to matching existing cards; completion actions listed separately:
 - Preserved metadata/history/hierarchy:
 - Dependencies, approval gaps, rollback scope:
 - Readback required; uncertain-result reconciliation key:

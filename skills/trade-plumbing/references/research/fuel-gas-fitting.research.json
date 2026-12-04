@@ -342,6 +342,14 @@
     {
       "en": "finished wall face",
       "es_mx": "cara del muro terminado"
+    },
+    {
+      "en": "10 psi air pressure test (zero drop)",
+      "es_mx": "prueba de presión con aire a 10 psi (cero caída)"
+    },
+    {
+      "en": "Sediment trap (drip leg) downstream of shutoff",
+      "es_mx": "Trampa de sedimentos aguas abajo de la llave de paso"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -419,7 +427,7 @@
         "2. For ordinary 10 psi test fit working 0–15 psi gauge with <=0.10 psi divisions; verify zero and permitted air/inert medium.",
         "3. Raise pressure gradually, isolate source and allow thermal stabilization before starting timer.",
         "4. Record pressure/temperature/time; hold >=15 minutes without loss. Higher-pressure/welded piping needs its own prescribed category.",
-        "5. If pressure drops, fail and depressurize before repair/retest. Photograph start/end and obtain required inspection before concealment."
+        "5. If pressure drops, fail and depressurize before repair/retest. Obtain the required inspection before concealment; photograph the start/end readings if you can (requested, not required)."
       ],
       "visual_qa_cue": "Gauge scale, boundary, start/end times and temperatures are legible."
     },
@@ -492,6 +500,7 @@
     "CSST identity, system fittings, strike protection, bend radius and electrical bonding independently checked.",
     "Approved framing/support/seismic details; no support from DWV or unintended rigid acoustic bridge.",
     "Fireblocking and rated penetrations restored to listed backing/depth/annular-space detail before concealment.",
-    "Full-load pressure inside appliance range; venting/air/combustion/restraint checks pass separately from rough tightness test."
+    "Full-load pressure inside appliance range; venting/air/combustion/restraint checks pass separately from rough tightness test.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }
