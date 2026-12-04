@@ -2,11 +2,11 @@
 name: appliance-install-crosscheck
 description: >-
   [Renovation] Look up exact make-and-model installation manuals and cross-check cutouts, clearances, utilities, and venting against room datums. Use before answering any appliance-dependent question. Look up the manual for the exact model every time.
-version: 2026-11-30-r7
+version: 2026-12-04-r1-public
 allowed-tools: drive google
 ---
 # Master OEM Appliance Manual & Clearance Cross-Check Specialist Suite
-Version: 2026-11-30-r7
+Version: 2026-12-04-r1-public
 
 ## Overview (What This Skill Is For)
 
@@ -18,8 +18,10 @@ Version: 2026-11-30-r7
 
 ```bash
 python3 work-control/specialist_suite.py brief appliance-install-crosscheck --json
-python3 ".agents/skills/appliance-install-crosscheck/scripts/appliance_clearance_crosscheck.py" --model 30-in pro gas range --width 30.0 --height 36.0 --depth 25.0 --door-swing-clear 48.0 --noncombustible-rear --hood-aff 68.0 --subfloor-t 0.75 --json
+python3 ".agents/skills/appliance-install-crosscheck/scripts/appliance_clearance_crosscheck.py" --model "<selected SKU>" --spec-json '{"model": "<selected SKU>", "min_alcove_width_in": <manual>, "min_alcove_height_in": <manual>, "min_alcove_depth_in": <manual>, "min_door_swing_clear_in": <manual>, "requires_noncombustible_rear_wall": <manual true|false>, "min_hood_bottom_aff_in": <manual>, "max_hood_bottom_aff_in": <manual>, "source_manual": "<manual title, revision, page>"}' --width <measured> --height <measured> --depth <measured> --door-swing-clear <measured> [--noncombustible-rear] [--hood-aff <planned>] --subfloor-t <measured> --json
 ```
+
+Every `<...>` value comes from the selected model's installation manual (the spec) or the measured site (the alcove). The project's appliance catalog can supply the spec instead: `--catalog-json <project appliance catalog> --model <SKU>`. Supply every manual minimum that applies: the checker reads a missing minimum as 0, so an omitted value is not checked, and that is not a pass.
 
 ## 2. Core Verification Gates
 

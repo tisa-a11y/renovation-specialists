@@ -162,7 +162,7 @@ Key: **T** = typical, **R** = required (cited). "Owner checks" = what to confirm
 - (a) Wet saw (water feed, R indoors [5]), mixing drill, notched trowels, leveling-clip system.
 - (b) Wet-film gauge for liquid membranes (thickness per manufacturer, R), 10 ft straightedge, lippage gauge, flood-test plugs.
 - (c) Silica controls and respirator by Table 1 [5].
-- (d) Owner checks: flatness measured before tile [11]. Membrane mil thickness photographed [manufacturer]. Flood test of 2" or more, held at least 15 min (longer is common) [12].
+- (d) Owner checks: flatness measured before tile [11]. Membrane thickness checked with the wet-film gauge against the manufacturer's value (a photo is requested). Flood or liner test: run it, with the water depth and hold time taken from the applicable requirement (the project's plumbing code, the membrane manufacturer, or the inspector). Until that is sourced, record the test requirement as unresolved; the IRC model figure in [12] is not the CPC/SF value and is not a pass criterion here. Membrane cure time per the manufacturer still applies.
 - (e) Crew kit: wet saw, straightedge, clips, wet-film gauge.
 
 **Flooring installer**

@@ -20,7 +20,7 @@
     },
     {
       "partner_suite_id": "mechanical-hvac",
-      "handoff_contract": "Verify CMC 304.4 attic hatch clear appliance passage, <=20 ft catwalk, and CMC 504.4.1 100 sq in net-free louver area."
+      "handoff_contract": "Verify CMC 304.4 attic hatch clear appliance passage, <=20 ft catwalk, and closet makeup-air net free area against the requirement declared from the selected appliance manual or a confirmed code section."
     },
     {
       "partner_suite_id": "wet-areas-and-tile",
@@ -113,8 +113,8 @@
         }
       ],
       "hold_point_gates": [
-        "Move wide closet appliances (27-in stacked laundry/water heater) in and complete leak/gas tests BEFORE hanging deep bookcase doors.",
-        "Verify >= 100 sq in NET free makeup-air louver area (accounting for 50% wood vs 72% metal free-area ratio) on any gas-dryer closet."
+        "Run the pass-through check with the actual appliance width; when the hung door's open carcass leaves less clear width than the appliance (e.g. a 27-in stacked laundry or water heater), move it in and complete leak/gas tests BEFORE hanging the bookcase door.",
+        "Closet makeup air: compute net free area from each actual opening (gross area x the grille maker's rated free-area ratio) and compare it only with the requirement, including any high/low split, from the selected appliance's installation manual or a code section confirmed for this closet, recorded with its source; until then the helper reports it unassessed."
       ],
       "overlay_slot": "murphy-hidden-doors"
     },

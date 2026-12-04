@@ -8,7 +8,7 @@ description: "Use when a renovation item should feel custom rather than builder-
 
 ## 1. Canon first (locked project owner direction)
 
-Core quality standard (do not soften): work must feel **custom, not builder-grade**; source **collected antiques and salvage when possible**; she wants depth in picture-frame paneling, moulding, millwork, Edwardian fixtures, cohesive design and color. She is making custom Murphy doors. Palette so far: locked cabinet color cabinets (the active project), Urbane Bronze, Pale Oak, Chantilly Lace; earlier Iron Ore. the active project is luxury; other units may be budget (tier lives in Beads, see design-tier-overlays).
+Core quality standard (do not soften): work must feel **custom, not builder-grade**; source **collected antiques and salvage when possible**; she wants depth in picture-frame paneling, moulding, millwork, Edwardian fixtures, cohesive design and color. She is making custom Murphy doors. The current project's tier and color selections come from its governing record (design-tier-overlays, design-color-cohesion); palette names that appear in these skills are examples unless that record selects them.
 
 Everything below is a recommendation until the project owner locks it.
 
@@ -38,7 +38,7 @@ Walk each room with this list. Every tier should clear most of it.
 
 A found piece has fixed dimensions. The room bends to it, not the other way round.
 
-1. **Lock the piece.** Measure it in hand before anything else: overall width, height, depth, plus every dimension that meets the building (door slab thickness, hinge locations and backset; sink bowl, faucet holes and drain location; mantel shelf height and firebox opening; fixture canopy diameter and weight). Photograph with a tape in frame. Record in Beads with "LOCKED" and the project owner's sign-off.
+1. **Lock the piece.** Measure it in hand before anything else: overall width, height, depth, plus every dimension that meets the building (door slab thickness, hinge locations and backset; sink bowl, faucet holes and drain location; mantel shelf height and firebox opening; fixture canopy diameter and weight). A photo with a tape in frame is requested as supporting evidence; the recorded measurements govern. Record the piece as "LOCKED", with the project owner's sign-off, in the project's governing record or inventory.
 2. **Check fit and code before buying more.** Will it pass through the stairs and doors? Does it change clearances, egress, a fire-rated door, safety glazing, or a gas or electrical requirement? Send code questions to sf-code-check.
 3. **Rough-in to the piece.** Plumbing supply and drain to the actual sink or tub; electrical box, blocking and support for the actual fixture weight. Mark it on the builder-drawings and the kitchen-rough-in-before-closein walk.
 4. **Frame to the piece.** Rough opening sized from the actual door or window, not a catalog size. Blocking for heavy mantels, shelves, vanities and Murphy door hardware (trade-framing-structural, trade-carpentry).
@@ -65,7 +65,7 @@ Never let a later draft or a stock catalog dimension overwrite a locked piece.
 - Chairish and 1stDibs: curated focal pieces at luxury prices; freight is often the hidden cost.
 - Craigslist and Facebook Marketplace (Bay Area): remodel tear-outs, cast-iron tubs, doors. Inspect in person; pay only after inspection.
 
-Read-only browsing is fine for agents. Agents never sign in, bid, message sellers, or pay: the project owner does.
+Agents may browse and use the access the project owner has given them to search and watch listings. Bidding, buying or paying needs the owner's explicit approval each time (spending money), and so does sending a seller a message (an external message).
 
 ## 5. Inspect before you buy
 
@@ -91,21 +91,21 @@ Read-only browsing is fine for agents. Agents never sign in, bid, message seller
 
 **Budget:** one found piece per room; reuse yards and her auction channels; repaint, rehang and rehardware salvage rather than buy restored; reproduction parts where salvage would need costly fixes; strip lead off site only where it pays; skip pieces that need reglazing plus rewiring plus stripping.
 
-**Luxury (the active project and focal points):** matched sets (doors with original hardware, a run of matching casings); specialist dealers and curated online for focal pieces; full restoration, period-correct reproduction faucets, restored and rewired period lighting, laminated stained glass; elevation drawings with each piece dimensioned; shop finish samples signed off by the project owner.
+**Luxury (luxury-tier projects and focal points):** matched sets (doors with original hardware, a run of matching casings); specialist dealers and curated online for focal pieces; full restoration, period-correct reproduction faucets, restored and rewired period lighting, laminated stained glass; elevation drawings with each piece dimensioned; shop finish samples signed off by the project owner.
 
 ## 7. Recording each piece
 
-Give each piece a stable ID and one Beads record (or a line in her inventory sheet linked from Beads). Capture:
+Give each piece a stable ID and record it in the project's governing record or inventory; link a Beads task only where the piece is part of tracked work. Capture:
 - ID, short name, category (door, trim, mantel, fixture, sink/tub, lighting, hardware, lumber, glass).
-- Source (store, auction lot, seller, estate), date, price paid, fees, tax, freight, receipt photo.
-- Photos: all sides, close-ups of damage, markings, hardware, a tape in frame.
+- Source (store, auction lot, seller, estate), date, price paid, fees, tax, freight, and the receipt itself, kept where the project keeps financial records (an image of it is optional).
+- Photos requested: all sides, close-ups of damage, markings, hardware, a tape in frame. They support the record; the recorded measurements and descriptions govern.
 - Measurements per section 3; "LOCKED" flag and date once the project owner signs off.
 - Tests and findings: lead test result and method, asbestos, pests, glass type, wiring condition.
 - Work needed and quotes (strip, reglaze, rewire, reglaze enamel, refinish), with who does it.
 - Destination: unit and room, or "unassigned".
 - Stock type: **building stock vs resale stock (Second Leaf Vintage)**. Keep them separate so a piece meant for a unit is not listed for sale, and so costs land in the right books. How to treat cost for tax is to verify with her accountant.
 - Storage location and condition.
-- After install: photo in place, installer, permit or inspection reference if any.
+- After install: installer, permit or inspection reference if any; a photo in place is requested.
 
 ## To verify
 - Heritage Salvage's location after the 2025 relocation report.

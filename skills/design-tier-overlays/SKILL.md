@@ -11,18 +11,18 @@ Every trade skill (trade-carpentry, trade-tile, kitchen-design and the rest) is 
 ## 1. Canon first (locked project owner direction)
 
 These come from the project owner's locked brief. They are not suggestions and an agent must not soften or override them:
-- Not every unit is luxury. A luxury component is callable when appropriate; otherwise work to a budget. **the active project at the active project building is luxury.**
+- Not every unit is luxury. A luxury component is callable when appropriate; otherwise work to a budget. Read the current project's approved tier from its governing record (section 2); a loaded skill never sets it.
 - Work must feel custom, not builder-grade, in every tier. She is making custom Murphy doors.
 - Source collected antiques and salvage when possible (see custom-collected-sourcing).
 - She wants depth in picture-frame paneling, moulding, millwork, Edwardian fixtures, cohesive design and color.
-- Her color picks so far: locked cabinet color cabinets (the active project), Urbane Bronze, Pale Oak, Chantilly Lace; earlier Iron Ore.
+- Colors come from the project's governing finish and paint record (see design-color-cohesion). Paint names in these skills (Urbane Bronze, Pale Oak, Chantilly Lace, Iron Ore) are examples, not selections, unless that record selects them.
 
 Everything else in this skill (tier criteria, the decision table, cost and durability notes) is a suggestion until the project owner locks it. An agent drafts; the project owner decides.
 
 ## 2. Who sets the tier
 
-- **Only the project owner sets the tier.** She can set it per unit, per room or per item (e.g. "the active project luxury, but the laundry closet budget"). An item-level call beats a room call, which beats a unit call.
-- **Record it in Beads before work proceeds**: unit/room/item, tier (luxury / budget / high-low), date, the project owner's words as she said them, and any locked exceptions. Agents read the tier from Beads at startup; they never infer it from a past chat or a vendor quote.
+- **Only the project owner sets the tier.** She can set it per unit, per room or per item (e.g. "this unit luxury, but the laundry closet budget"). An item-level call beats a room call, which beats a unit call.
+- **Where the tier lives:** the project's governing record, found through its source map (renovation-governing-docs): unit/room/item, tier (luxury / budget / high-low), date, the project owner's words as said, and any locked exceptions. Agents read it there at startup; they never infer it from a past chat or a vendor quote. If the record lacks a call the owner already made, add it to that record with their words; already-authorized design work does not wait for a separate Beads copy. Beads tracks engineering and work outcomes where the project uses it, not the tier itself.
 - If no tier is recorded, the agent prices both budget and luxury for the item, flags it "tier not set", and asks. It does not pick.
 - Changing a tier after rough-in is a change order (see general-contractor). Record the old tier, new tier, reason and cost delta.
 
@@ -73,7 +73,7 @@ Costs are rough relative bands, typical for the Bay Area, and are not quotes. Ge
 | Interior doors | Restore existing; or salvaged solid panel door | Custom panel or custom Murphy door; restored antique with matched hardware | Restoring is usually cheapest if the door is sound; custom costs most | Solid wood beats hollow-core in every tier; avoid hollow-core |
 | Casing and base | Stock profiles, built up two pieces | Custom-run profile matching original | Custom knives add a setup fee, then cost is near stock per foot | MDF base swells in wet areas; use wood or PVC there |
 | Picture-frame paneling | Flat stock frames, stock panel moulding | Raised or applied moulding with period profile, dado cap | Mostly labor; layout drawing first saves rework | Both durable once painted with enamel |
-| Kitchen cabinets | Painted stock or semi-custom boxes, upgraded doors and hardware | Custom inset or face-frame doors, locked cabinet color spray finish (the active project) | Inset costs more and needs tighter install | Inset doors show seasonal swelling; plan reveals |
+| Kitchen cabinets | Painted stock or semi-custom boxes, upgraded doors and hardware | Custom inset or face-frame doors, spray finish in the recorded cabinet color | Inset costs more and needs tighter install | Inset doors show seasonal swelling; plan reveals |
 | Countertops | Quartz remnant or butcher block | Natural stone or honed marble at a focal run | Remnants cut cost a lot for small runs | Marble etches; tell tenants or choose quartz for rentals |
 | Tile | Plain ceramic or porcelain, laid with care | Handmade, natural stone or period mosaic | Labor goes up with small or irregular tile | Natural stone needs sealing; porcelain is lowest-maintenance |
 | Faucets | Solid brass core, mid-line, NSF lead-free | Period reproduction, NSF lead-free | Vintage faucets on drinking water are out (see custom-collected-sourcing) | Cartridge parts availability matters for rentals |

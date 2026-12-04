@@ -88,7 +88,7 @@ From the 2025 residential mandatory-measures handout read for this skill; confir
 ## 6. Recessed vs surface in plaster ceilings
 - Lath-and-plaster ceilings are thick and hard; every hole means dust, possible lead and crack risk. Plan holes once (trade-drywall-plaster, trade-demolition-hazmat).
 - **Joists:** Edwardian joists are often 2x8–2x10 at irregular spacing; find them first (stud finder plus a small probe hole, or from the attic). Shift the grid by inches to miss joists and keep it symmetric; never cut a joist for a light (trade-framing-structural).
-- **Above a top-floor unit** (e.g., the active project has attic crawl access): insulated ceilings need IC airtight fixtures; working from above makes new-construction housings possible.
+- **Above a top-floor unit** (when the governing project record shows attic access): insulated ceilings need IC airtight fixtures; working from above makes new-construction housings possible.
 - **Between floors:** before cutting, identify any required fire-rated floor/ceiling assembly and verify the selected luminaire/protection arrangement against its tested assembly and approval conditions. Canless, shallow, IC or airtight labels alone do not prove fire resistance. Also check framing, pipes, plaster depth and driver access. Unresolved assembly compatibility blocks the opening; see [recovery gates](../renovation-governing-docs/references/recovery-release-gates.md).
 - **Surface options often look better in period rooms:** a centered decorative fixture, flush or semi-flush period pieces, picture lights, sconces. Budget tier may skip recessed entirely.
 - Small apertures (2"–4") read refined; large 6" cans read builder.
@@ -119,7 +119,7 @@ From the 2025 residential mandatory-measures handout read for this skill; confir
 Send plan, schedule and spec sheets with the electrical bid package (trade-electrical); ask the electrician to flag any fixture that fails JA8 or control rules before ordering.
 
 ## 10. Budget vs luxury
-| Element | Budget | Luxury (the active project) |
+| Element | Budget | Luxury |
 |---|---|---|
 | Ceiling | One decorative fixture per room, 4" JA8 wafer downlights where needed | Period decorative fixtures on medallions plus 2"–3" aperture downlights or none |
 | Walls | Sconces at vanity and bed | Sconce pairs on panel centers, picture lights, lit niches |
@@ -151,6 +151,6 @@ Beads and the hub: lighting plan revision, schedule with status, spec sheets, jo
 
 ## To verify
 - Multifamily dwelling-unit rules under §160.5(a) match the §150.0(k) summary above (dimmers, sensors, recessed, blank boxes) — sf-code-check.
-- Common-area (§160.5(b)) and exterior control rules for the active project building and multi-unit property.
+- Common-area (§160.5(b)) and exterior control rules for the building in the governing project record.
 - Whether SF inspectors accept rewired antique fixtures without a UL listing.
 - Exterior lantern size rule is a designer rule of thumb, not a requirement.

@@ -97,7 +97,7 @@ Under supervision, with RRP rules applied wherever paint is disturbed:
 
 Every task sheet (bilingual English/Spanish for the crew, with English governing) states:
 1. **Location**: room, wall named by its landmark, read left to right (same rule as cabinet-schedule).
-2. **Governing drawing and version** (per renovation-governing-docs), plus a photo.
+2. **Governing drawing and version** (per renovation-governing-docs). A photo of the location is requested where it helps.
 3. **Standards**:
    - Casing reveal (for example 3/16 in).
    - Base height and profile (give the stock name or the sample piece).
@@ -108,13 +108,13 @@ Every task sheet (bilingual English/Spanish for the crew, with English governing
    - Heights measured from the finished floor, unless a line says subfloor.
 4. **Cut list**: piece, profile, length, quantity, joint at each end (miter, cope, butt, scarf), and paint- or stain-grade material.
 5. **Finish level**: "paint-ready" means holes filled, sanded and caulked; "stain-grade" means no caulk, no filler visible, and matched grain.
-6. **Done means**: the checklist items below, with photos.
+6. **Done means**: the checklist items below are met, measured and recorded, with any required inspection passed. Photos are requested where they help; a missing photo does not withhold a recorded completion or reopen a human check-off.
 7. **Unknowns**: marked "to measure" with an owner, never guessed.
 
-## 6. Quality checks by stage (photo each one, tape or level in frame)
+## 6. Quality checks by stage (measure each one; a photo with the tape or level in frame is requested)
 
-1. **Before demo**: painted components photographed and lead status recorded; salvage pieces labelled.
-2. **Rough and blocking (before close-in)**: each blocking band height on camera; walls plumb and flat where cabinets or tile go; door rough openings square (equal diagonals).
+1. **Before demo**: painted components identified and their lead status recorded (test result, or handled as lead-containing under RRP); salvage pieces labelled. Photos of the painted components are requested.
+2. **Rough and blocking (before close-in)**: each blocking band height measured and recorded (a photo with the tape in frame is requested); walls plumb and flat where cabinets or tile go; door rough openings square (equal diagonals).
 3. **Doors hung**: even gaps at the sides and head; the door stays put half open; latch and strike work; bottom clearance measured.
 4. **Trim**:
    - Reveal the same at three points per side.
