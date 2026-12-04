@@ -6,7 +6,7 @@ version: "2026-12-04-r2-public"
 allowed-tools: drive docs_agent
 ---
 # Renovation - Governing Documents and Datum Hygiene
-Version: 2026-11-14-r1
+Version: 2026-12-04-r2-public
 
 ## Overview (What This Skill Is For)
 
