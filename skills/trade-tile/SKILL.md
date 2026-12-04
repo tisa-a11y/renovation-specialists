@@ -1,7 +1,7 @@
 ---
 name: "trade-tile"
 description: "Use when scoping, bidding, sequencing, troubleshooting or checking tile work for San Francisco residential renovations — showers, rimless drop-in tub surrounds, custom porcelain slab niches, bathroom/kitchen floors, backsplashes, out-of-plumb substrates, cold-weather waterproofing/grout cures and flood tests. Not for primary code rulings (sf-code-check) or plumbing rough-in (trade-plumbing)."
-version: "2026-11-29-r2"
+version: "2026-12-04-r1"
 ---
 
 ## Modular Project-Overlay Operating Boundary
@@ -41,8 +41,8 @@ Covers bathroom/kitchen floors, shower & tub-surround walls, custom slab niches,
    - When metal/Schluter profiles are prohibited (locked across the active project), verify matching **surface bullnose** (`S4269`) AND **`90°` corner pieces** (`SN4269`) up front (many lines lack short-end bullnose!).
    - For custom `24"×48"` porcelain niche liners: set **1-pc back -> `1/8"`–`3/16"` forward-pitched sill -> T-braced head -> side jambs**, drill `1/4"` diamond relief holes at inside L-corners before saw plunges, and dress every exposed cut edge sequentially with **`#60 -> #120 -> #200` wet diamond hand pads** so zero raw bisque shows.
 5. **Cold/Damp SF Microclimate Cure Delays (`50–62°F` Unheated Flats):**
-   - Manufacturer cure charts assume `70°F / 50% RH`. In unheated SF rooms (`52–60°F`, rainy `75–90%` RH), liquid membranes (`2` perpendicular pinhole-free coats dried to uniform dark color; `>= 20–30 mils` dry) and polymer-modified thinsets take **`2×–4×` longer (`24–48h`)** to cure.
-   - Damp-sponge dry cement board before troweling so it does not flash-suck moisture ("skin over") from thinset. Mix rapid FA grouts (`Mapei Ultracolor Plus FA`) in small measured half-batches (excess wash water causes blotchy efflorescence/pigment washout), wait `24h` before Ram Board protection, and wait **`24–48h` dry** before `100%` silicone (`silicone peels off damp joints`).
+   - Manufacturer cure charts assume `70°F / 50% RH`. In unheated SF rooms (`52–60°F`, rainy `75–90%` RH), liquid membranes (`2` perpendicular pinhole-free coats dried to uniform dark color; `>= 20–30 mils` dry) and polymer-modified thinsets take **longer** to cure: take each time from the selected product's data sheet at the measured site temperature and humidity (no fixed multiplier or clock).
+   - Damp-sponge dry cement board before troweling so it does not flash-suck moisture ("skin over") from thinset. Mix rapid FA grouts (`Mapei Ultracolor Plus FA`) in small measured half-batches (excess wash water causes blotchy efflorescence/pigment washout), wait the grout's data-sheet cure time before Ram Board protection, and its data-sheet **dry** time before `100%` silicone (`silicone peels off damp joints`).
 6. **Protecting Installed Stone, Tubs & Laid-Ungrouted Floors:**
    - Never walk or set ladders on laid-ungrouted floor tile: crevice-vacuum open joints, tap-test for hollow corners, grout, cure, and cover wall-to-wall with taped breathable **Ram Board** first.
    - Mask natural marble/stone decks with `2`-layer impact protection and **ban all acidic/vinegar/sulfamic cleaners** near marble.
@@ -52,7 +52,7 @@ Covers bathroom/kitchen floors, shower & tub-surround walls, custom slab niches,
 1. **Open-Wall & Flatness Photo:** Blocking, window casing, straightedge gap, and valve/box depth with scrap tile in frame.
 2. **Waterproofing Cure & Flood-Test Photo:** Uniform cured membrane thickness across all seams, screws, corners, niches, and deck tie-ins + logged flood-test water levels/duration where applicable.
 3. **Dry Story-Pole + `>= 95%` Wet Coverage Pull Photo:** Story pole clearing all slivers + `1` freshly pulled wet tile showing **`>= 95%` collapsed-ridge mortar contact** (`>= 80%` dry areas; `33%` max offset + leveling clips on `12×24`).
-4. **Clean Movement Joints & Final Sealant Photo:** Scraped-clean `1/8"` inside corners/perimeters (zero cement grout in plane changes per `TCNA EJ171`), uniform haze-free grout (shuffled across `3–4` boxes; `1` labeled spare box saved), and smooth `100%` silicone after `24–48h` dry cure.
+4. **Clean Movement Joints & Final Sealant Photo:** Scraped-clean `1/8"` inside corners/perimeters (zero cement grout in plane changes per `TCNA EJ171`), uniform haze-free grout (shuffled across `3–4` boxes; `1` labeled spare box saved), and smooth `100%` silicone after the grout's data-sheet dry time.
 
 ## 5. Complete Bid Audit Red Flags (When Hiring Out)
 Reject or clarify any quote that says *"waterproof board, no membrane needed"* without a named system, omits a flood test, puts cement grout in inside corners, mixes incompatible membrane/mortar brands voiding warranty, omits a pre-set layout/story-pole check, or quotes per-sq-ft *"prep extra"* without unit prices.

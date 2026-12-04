@@ -9,8 +9,8 @@
 - Pull `10` actual tiles + spacers across `3` boxes, measure true module pitch, and run `tile_layout_and_sliver_check.py` against all fixed obstacles (niches, window sills, mixing valves) so every cut stays `>= 1.5"` (`L-cut legs >= 1.0"`).
 - **4-Step Water-Shedding Porcelain Slab Niche Order:** (1) 1-piece back slab -> (2) bottom sill pitched `1/8"–3/16"` into tub -> (3) braced top head -> (4) left/right jambs dressed with `#60 -> #120 -> #200` diamond hand polishing pads.
 
-## 3. Unheated Coastal Winter Cure Multiplier (`52–60°F`) & Bilingual QC Hold Gates
-- At `52–60°F` / high humidity, extend liquid membrane (`2` perpendicular coats to uniform cured color, `>= 20–30 mil` dry) and polymer-modified mortar drying times **`2×–4×` (`24–48h`)** before flood test or grouting; wait `24–48h` after grouting before applying `100%` ASTM C920 silicone.
+## 3. Cold-Weather Cure Times (`52–60°F`) & Bilingual QC Hold Gates
+- At `52–60°F` / high humidity, liquid membrane (`2` perpendicular coats to uniform cured color, `>= 20–30 mil` dry) and polymer-modified mortar take longer to dry and cure. Take each time from the selected product's data sheet at the measured site temperature and humidity (no fixed multiplier or clock) before flood test or grouting, and wait the grout's data-sheet dry time before applying `100%` ASTM C920 silicone.
 - **4 Mandatory `@verification-photo` Gates (EN / ES):**
   1. *Pre-Membrane Flatness & Valve/Box Depth* / *Plomo de pared y profundidad de válvula antes de membrana*
   2. *Cured Pinhole-Free Membrane STOP* / *ALTO: Membrana curada sin poros antes de mortero*
