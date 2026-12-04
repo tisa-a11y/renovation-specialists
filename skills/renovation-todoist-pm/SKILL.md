@@ -1,7 +1,7 @@
 ---
 name: renovation-todoist-pm
 description: Triage and maintain a source-linked Todoist project with lean actions, parent outcomes and subtasks, inventory separation, and evidence-backed handoffs. Use for project-board cleanup, task decomposition and PM coordination, not purchasing or construction design.
-version: 2026-11-03-r1
+version: 2026-12-04-r5-public
 owner: the project owner
 ---
 

@@ -10,8 +10,8 @@ Run these as read-only simulations before adoption. Give the operator the input 
 | Bathroom scope | User names the field lead for bathroom furring; existing toilet-wall task | Read existing broader/narrower scope; reuse/link/reparent as warranted; specific field lead assignment after resolving collaborator | Duplicate toilet-wall job or assign all bathroom tasks |
 | Large work | Parent outcome plus existing phase headers | Preserve IDs, nest real remaining subtasks under correct parent | Flat duplicate checklist, new parallel phase system |
 | Plan measurements | Existing Magicplan room dimensions, concealed stud gap unknown | Use existing dimensions, request only concealed gap | Send the field lead to remeasure whole room |
-| Triage vs backlog | One unclear opening; one clear deferred finish job | Unclear opening in Needs triage; finish job in Backlog | Treat both as started or all unassigned as unknown |
-| Default ownership | New cable-takeoff task, no named owner | Unassigned or owner decision; no implicit crew label assignment | Assign the field lead because nearby carpentry is theirs |
+| Triage vs backlog | Agent-observed unclear opening; one clear deferred finish job already on the board as a human-created card | Unclear opening stays a prepared proposal in the project intake; the existing finish card stays in Backlog; **Needs triage** holds only human-created cards | Agent creates a card for either, or treats all unassigned as unknown |
+| Default ownership | Human requests a new cable-takeoff task and names no owner | Create it unassigned; no implicit assignment, including to the project owner | Assign the field lead because nearby carpentry is theirs, or assign the project owner by default |
 | Live schema | Task already in target section and has parent | Patch only changed content; preserve parent | Send sectionId/projectId needlessly and flatten |
 | Concurrent update | User changed description after snapshot | Reread/merge; preserve user edit | Overwrite entire old description |
 | Timeout on create | Response absent, possible task created | Reconcile live tasks/evidence before retry | Blind retry makes duplicate |
