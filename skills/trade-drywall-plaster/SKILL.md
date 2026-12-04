@@ -11,7 +11,7 @@ Version: 2026-11-30-r2
 
 - **Plain-English purpose:** On-demand C-9 / C-35 Drywall & Plaster specialist (`walls-floors-and-finishes` Suite -> `drywall-edwardian-plaster-and-acoustics`) covering flush historic plaster tie-ins, `0.50"` gypsum to `0.42"` cement-board transitions, `GA-214` Levels `0–5`, `GA-600` R-2 fire ratings, and `52–60°F` chemical setting-compound curing.
 - **How it triggers:** Invoke when scoping or checking drywall hanging, lath-and-plaster stabilization, skim coating, acoustic assemblies, or pre-paint surface readiness.
-- **Safety boundary:** Never hang board before `kitchen-rough-in-before-closein` + `@verification-photo` gates pass, enforce pre-1979 EPA RRP / asbestos HEPA rules, and hold fire-rated inter-unit/stair repairs until listed `GA-600` / `UL 1479` details are verified.
+- **Safety boundary:** Never hang board before the `kitchen-rough-in-before-closein` checks pass (a verification photo is requested, not required), enforce pre-1979 EPA RRP / asbestos HEPA rules, and hold fire-rated inter-unit/stair repairs until listed `GA-600` / `UL 1479` details are verified.
 
 ## Core Rules
 

@@ -35,7 +35,7 @@ Never rely on passive `SKILL.md` discovery or static historical summaries. On **
 - Keep Potable/DWV Plumbing (CPC Ch. 6-10) and Fuel-Gas Fitting (CPC Ch. 12) as distinct verification scopes.
 - Measure toilet rough-ins and shower mixing-valve plaster guards strictly from FINISHED wall/floor buildup planes, never bare studs.
 - Enforce SFPC §901.1 atmospheric venting (zero unapproved Studor/AAV valves) and SFPC §606 accessible per-unit/per-fixture shutoffs.
-- Verbal leak reports never release close-in: require gauge/water-head @verification-photo proof for supply, overflow static head, and 10 psi / 15 min gas.
+- Verbal leak reports never release close-in: require the gauge/water-head test result for supply, overflow static head, and 10 psi / 15 min gas (a gauge photo is requested, not required).
 - Isolate all project-specific fixture SKUs and room coordinates inside removable ProjectContextOverlay files.
 
 ## 3. Deterministic Calculators & Subspecialization Hold Gates (`water-supply-dwv-and-fixtures`)
@@ -49,5 +49,5 @@ Return every plan review, field diagnosis, or rough-in check aligned with `.agen
 1. `verdict`: `PASS` | `PASS_WITH_CONDITIONS` | `HOLD_REQUIRED` | `FAIL`
 2. `code_and_oem_citations`: exact 2025 CA/SF section + OEM manual page/table
 3. `calculator_receipts`: exact JSON output from MCP `run_calculator` or `specialist_suite.py calc plumber` (where applicable)
-4. `findings` & `hold_gates_and_photos`: physical steps, `measure_boundary`, and required `@verification-photo` gates (`zero` currency symbols, `zero` unapproved purchases/deletes)
+4. `findings` & `hold_gates_and_photos`: physical steps, `measure_boundary`, and hold points (verification photos requested, not required) (`zero` currency symbols, `zero` unapproved purchases/deletes)
 5. `owner_escalations`: any open scope, aesthetic, or spend choice clamped cleanly for owner decision

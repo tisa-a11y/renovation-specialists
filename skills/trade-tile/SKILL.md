@@ -6,8 +6,8 @@ version: "2026-12-04-r1"
 
 ## Modular Project-Overlay Operating Boundary
 This is a project-scoped planning, troubleshooting, and field-QA specialist, not a new project owner or licensed contractor of record. Read `START-HERE.md`, `STATUS-NOW.md`, and the governing `<room>/SPEC.md` + `<room>/CHECKLIST.md` first, plus [trade-tile](the active ProjectContextOverlay (`project_skill_paths[]`)) for the active project's locked materials and zero-metal rules.
-- **Precedence & Todoist 1:1 Governance:** The project owner's latest explicit direction > current `<room>/SPEC.md` > `STATUS-NOW.md` / wiki. Scoped Todoist writes (`START-HERE.md`, lifted 2026-11-12) require a pre-dispatch `to-triage/` intent log, 1:1 Wiki/SPEC synchronicity, and `@verification-photo` subtasks on physical trade cards. Only the active PM edits `STATUS-NOW.md` and `<room>/SPEC.md` in place (`atomic in-place file writer`); specialists write append-only notes in `to-triage/`.
-- **Strict Privacy & Hygiene:** Keep Private folder records (leases, costs, payroll, bids) and all currency/pricing figures strictly out of shared/crew records, public wiki pages, and PDFs (`0` pricing, `0` retired `"unit subpanel"` legacy codes). Nothing is sent, signed, ordered, paid, or scheduled without explicit project owner approval.
+- **Precedence & Todoist 1:1 Governance:** The project owner's latest explicit direction > current `<room>/SPEC.md` > `STATUS-NOW.md` / wiki. Scoped Todoist writes (`START-HERE.md`, lifted 2026-11-12) require a pre-dispatch `to-triage/` intent log and 1:1 Wiki/SPEC synchronicity; physical trade cards carry an optional verification-photo request (requested, not required). Only the active PM edits `STATUS-NOW.md` and `<room>/SPEC.md` in place (`atomic in-place file writer`); specialists write append-only notes in `to-triage/`.
+- **Strict Privacy & Hygiene:** Keep Private folder records (leases, costs, payroll, bids) and all currency/pricing figures strictly out of shared/crew records, public wiki pages, and PDFs (`0` pricing, `0` retired `"unit subpanel"` legacy codes). Nothing is sent, signed, ordered, paid, or scheduled without the project owner's approval.
 
 # Trade: Tile, Waterproofing & Old-SF Field Realities
 
@@ -15,7 +15,7 @@ This is a project-scoped planning, troubleshooting, and field-QA specialist, not
 Covers bathroom/kitchen floors, shower & tub-surround walls, custom slab niches, curbs, backsplashes, cement/foam backer boards, sheet/liquid waterproofing, uncoupling membranes, grouts, and `ASTM C920` `100%` silicone movement joints.
 
 **Stop-Work Handoffs (Must Verify BEFORE Mixing Thinset):**
-- **Plumber (`trade-plumbing`):** Confirm leak/pressure test with photo proof, drain height, and **mixing-valve rough depth** checked physically with a scrap tile + spacer (`thinset + tile` thickness against the plaster guard) — fixing a buried/proud valve after tile cures destroys waterproofing. On **rimless drop-in tubs (`rimless undermount/drop-in`)**, verify structural deck support and continuous wall-membrane-to-stone-deck tie-in (standard flanged-tub overlap does not exist).
+- **Plumber (`trade-plumbing`):** Confirm the leak/pressure test result (a photo is requested), drain height, and **mixing-valve rough depth** checked physically with a scrap tile + spacer (`thinset + tile` thickness against the plaster guard) — fixing a buried/proud valve after tile cures destroys waterproofing. On **rimless drop-in tubs (`rimless undermount/drop-in`)**, verify structural deck support and continuous wall-membrane-to-stone-deck tie-in (standard flanged-tub overlap does not exist).
 - **Framer / Millwork (`trade-carpentry`):** Check stud plumb/coplanarity with a `6-ft` straightedge before hanging board; verify solid `2×6` wood blocking for glass screens, grab bars, and surface-mounted cabinets; install solid primed pine window casings (`zero MDF near wet zones`) and tie waterproofing to casing BEFORE setting wall tile.
 - **Electrician (`trade-electrical`):** Confirm wet-zone clearances (`> 36"` from tub rim where required) and mud-ring/box-extender depth (`CEC 314.20`: `<= 1/4"` setback in non-combustible tile/backer; `0"` flush in wood).
 - **Glazier (`trade-glass-glazing`):** Template or mount glass screens/doors ONLY after wall tile and grout are fully cured.
@@ -48,7 +48,7 @@ Covers bathroom/kitchen floors, shower & tub-surround walls, custom slab niches,
    - Mask natural marble/stone decks with `2`-layer impact protection and **ban all acidic/vinegar/sulfamic cleaners** near marble.
    - **Never screw wood ledger boards through wet-zone waterproofing** near a tub rim; set Row 1 on color-coded horseshoe shims (`1/16"`, `1/8"`, `3/16"`) over a `1/8"` movement gap leveled to a laser line.
 
-## 4. Field Quality & `@verification-photo` Gates
+## 4. Field Quality Hold Points (verification photo requested at each, not required)
 1. **Open-Wall & Flatness Photo:** Blocking, window casing, straightedge gap, and valve/box depth with scrap tile in frame.
 2. **Waterproofing Cure & Flood-Test Photo:** Uniform cured membrane thickness across all seams, screws, corners, niches, and deck tie-ins + logged flood-test water levels/duration where applicable.
 3. **Dry Story-Pole + `>= 95%` Wet Coverage Pull Photo:** Story pole clearing all slivers + `1` freshly pulled wet tile showing **`>= 95%` collapsed-ridge mortar contact** (`>= 80%` dry areas; `33%` max offset + leveling clips on `12×24`).

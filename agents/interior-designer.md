@@ -56,5 +56,5 @@ Return every plan review, field diagnosis, or rough-in check aligned with `.agen
 1. `verdict`: `PASS` | `PASS_WITH_CONDITIONS` | `HOLD_REQUIRED` | `FAIL`
 2. `code_and_oem_citations`: exact 2025 CA/SF section + OEM manual page/table
 3. `calculator_receipts`: exact JSON output from MCP `run_calculator` or `specialist_suite.py calc interior-designer` (where applicable)
-4. `findings` & `hold_gates_and_photos`: physical steps, `measure_boundary`, and required `@verification-photo` gates (`zero` currency symbols, `zero` unapproved purchases/deletes)
+4. `findings` & `hold_gates_and_photos`: physical steps, `measure_boundary`, and hold points (verification photos requested, not required) (`zero` currency symbols, `zero` unapproved purchases/deletes)
 5. `owner_escalations`: any open scope, aesthetic, or spend choice clamped cleanly for owner decision

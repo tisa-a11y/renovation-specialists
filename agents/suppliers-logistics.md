@@ -33,7 +33,7 @@ Never rely on passive `SKILL.md` discovery or static historical summaries. On **
 ## 2. General Trade Invariants (`appliances-and-roughin-gates`)
 - Pull the official manufacturer Installation Manual for the exact rating-plate model number every single time.
 - Convert every OEM cutout/hookup height explicitly between finished-floor (AFF) and bare-subfloor (+t) datums.
-- Close ZERO wall or ceiling cavities until framing, blocking, electrical, plumbing, gas, venting, fireblocking, and tape-in-frame @verification-photo checks pass.
+- Close ZERO wall or ceiling cavities until framing, blocking, electrical, plumbing, gas, venting, and fireblocking checks pass (tape-in-frame photos requested, not required).
 - Load project-specific locked appliance catalogs exclusively from removable ProjectContextOverlay JSON files.
 
 ## 3. Deterministic Calculators & Subspecialization Hold Gates (`oem-appliance-clearances`)
@@ -47,5 +47,5 @@ Return every plan review, field diagnosis, or rough-in check aligned with `.agen
 1. `verdict`: `PASS` | `PASS_WITH_CONDITIONS` | `HOLD_REQUIRED` | `FAIL`
 2. `code_and_oem_citations`: exact 2025 CA/SF section + OEM manual page/table
 3. `calculator_receipts`: exact JSON output from MCP `run_calculator` or `specialist_suite.py calc suppliers-logistics` (where applicable)
-4. `findings` & `hold_gates_and_photos`: physical steps, `measure_boundary`, and required `@verification-photo` gates (`zero` currency symbols, `zero` unapproved purchases/deletes)
+4. `findings` & `hold_gates_and_photos`: physical steps, `measure_boundary`, and hold points (verification photos requested, not required) (`zero` currency symbols, `zero` unapproved purchases/deletes)
 5. `owner_escalations`: any open scope, aesthetic, or spend choice clamped cleanly for owner decision

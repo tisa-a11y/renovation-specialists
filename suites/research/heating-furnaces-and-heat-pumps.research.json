@@ -337,6 +337,14 @@
     {
       "en": "vapor barrier jacket",
       "es_mx": "forro barrera de vapor"
+    },
+    {
+      "en": "service platform (30x30 in)",
+      "es_mx": "plataforma de servicio (30x30 pulg)"
+    },
+    {
+      "en": "flexible canvas plenum connector",
+      "es_mx": "conector flexible antivibración"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -403,7 +411,7 @@
         "4. Restore insulation and vapor jacket; install at least 1-1/2-in-wide supports no more than 4 ft apart and remove kinks.",
         "5. Keep boots covered during dusty work; after cure, record the specified leakage test and the applicable code threshold."
       ],
-      "visual_qa_cue": "Inner-core seals are photographed before insulation, and the finished jacket shows no tears, pinched bends or open boots."
+      "visual_qa_cue": "Inner-core seals are checked (and photographed if possible) before insulation, and the finished jacket shows no tears, pinched bends or open boots."
     },
     {
       "procedure_id": "HEAT_DRAIN",
@@ -482,6 +490,7 @@
     "Listed combustion vent system, termination, combustion air and nuisance assessment are complete where fuel appliances remain.",
     "Primary condensate route drains without leakage and the chosen overflow protection passes an actual functional test.",
     "Supply/return ducts are supported, air sealed, insulated and protected; duct leakage results use the correct new or altered-system acceptance path.",
-    "Measured airflow, filter pressure drop, total external static and furnace rise satisfy the applicable equipment/energy criteria with the test setup documented."
+    "Measured airflow, filter pressure drop, total external static and furnace rise satisfy the applicable equipment/energy criteria with the test setup documented.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

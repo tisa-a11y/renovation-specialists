@@ -348,6 +348,18 @@
     {
       "en": "finished floor high point",
       "es_mx": "punto más alto del piso terminado"
+    },
+    {
+      "en": "offset floor pivot hinge",
+      "es_mx": "bisagra de pivote desplazado al piso"
+    },
+    {
+      "en": "rear lock bevel",
+      "es_mx": "bisel trasero del cierre"
+    },
+    {
+      "en": "net free ventilation area (louvers)",
+      "es_mx": "área libre neta de ventilación (rejillas)"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -506,6 +518,7 @@
     "Air-opening worksheet distinguishes gross/net area and parallel/serial restrictions; appliance makeup and combustion requirements each have a complete accepted path.",
     "Rated assemblies retain labels and permitted hardware/clearances; no unauthorized cutouts or overlays, and surrounding fireblocking is intact.",
     "Shutoffs, cleanouts and equipment service/removal remain accessible without demolition; safe door removal procedure and support equipment are identified.",
-    "Lead-safe preparation and cleanup records are complete; finish is cured, moving joints remain free and the maintenance handoff includes load labels and seasonal inspection points."
+    "Lead-safe preparation and cleanup records are complete; finish is cured, moving joints remain free and the maintenance handoff includes load labels and seasonal inspection points.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

@@ -9,7 +9,7 @@
   "general_invariants": [
     "Pull the official manufacturer Installation Manual for the exact rating-plate model number every single time.",
     "Convert every OEM cutout/hookup height explicitly between finished-floor (AFF) and bare-subfloor (+t) datums.",
-    "Close ZERO wall or ceiling cavities until framing, blocking, electrical, plumbing, gas, venting, fireblocking, and tape-in-frame @verification-photo checks pass.",
+    "Close ZERO wall or ceiling cavities until framing, blocking, electrical, plumbing, gas, venting, and fireblocking checks pass (tape-in-frame photos requested, not required).",
     "Load project-specific locked appliance catalogs exclusively from removable ProjectContextOverlay JSON files."
   ],
   "cross_trade_interfaces": [
@@ -53,7 +53,7 @@
     },
     {
       "subspec_id": "pre-closein-and-field-verification",
-      "title": "Open-Wall Pre-Drywall Walkthrough, Blocking, Nail Plates & @verification-photo Gate",
+      "title": "Open-Wall Pre-Drywall Walkthrough, Blocking, Nail Plates & Requested Verification Photos",
       "parent_suite_id": "appliances-and-roughin-gates",
       "agent_ids": [
         "inspections-and-testing",
@@ -76,7 +76,7 @@
         }
       ],
       "hold_point_gates": [
-        "Zero drywall or backer sheets hung until 12-point open-wall rough-in checklist + straight-on 1-in tape-in-frame photos are archived.",
+        "Zero drywall or backer sheets hung until the 12-point open-wall rough-in checklist passes (straight-on 1-in tape-in-frame photos requested, not required).",
         "Confirm all city DBI rough electrical, plumbing, mechanical, and framing inspection sign-offs are recorded."
       ],
       "overlay_slot": "pre-closein-and-field-verification"

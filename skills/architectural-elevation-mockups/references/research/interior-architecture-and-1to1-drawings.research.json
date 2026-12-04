@@ -359,6 +359,18 @@
     {
       "en": "do not scale drawing",
       "es_mx": "no sacar medidas midiendo el dibujo"
+    },
+    {
+      "en": "standing inside facing North (Left=West, Right=East)",
+      "es_mx": "de pie adentro mirando al Norte (Izquierda=Oeste, Derecha=Este)"
+    },
+    {
+      "en": "1:1 true scale — verify with tape on site",
+      "es_mx": "escala real 1:1 — verificar con cinta en obra"
+    },
+    {
+      "en": "Standing inside room facing wall — measure from left corner (0 in)",
+      "es_mx": "Parado dentro del cuarto mirando al muro — medir desde esquina izquierda (0 pulg)"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -518,6 +530,7 @@
     "Lighting: accessible drivers, control zones and applicable Part 6 rules coordinated before cabinetry close-in.",
     "Publication: EN/ES geometry agrees; uniform scale and physical bars pass; zero clipped/overlapping callouts.",
     "Close-in: required inspections and hidden-work evidence recorded; calculator PASS cannot replace official release.",
-    "Materials: applicable emissions certificates and actual flooring/adhesive system accompany finish schedule."
+    "Materials: applicable emissions certificates and actual flooring/adhesive system accompany finish schedule.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

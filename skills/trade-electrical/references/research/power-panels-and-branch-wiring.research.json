@@ -361,6 +361,22 @@
     {
       "en": "guard height at least as high as cable",
       "es_mx": "altura del listón igual o mayor al cable"
+    },
+    {
+      "en": "LINE (incoming supply)",
+      "es_mx": "LÍNEA (alimentación)"
+    },
+    {
+      "en": "LOAD (downstream protected)",
+      "es_mx": "CARGA (protegido aguas abajo)"
+    },
+    {
+      "en": "green #10-32 ground screw + pigtail",
+      "es_mx": "tornillo verde de tierra #10-32 + cola de cobre"
+    },
+    {
+      "en": "Dedicated home-run with neutral & ground separated at subpanel",
+      "es_mx": "Circuito directo al subtablero con neutro y tierra separados"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -529,6 +545,7 @@
     "Fireblocks/rated/acoustic details match approvals; junction boxes remain accessible.",
     "Torque records include actual OEM value, units and conductor; no corrosion or water ingress.",
     "Directory matches actual endpoints; loaded-voltage/protection tests and inspection acceptance documented.",
-    "Accessible attic NM-B runs across joist tops within 6 ft (72 in) of scuttle/hatch edges and service zones protected on both sides by 1x2 wooden guard strips standing >= cable height (CEC 334.23 / 320.23(A)), screwed into joists with zero roof-deck fasteners."
+    "Accessible attic NM-B runs across joist tops within 6 ft (72 in) of scuttle/hatch edges and service zones protected on both sides by 1x2 wooden guard strips standing >= cable height (CEC 334.23 / 320.23(A)), screwed into joists with zero roof-deck fasteners.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

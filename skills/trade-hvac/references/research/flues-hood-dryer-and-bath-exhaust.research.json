@@ -338,6 +338,18 @@
     {
       "en": "lightwell",
       "es_mx": "patio de luz"
+    },
+    {
+      "en": "smooth rigid metal duct (no screws inside)",
+      "es_mx": "ducto metálico rígido liso (cero tornillos por dentro)"
+    },
+    {
+      "en": "backdraft damper without bird screen",
+      "es_mx": "compuerta antirretorno sin malla pajarera"
+    },
+    {
+      "en": "Smooth rigid metal duct taped with UL 181B-FX foil tape (no screws)",
+      "es_mx": "Ducto metálico rígido liso sellado con cinta aluminio UL 181B-FX (sin tornillos)"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -483,6 +495,7 @@
     "Hood is securely supported at listed height with smooth metal duct, compliant closure materials and an unobstructed backdraft device.",
     "Bathroom and kitchen performance uses measured installed flow or a fully documented valid prescriptive/capture path; nameplate free-air cfm is insufficient.",
     "Terminations meet the correct environmental-exhaust or combustion-vent clearances; measured property lines and openings replace assumptions.",
-    "Fireblocking, rated penetrations, thermal/vapor protection and acoustic isolation are complete; concealed details have scale photographs."
+    "Fireblocking, rated penetrations, thermal/vapor protection and acoustic isolation are complete; concealed details have scale photographs.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

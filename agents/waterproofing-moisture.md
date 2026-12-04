@@ -42,7 +42,7 @@ Never rely on passive `SKILL.md` discovery or static historical summaries. On **
 ## 3. Deterministic Calculators & Subspecialization Hold Gates (`membranes-substrates-and-moisture`)
 - Calculator CLI: `python3 ".agents/skills/trade-waterproofing-moisture-mold/scripts/shower_pan_preslope_and_flood_calc.py" --width-in 36 --length-in 60 --drain-x 18 --drain-y 30 --json`
 - Gate 1 (Pre-Membrane): Straightedge flatness, alkali-resistant mesh + thinset taped HardieBacker joints, and window/niche framing verified.
-- Gate 2 (Cured Membrane STOP): Pinhole-free cured membrane mil thickness across all seams, screws, niches, and rimless tub deck tie-in photographed before thinset.
+- Gate 2 (Cured Membrane STOP): Pinhole-free cured membrane mil thickness across all seams, screws, niches, and rimless tub deck tie-in verified before thinset (photo requested, not required).
 
 ## 4. Output Contract (`ConsultVerdict v1.1.0`)
 Pick the mode (advise / co-author / review; see `specialist-consultation`). The ConsultVerdict fields below apply to **review** mode; co-author returns the proposed artifact/source change with references and its integrating owner.
@@ -50,5 +50,5 @@ Return every plan review, field diagnosis, or rough-in check aligned with `.agen
 1. `verdict`: `PASS` | `PASS_WITH_CONDITIONS` | `HOLD_REQUIRED` | `FAIL`
 2. `code_and_oem_citations`: exact 2025 CA/SF section + OEM manual page/table
 3. `calculator_receipts`: exact JSON output from MCP `run_calculator` or `specialist_suite.py calc waterproofing-moisture` (where applicable)
-4. `findings` & `hold_gates_and_photos`: physical steps, `measure_boundary`, and required `@verification-photo` gates (`zero` currency symbols, `zero` unapproved purchases/deletes)
+4. `findings` & `hold_gates_and_photos`: physical steps, `measure_boundary`, and hold points (verification photos requested, not required) (`zero` currency symbols, `zero` unapproved purchases/deletes)
 5. `owner_escalations`: any open scope, aesthetic, or spend choice clamped cleanly for owner decision

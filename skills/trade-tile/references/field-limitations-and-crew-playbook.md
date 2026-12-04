@@ -11,7 +11,7 @@
 
 ## 3. Cold-Weather Cure Times (`52–60°F`) & Bilingual QC Hold Gates
 - At `52–60°F` / high humidity, liquid membrane (`2` perpendicular coats to uniform cured color, `>= 20–30 mil` dry) and polymer-modified mortar take longer to dry and cure. Take each time from the selected product's data sheet at the measured site temperature and humidity (no fixed multiplier or clock) before flood test or grouting, and wait the grout's data-sheet dry time before applying `100%` ASTM C920 silicone.
-- **4 Mandatory `@verification-photo` Gates (EN / ES):**
+- **4 hold-point checks (EN / ES), each with a requested verification photo (not required):**
   1. *Pre-Membrane Flatness & Valve/Box Depth* / *Plomo de pared y profundidad de válvula antes de membrana*
   2. *Cured Pinhole-Free Membrane STOP* / *ALTO: Membrana curada sin poros antes de mortero*
   3. *Story-Pole & `>=95%` Pulled Wet-Tile Back* / *Escantillón y reverso de azulejo con `>=95%` cobertura*

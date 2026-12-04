@@ -15,4 +15,4 @@
 4. **High-Efficiency Stacked Washer Standpipes (`CPC §804.1` + OEM Pump Head):**
    - Require `2"` minimum standpipe & P-trap (`CPC Table 702.1`), receptor `18"–42"` above trap weir (`CPC §804.1`), standpipe top within OEM pump window (`29"–96"` AFF), and hose insertion **`<= 6"–8"` max** to prevent self-siphoning.
 5. **Rimless Drop-In Acrylic Tub Bedding (`Zero Expanding Foam`):**
-   - Bed acrylic/fiberglass drop-in tubs in a continuous `1"–2"` mounded mortar or construction-plaster bed over poly sheeting (`24–48h` cure). **Never** use expanding polyurethane foam under a tub floor. Perform both rough supply gauge testing and static overflow-rim head testing (`15–30 min`) with dated `@verification-photo`s.
+   - Bed acrylic/fiberglass drop-in tubs in a continuous `1"–2"` mounded mortar or construction-plaster bed over poly sheeting (`24–48h` cure). **Never** use expanding polyurethane foam under a tub floor. Perform both rough supply gauge testing and static overflow-rim head testing (`15–30 min`) and record the dated results (a photo is requested, not required).

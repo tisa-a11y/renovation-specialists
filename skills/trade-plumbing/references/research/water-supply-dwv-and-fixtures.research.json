@@ -394,6 +394,10 @@
     {
       "en": "nail plate",
       "es_mx": "placa protectora contra clavos"
+    },
+    {
+      "en": "atmospheric vent",
+      "es_mx": "ventilación atmosférica"
     }
   ],
   "generalist_tool_and_consumable_kit": {
@@ -548,6 +552,7 @@
     "Hangers support loads independently; old stack load transfer, coupling OD/listing and torque documented.",
     "Independent dwelling shutoff, backflow protection and thermal expansion controls demonstrated.",
     "Energy insulation schedule satisfied; condensation/leak damage resolved before cover.",
-    "Repeated/simultaneous fixture cycles pass without leaks/gurgling/overflow; DBI acceptance separate from craft QA."
+    "Repeated/simultaneous fixture cycles pass without leaks/gurgling/overflow; DBI acceptance separate from craft QA.",
+    "Verification photos are requested evidence, not a pass condition: photograph the work when you can, but a missing photo never blocks a completion, closeout or close-in on its own. The inspections, tests and official/OEM requirements in this pack still govern."
   ]
 }

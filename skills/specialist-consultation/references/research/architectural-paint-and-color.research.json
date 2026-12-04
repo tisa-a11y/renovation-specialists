@@ -332,6 +332,30 @@
     {
       "en": "skim coat",
       "es_mx": "capa fina de afinado"
+    },
+    {
+      "en": "stain-blocking primer",
+      "es_mx": "primario bloqueador de manchas"
+    },
+    {
+      "en": "paintable acrylic caulk",
+      "es_mx": "sellador acrílico pintable"
+    },
+    {
+      "en": "flat ceiling",
+      "es_mx": "techo mate"
+    },
+    {
+      "en": "matte wall",
+      "es_mx": "pared mate lavable"
+    },
+    {
+      "en": "satin trim enamel",
+      "es_mx": "esmalte satinado"
+    },
+    {
+      "en": "Paintable elastomeric acrylic caulk (never pure silicone under paint)",
+      "es_mx": "Sellador acrílico pintable (nunca silicón puro bajo pintura)"
     }
   ],
   "generalist_tool_and_consumable_kit": {
