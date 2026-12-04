@@ -276,7 +276,8 @@ INTENDED_PAYMENT_BODY_RE = re.compile(
     r"\b(?:intend(?:ed)?|will\s+send|will\s+pay|to\s+be\s+paid|pending\s+check|not\s+yet\s+sent|tomorrow)\b",
     re.IGNORECASE,
 )
-FIVE_EIGHTHS_DRYWALL_RE = re.compile(r"5\s*/\s*8.*drywall|drywall.*5\s*/\s*8", re.IGNORECASE)
+_THICKNESS_ONLY_NOT_ASSESSED = ("material_identity", "other_material_requirements",
+                                "assembly_suitability", "policy_source_verification")
 
 FORBIDDEN_PUBLIC_KEYS = frozenset({
     "unit_price", "price", "cost", "line_total", "total_cost", "tax_and_delivery",
@@ -670,15 +671,16 @@ def compute_2d_surface_takeoff(
     unit_name: str = "unit",
     material_spec: str = "",
 ) -> Dict[str, Any]:
-    """Deterministic 2D tile/slab/drywall area & box/sheet rounding (enforces 1/2-in drywall guard)."""
+    """Deterministic 2D tile/slab/drywall area & box/sheet rounding.
+
+    Pure quantity arithmetic: any otherwise valid material input is computed, and no project material rule is
+    inferred from its label. A selected-material thickness is compared by the caller (`assess_material_policy`) with
+    explicit project/assembly scope and source/revision.
+    """
     waste = _finite_float(waste_pct, "waste_pct")
     coverage = _finite_float(unit_coverage_sqft, "unit_coverage_sqft")
     if waste < 0 or coverage <= 0:
         raise ValueError("waste_pct must be >= 0 and unit_coverage_sqft must be > 0")
-    if material_spec and FIVE_EIGHTHS_DRYWALL_RE.search(material_spec):
-        raise ValueError(
-            f"the project locked rule violation: 1/2-in drywall ONLY (rejected {material_spec!r})"
-        )
 
     def _area_sqft(row: Mapping[str, Any]) -> float:
         if "area_sqft" in row and row["area_sqft"] is not None:
@@ -710,6 +712,73 @@ def compute_2d_surface_takeoff(
         "unit_name": unit_name,
         "units_needed": units_needed,
     }
+
+
+def _explicit_thickness_in(value: Any) -> Optional[float]:
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return None
+    value = float(value)
+    return value if math.isfinite(value) and value > 0 else None
+
+
+def assess_material_policy(
+    material_spec: str,
+    *,
+    scope: Optional[Mapping[str, Any]] = None,
+    policy: Optional[Mapping[str, Any]] = None,
+    material_thickness_in: Any = None,
+) -> Dict[str, Any]:
+    """Caller-boundary THICKNESS-ONLY check of a takeoff material against a selected-material policy.
+
+    Applies only when the caller states the takeoff `scope` (project + assembly) and the policy names the same
+    project + assembly with `selected_material`, `source` and `revision`; anything missing or out of scope is
+    `unassessed` (never a PASS and never a blanket rule). Only the explicit positive finite numbers
+    `material_thickness_in` and policy `selected_thickness_in` are compared; material labels are kept verbatim as
+    metadata and no thickness is ever derived from them. A missing or invalid number is `unassessed`. The result is
+    `thickness_match` / `thickness_mismatch` only: material identity, other requirements, assembly suitability and
+    the caller-supplied source/revision are NOT assessed (`not_assessed`), and no result approves a material,
+    assembly or construction step.
+    """
+    out: Dict[str, Any] = {"state": "unassessed", "assessment_scope": "thickness_only",
+                           "not_assessed": list(_THICKNESS_ONLY_NOT_ASSESSED),
+                           "material_spec": material_spec or "",
+                           "scope": dict(scope) if isinstance(scope, Mapping) else None,
+                           "policy": dict(policy) if isinstance(policy, Mapping) else None}
+    if not isinstance(policy, Mapping):
+        out["reason"] = "no selected material policy supplied by the caller"
+        return out
+    if not isinstance(scope, Mapping) or not str(scope.get("project") or "").strip() or not str(scope.get("assembly") or "").strip():
+        out["reason"] = "takeoff scope (project + assembly) not stated by the caller"
+        return out
+    missing = [k for k in ("project", "assembly", "selected_material", "source", "revision") if not str(policy.get(k) or "").strip()]
+    if missing:
+        out["reason"] = "selected material policy lacks " + ", ".join(missing) + " (needs explicit scope and source/revision)"
+        return out
+    same = all(str(scope[k]).strip().lower() == str(policy[k]).strip().lower() for k in ("project", "assembly"))
+    if not same:
+        out["reason"] = (f"policy for {policy['project']}/{policy['assembly']} is not applicable to "
+                         f"{scope['project']}/{scope['assembly']}")
+        return out
+    out["basis"] = "explicit thickness"
+    sides: Dict[str, float] = {}
+    for side, field, raw in (("material", "material_thickness_in", material_thickness_in),
+                             ("selected", "selected_thickness_in", policy.get("selected_thickness_in"))):
+        value = _explicit_thickness_in(raw)
+        if value is None:
+            out["reason"] = (f"{field} is {'missing' if raw is None else 'not a positive finite number of inches'}; "
+                             "thickness is compared only from explicit numbers, never from a material label")
+            return out
+        sides[side] = value
+    out["thickness_in"] = sides
+    limits = "material identity, other requirements and assembly suitability are not assessed"
+    if abs(sides["material"] - sides["selected"]) < 1e-9:
+        out["state"] = "thickness_match"
+        out["reason"] = f"thickness only: matches the selected {policy['selected_material']!s}; {limits}"
+    else:
+        out["state"] = "thickness_mismatch"
+        out["reason"] = (f"thickness only: {material_spec!s} differs from the selected {policy['selected_material']!s} "
+                         f"({policy['source']}, {policy['revision']}, caller-supplied); {limits}")
+    return out
 
 
 def compute_orthogonal_run_footage(
@@ -2689,7 +2758,16 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             elif args.cmd == "stick-yield":
                 res = compute_1d_stick_yield(**payload)
             elif args.cmd == "surface-takeoff":
-                res = compute_2d_surface_takeoff(**payload)
+                # Caller boundary: quantities are pure arithmetic; a selected-material policy is assessed here
+                # only with explicit scope + source/revision, and a missing policy is reported as unassessed.
+                takeoff = dict(payload)
+                scope = takeoff.pop("scope", None)
+                policy = takeoff.pop("material_policy", None)
+                material_thickness = takeoff.pop("material_thickness_in", None)
+                res = compute_2d_surface_takeoff(**takeoff)
+                res["material_policy"] = assess_material_policy(
+                    str(takeoff.get("material_spec") or ""), scope=scope, policy=policy,
+                    material_thickness_in=material_thickness)
             elif args.cmd == "orthogonal-run":
                 res = compute_orthogonal_run_footage(**payload)
             elif args.cmd == "reconcile-stock":
