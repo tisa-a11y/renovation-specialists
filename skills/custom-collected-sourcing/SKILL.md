@@ -95,17 +95,17 @@ Agents may browse and use the access the project owner has given them to search 
 
 ## 7. Recording each piece
 
-Give each piece a stable ID and one Beads record (or a line in her inventory sheet linked from Beads). Capture:
+Give each piece a stable ID and record it in the project's governing record or inventory; link a Beads task only where the piece is part of tracked work. Capture:
 - ID, short name, category (door, trim, mantel, fixture, sink/tub, lighting, hardware, lumber, glass).
-- Source (store, auction lot, seller, estate), date, price paid, fees, tax, freight, receipt photo.
-- Photos: all sides, close-ups of damage, markings, hardware, a tape in frame.
+- Source (store, auction lot, seller, estate), date, price paid, fees, tax, freight, and the receipt itself, kept where the project keeps financial records (an image of it is optional).
+- Photos requested: all sides, close-ups of damage, markings, hardware, a tape in frame. They support the record; the recorded measurements and descriptions govern.
 - Measurements per section 3; "LOCKED" flag and date once the project owner signs off.
 - Tests and findings: lead test result and method, asbestos, pests, glass type, wiring condition.
 - Work needed and quotes (strip, reglaze, rewire, reglaze enamel, refinish), with who does it.
 - Destination: unit and room, or "unassigned".
 - Stock type: **building stock vs resale stock (Second Leaf Vintage)**. Keep them separate so a piece meant for a unit is not listed for sale, and so costs land in the right books. How to treat cost for tax is to verify with her accountant.
 - Storage location and condition.
-- After install: photo in place, installer, permit or inspection reference if any.
+- After install: installer, permit or inspection reference if any; a photo in place is requested.
 
 ## To verify
 - Heritage Salvage's location after the 2025 relocation report.
