@@ -2,11 +2,11 @@
 name: millwork-paneling-moulding
 description: >-
   [Renovation] Design, calculate, and lay out picture-frame wall panels, wainscot, rails, base, casing, crown, and Edwardian trim. Use when sizing panel grids, removing chair rails, or building cut sheets. Work from field measurements and follow lead-safe rules on old paint.
-version: 2026-11-30-r2
+version: 2026-12-04-r1-public
 allowed-tools: drive google
 ---
 # Master Finish Carpentry, Edwardian Trim & Paneling Specialist Suite
-Version: 2026-11-30-r2
+Version: 2026-12-04-r1-public
 
 ## Overview (What This Skill Is For)
 
@@ -25,6 +25,6 @@ python3 ".agents/skills/millwork-paneling-moulding/scripts/stick_yield_and_bay_s
 ## 2. Core Layout & Craft Rules
 
 1. **Exact Bay Closure & Device Clash Check:** Deduct installed outer casings and tile stops first (`W = (L_net - 2*M_outer - (N-1)*S) / N`), absorb `±1/16"` rounding remainder in the center bay, and verify zero cover-plate clashes before cutting.
-2. **Real Stick Bin-Packing & Coping:** Account for `0.50"` end-squaring trim + `0.125"` saw kerf per cut (`never divide total linear feet by 8 ft`), run eye-level rails dead-laser-level (scribing base shoe to sloping Edwardian floors), cope all inside `90°` corners, and seal cut end-grain before nailing.
+2. **Real Stick Bin-Packing & Coping:** Account for `0.50"` end-squaring trim + `0.125"` saw kerf per cut (`never divide total linear feet by 8 ft`), set eye-level rails to the visual alignment datum the governing room drawing and recorded choice name (a laser is the survey/measurement datum, not automatically the alignment), expose any conflict between that choice and a technical condition instead of silently flattening or changing the layout, cope all inside `90°` corners, and seal cut end-grain before nailing.
 
 See [references/edwardian-trim-coping-and-picture-frame-playbook.md](references/edwardian-trim-coping-and-picture-frame-playbook.md) for the complete finish-carpentry playbook.

@@ -13,7 +13,7 @@ Related skills: general-contractor (budget tracking, contingency use, cash flow)
 ## 1. Inputs before any number
 - **Governing plan.** The latest magicplan plan or field-measured drawing (renovation-governing-docs). If magicplan and tape disagree, the tape governs; record both.
 - **Scope by room** from the hub: what is removed, rebuilt, replaced, refinished, or left.
-- **Tier per component.** Budget or luxury (the active project is luxury). the project owner's locked selections (e.g. locked cabinet, trim, wall, and hardware finish selections from the project schedule) are fixed inputs, not options.
+- **Tier per component.** Budget or luxury, read from the project's governing record (design-tier-overlays). the project owner's locked selections (e.g. locked cabinet, trim, wall, and hardware finish selections from the project schedule) are fixed inputs, not options.
 - **Ceiling heights per room.** Old SF rooms often run 9–10 ft or more. Never assume 8 ft.
 - **Existing conditions** that change quantities: plaster vs drywall, out-of-level floors, number of paint layers (lead presumed), wall thickness.
 

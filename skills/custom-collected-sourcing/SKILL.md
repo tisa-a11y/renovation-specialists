@@ -8,7 +8,7 @@ description: "Use when a renovation item should feel custom rather than builder-
 
 ## 1. Canon first (locked project owner direction)
 
-Core quality standard (do not soften): work must feel **custom, not builder-grade**; source **collected antiques and salvage when possible**; she wants depth in picture-frame paneling, moulding, millwork, Edwardian fixtures, cohesive design and color. She is making custom Murphy doors. Palette so far: locked cabinet color cabinets (the active project), Urbane Bronze, Pale Oak, Chantilly Lace; earlier Iron Ore. the active project is luxury; other units may be budget (tier lives in Beads, see design-tier-overlays).
+Core quality standard (do not soften): work must feel **custom, not builder-grade**; source **collected antiques and salvage when possible**; she wants depth in picture-frame paneling, moulding, millwork, Edwardian fixtures, cohesive design and color. She is making custom Murphy doors. The current project's tier and color selections come from its governing record (design-tier-overlays, design-color-cohesion); palette names that appear in these skills are examples unless that record selects them.
 
 Everything below is a recommendation until the project owner locks it.
 
@@ -65,7 +65,7 @@ Never let a later draft or a stock catalog dimension overwrite a locked piece.
 - Chairish and 1stDibs: curated focal pieces at luxury prices; freight is often the hidden cost.
 - Craigslist and Facebook Marketplace (Bay Area): remodel tear-outs, cast-iron tubs, doors. Inspect in person; pay only after inspection.
 
-Read-only browsing is fine for agents. Agents never sign in, bid, message sellers, or pay: the project owner does.
+Agents may browse and use the access the project owner has given them to search and watch listings. Bidding, buying or paying needs the owner's explicit approval each time (spending money), and so does sending a seller a message (an external message).
 
 ## 5. Inspect before you buy
 
@@ -91,7 +91,7 @@ Read-only browsing is fine for agents. Agents never sign in, bid, message seller
 
 **Budget:** one found piece per room; reuse yards and her auction channels; repaint, rehang and rehardware salvage rather than buy restored; reproduction parts where salvage would need costly fixes; strip lead off site only where it pays; skip pieces that need reglazing plus rewiring plus stripping.
 
-**Luxury (the active project and focal points):** matched sets (doors with original hardware, a run of matching casings); specialist dealers and curated online for focal pieces; full restoration, period-correct reproduction faucets, restored and rewired period lighting, laminated stained glass; elevation drawings with each piece dimensioned; shop finish samples signed off by the project owner.
+**Luxury (luxury-tier projects and focal points):** matched sets (doors with original hardware, a run of matching casings); specialist dealers and curated online for focal pieces; full restoration, period-correct reproduction faucets, restored and rewired period lighting, laminated stained glass; elevation drawings with each piece dimensioned; shop finish samples signed off by the project owner.
 
 ## 7. Recording each piece
 
