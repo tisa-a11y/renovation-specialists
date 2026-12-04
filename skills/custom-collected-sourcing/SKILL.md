@@ -38,7 +38,7 @@ Walk each room with this list. Every tier should clear most of it.
 
 A found piece has fixed dimensions. The room bends to it, not the other way round.
 
-1. **Lock the piece.** Measure it in hand before anything else: overall width, height, depth, plus every dimension that meets the building (door slab thickness, hinge locations and backset; sink bowl, faucet holes and drain location; mantel shelf height and firebox opening; fixture canopy diameter and weight). Photograph with a tape in frame. Record in Beads with "LOCKED" and the project owner's sign-off.
+1. **Lock the piece.** Measure it in hand before anything else: overall width, height, depth, plus every dimension that meets the building (door slab thickness, hinge locations and backset; sink bowl, faucet holes and drain location; mantel shelf height and firebox opening; fixture canopy diameter and weight). A photo with a tape in frame is requested as supporting evidence; the recorded measurements govern. Record the piece as "LOCKED", with the project owner's sign-off, in the project's governing record or inventory.
 2. **Check fit and code before buying more.** Will it pass through the stairs and doors? Does it change clearances, egress, a fire-rated door, safety glazing, or a gas or electrical requirement? Send code questions to sf-code-check.
 3. **Rough-in to the piece.** Plumbing supply and drain to the actual sink or tub; electrical box, blocking and support for the actual fixture weight. Mark it on the builder-drawings and the kitchen-rough-in-before-closein walk.
 4. **Frame to the piece.** Rough opening sized from the actual door or window, not a catalog size. Blocking for heavy mantels, shelves, vanities and Murphy door hardware (trade-framing-structural, trade-carpentry).

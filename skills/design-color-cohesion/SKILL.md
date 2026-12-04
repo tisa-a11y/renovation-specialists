@@ -1,7 +1,7 @@
 ---
 name: design-color-cohesion
 description: >-
-  [Renovation] Coordinate whole-unit paint roles, LRV values, sheen steps, metal finishes, SF light tests, and materials boards across sightlines. Use when selecting or checking palettes and metals. Hold metals to one family per sightline and confirm on sample boards.
+  [Renovation] Coordinate whole-unit paint roles, LRV values, sheen steps, metal finishes, SF light tests, and materials boards across sightlines. Use when selecting or checking palettes and metals. Read selections from the project record; metal and accent limits are recommendations unless the project adopts them.
 version: 2026-12-04-r1-public
 allowed-tools: drive google
 ---
@@ -21,7 +21,7 @@ Version: 2026-12-04-r1-public
 ## Core Cohesion Rules
 
 1. **Assign Explicit Unit-Wide Roles & Respect Fixed Anchors:**
-   - Anchor paint last against fixed floors (warm refinished fir/oak), stone/tile slabs, antique/salvage wood, and locked `locked cabinet color` (`BM HC-188`, LRV `5.64`) cabinetry.
+   - Anchor paint last against fixed floors (warm refinished fir/oak), stone/tile slabs, antique/salvage wood, and any cabinetry color the project record has locked (e.g. a deep green such as `BM HC-188`, LRV `5.64`, where selected).
    - Define six explicit roles per unit: **Walls (field)**, **Trim** (constant across all rooms so wall shifts read intentional; panel moulding matches wall for subtle relief or trim for crisp frames), **Doors** (hidden doors match wall color + sheen identically), **Cabinetry**, **Ceiling**, and, as a recommendation unless the project adopts it, at most **One Accent Room/Element** (one dominant dark per sightline reads calmer than stacking `locked cabinet color`, `Urbane Bronze` LRV `8.12`, and `Iron Ore` LRV `5.55` together; buy each paint in its native BM/SW base rather than store cross-matching when possible).
 
 2. **Enforce Rental-Durable Sheen Steps & Metal Discipline:**
