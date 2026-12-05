@@ -21,6 +21,7 @@ from renovation_accounting import (  # noqa: E402, F401
     FORBIDDEN_PUBLIC_KEYS,
     PUBLIC_STATUS_MAP,
     PublicFirewallViolation,
+    assess_material_policy,
     compute_1d_stick_yield,
     compute_2d_surface_takeoff,
     compute_orthogonal_run_footage,
