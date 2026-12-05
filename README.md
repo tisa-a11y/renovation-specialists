@@ -1,4 +1,4 @@
-# Renovation Specialists (`v2.0.0` — Portable Multi-Surface Trade Suites, Playbooks & Stdlib Calculators)
+# Renovation Specialists (`v2.1.0` — Portable Multi-Surface Trade Suites, Playbooks & Stdlib Calculators)
 
 A **100% project-agnostic, zero-MCP-required** residential renovation specialist suite (`Ring-1` core):
 - **`8` General Trade Suites -> `22` Subspecializations** (`suites/catalog/*.suite.json` + `suites/research/*.research.json`)
@@ -11,7 +11,7 @@ Works standalone for **any user on any renovation project** with zero private se
 ## Quick Install Across Surfaces
 
 ### 1. ChatGPT (`chatgpt.com` Web, iOS, or Desktop — No MCP Required)
-1. Download [`dist/Renovation-Specialists-Core-v2.0.0.zip`](dist/Renovation-Specialists-Core-v2.0.0.zip).
+1. Download [`dist/Renovation-Specialists-Core-v2.1.0.zip`](dist/Renovation-Specialists-Core-v2.1.0.zip) (current). The previously issued [`v2.0.0`](dist/Renovation-Specialists-Core-v2.0.0.zip) stays available unchanged.
 2. Open `https://chatgpt.com/plugins`, click **`Add`** (top right) -> upload the `.zip` (or attach it in **Plugin Creator** and say *"Save this plugin"*), then click **`+`** to install. *(Pure Agent Plugins 1.0 archive with zero `mcp.json` — installs on Web, iPhone, and Desktop without a Desktop-only lock.)*
 
 ### 2. OpenAI Codex CLI / Codex App

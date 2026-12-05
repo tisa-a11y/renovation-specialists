@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "renovation-specialists",
   "displayName": "Renovation Specialists",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "8 residential renovation trade suites, 22 subspecializations, 74 preloaded craft/code/PM skills, 22 v2.0.0 research packs, 69 specialist agent profiles, and deterministic Python stdlib calculators.",
   "category": "Productivity",
   "author": {
