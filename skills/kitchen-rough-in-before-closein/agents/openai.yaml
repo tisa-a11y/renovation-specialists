@@ -1,6 +1,6 @@
 interface:
-  display_name: "Kitchen Rough In Before Closein"
-  short_description: "Verify open-wall framing, blocking, gas stubs, hood and..."
-  default_prompt: "Use $kitchen-rough-in-before-closein, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
+  display_name: "Rough-In Before Close-In Gate"
+  short_description: "Pre-drywall framing, blocking, gas, venting, electrical & plumbing checklist."
+  default_prompt: "Run the pre-close-in rough-in checklist across framing, blocking, electrical, plumbing, gas and venting before drywall or backer board closes walls (open-wall tape photos requested, not required)."
 policy:
-  allow_implicit_invocation: true
+  products: ["CHATGPT", "CODEX"]

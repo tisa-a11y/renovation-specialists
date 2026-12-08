@@ -5,27 +5,11 @@
     "SYNTHETIC-COUNT-01": "Illustration only: four equal upper frames.",
     "ESTIMATE-ASSUMPTION-01": "Explicit example allowance of 15 percent; replace with documented project estimate."
   },
-  "frames": [
-    {
-      "id": "upper-frame-example",
-      "box_width": {
-        "value": "32.25",
-        "unit": "in",
-        "source_id": "SYNTHETIC-UPPER-01"
-      },
-      "box_height": {
-        "value": "66",
-        "unit": "in",
-        "source_id": "SYNTHETIC-UPPER-01"
-      },
-      "count": {
-        "value": 4,
-        "source_id": "SYNTHETIC-COUNT-01"
-      }
-    }
-  ],
-  "waste": {
-    "percent": "15",
-    "source_id": "ESTIMATE-ASSUMPTION-01"
-  }
+  "frames": [{
+    "id": "upper-frame-example",
+    "box_width": {"value": "32.25", "unit": "in", "source_id": "SYNTHETIC-UPPER-01"},
+    "box_height": {"value": "66", "unit": "in", "source_id": "SYNTHETIC-UPPER-01"},
+    "count": {"value": 4, "source_id": "SYNTHETIC-COUNT-01"}
+  }],
+  "waste": {"percent": "15", "source_id": "ESTIMATE-ASSUMPTION-01"}
 }

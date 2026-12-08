@@ -1,12 +1,14 @@
 ---
 name: "trade-carpentry"
 description: "Use when scoping, hiring, assigning or checking any carpentry for San Francisco residential renovations, from blocking and subfloor to trim, doors, built-ins and Edwardian millwork restoration. For depth on framing, cabinets, windows/doors or drywall, use those trade skills."
+version: 2026-12-04-r1
+owner: tisa
 ---
 
 
 # Trade: carpentry (all levels)
 
-Carpentry runs through the whole job: rough work before close-in, finish work after paint-prep, restoration in between. This skill covers the trade as a whole, how to judge a carpenter's level, and how to write tasks so results match the project owner's numbers. For depth, go to the sibling skills:
+Carpentry runs through the whole job: rough work before close-in, finish work after paint-prep, restoration in between. This skill covers the trade as a whole, how to judge a carpenter's level, and how to write tasks so results match Tisa's numbers. For depth, go to the sibling skills:
 - **trade-framing-structural**: structural framing, headers, beams, shear, seismic.
 - **trade-cabinetry-countertops**: cabinet boxes, install detail, tops. Layout lives in **cabinet-schedule**.
 - **trade-windows-doors**: exterior doors and windows, flashing, sash work.
@@ -21,7 +23,7 @@ Carpentry runs through the whole job: rough work before close-in, finish work af
   - **C-6, Cabinet, Millwork and Finish Carpentry**: making, installing and finishing cabinets, sash, doors, trim and non-bearing partitions.
   - **B, General Building**: needed when a job combines several unrelated trades. A carpenter with only a C-6 should not take on electrical, plumbing or structural work as part of a "trim job".
 - **Minor-work exemption**: since Jan 1, 2025 (AB 2622), an unlicensed person may take jobs up to **USD 1,000** total, but only if the work needs no permit of any kind and that person brings in no helpers. A handyman who brings a helper, or who does any permitted work, needs a license whatever the price.
-- **Permits**: whether a given job needs a permit (non-bearing partition, stairs, decks, guardrails, replacing door or window openings) goes to sf-code-check. The owner-builder rules on rentals and who may pull the permit are covered in contractor-permit-writing and trade-framing-structural. CSLB says owner-builders may use their own wage-paid employees only when the building is not meant for sale (the project owner's crew are hourly employees; payroll and workers' comp are covered in the payroll skill, to verify).
+- **Permits**: whether a given job needs a permit (non-bearing partition, stairs, decks, guardrails, replacing door or window openings) goes to sf-code-check. The owner-builder rules on rentals and who may pull the permit are covered in contractor-permit-writing and trade-framing-structural. CSLB says owner-builders may use their own wage-paid employees only when the building is not meant for sale (Tisa's crew are hourly employees; payroll and workers' comp are covered in the payroll skill, to verify).
 - **Lead (both buildings are pre-1978)**: EPA's RRP rule applies to paid work that disturbs paint in pre-1978 housing, and it names rental owners and managers as covered firms. The exemption is 6 sq ft or less of painted surface per room inside, 20 sq ft or less outside. Demolition of painted surfaces is covered at any size. Removing old casing, base, wainscot or doors counts as disturbing paint. Either the firm and one worker are RRP-certified, or the components test lead-free by an approved method. Cal/OSHA lead-in-construction duties for her employees: to verify.
 
 ## 2. By kind of work
@@ -86,7 +88,7 @@ Common mistakes: chasing out-of-plumb jambs with uneven reveals, filling open mi
 
 These are employee wages. A contractor's billed rate includes overhead, insurance and profit and typically runs much higher; current SF contractor rates are to verify by bids. Union scale is to verify (Carpenters 46 Northern California Counties Conference Board wage sheet).
 
-## 4. The in-house project crew: what they may do
+## 4. Tisa's owner crew: what they may do
 
 Under supervision, with RRP rules applied wherever paint is disturbed:
 - **Allowed:** protection and containment; demo of drywall, cabinets and non-historic trim (after a paint test or under RRP practices); pulling and labelling trim worth saving; nail pulling; blocking at heights marked by a skilled carpenter; filling, caulking and sanding with HEPA tools; priming; simple paint-grade base or shelf cleats on straight runs, using a set-up saw and a cut list.
@@ -132,7 +134,7 @@ In Beads and the project hub, keep:
 - Task sheets and the version of each.
 - The carpenter's CSLB license number and class, insurance, and RRP firm and renovator certificates.
 - Paint test results.
-- Stage photos.
+- Stage photos, where taken.
 - Profile samples and knife orders.
 - Salvage receipts.
 - Hours by person (payroll skill).

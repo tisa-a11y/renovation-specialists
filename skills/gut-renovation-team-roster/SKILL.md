@@ -1,6 +1,8 @@
 ---
 name: "gut-renovation-team-roster"
-description: "the project: Index of every person and role on a San Francisco gut renovation in San Francisco residential buildings, in order of appearance, with the skill that covers each, when to engage them, and what they need from the project owner. Start here to find the right specialist skill."
+description: "Unit 4: Index of every person and role on a San Francisco gut renovation at Tisa's buildings, in order of appearance, with the skill that covers each, when to engage them, and what they need from Tisa. Start here to find the right specialist skill."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 
@@ -12,9 +14,9 @@ Always-on skills: **sf-code-check** (code and permit facts), **renovation-docume
 
 ## Roster (order of appearance)
 
-| # | Person / role | Skill | Engage when | Needs from the project owner |
+| # | Person / role | Skill | Engage when | Needs from Tisa |
 |---|---|---|---|---|
-| 1 | Owner (the project owner) and agents | gut-renovation-team-roster, renovation-documentation | Day one | Goals, tier (luxury or budget), budget, timeline, locked design direction |
+| 1 | Owner (Tisa) and agents | gut-renovation-team-roster, renovation-documentation | Day one | Goals, tier (luxury or budget), budget, timeline, locked design direction |
 | 2 | Attorney (contracts, tenants, liens) | role-owner-side-advisors | Before tenant displacement, before signing large contracts | Title/entity, tenant roster, leases, contract drafts |
 | 3 | Insurance broker | role-owner-side-advisors | Before any work or crew starts | Policies, scope, crew list, dates |
 | 4 | Lender, appraiser, draw inspector | role-owner-side-advisors | Before committing scope if financed | Plans, budget, contract, schedule |
@@ -63,7 +65,7 @@ Always-on skills: **sf-code-check** (code and permit facts), **renovation-docume
 | 47 | Finish carpentry, millwork, hidden doors | trade-carpentry, millwork-paneling-moulding, murphy-hidden-doors | After cabinets | Profiles, hardware |
 | 48 | Metalwork, railings, gates | trade-metalwork-railings-gates | Exterior and stairs | Drawings, finish |
 | 49 | Decks, exterior stairs, fencing | trade-decks-exterior-stairs-fencing | Exterior phase | Survey, plans |
-| 50 | Painting and finishes | trade-painting-finishes | After carpentry | Colors (locked cabinet color, Urbane Bronze, Pale Oak, Chantilly Lace) |
+| 50 | Painting and finishes | trade-painting-finishes | After carpentry | Colors (Essex Green, Urbane Bronze, Pale Oak, Chantilly Lace) |
 | 51 | Flooring | trade-flooring | Late (protect after) | Species, finish |
 | 52 | Landscape and hardscape | trade-landscape-hardscape | Exterior, late | Garden plan |
 | 53 | Appliance installers | role-suppliers-and-logistics, appliance-install-crosscheck | After counters | Manuals |
@@ -89,7 +91,7 @@ Note on row 10: the code facts live in **sf-code-check**; **sf-ca-building-code-
 10. **Launch:** staging, photos, plan, listing, pricing, move-in photos (57–58).
 11. **After:** CPA classification, depreciation, any Rent Board passthrough within its deadline (59); warranty calendar.
 
-## What every role needs from the project owner (standard packet)
+## What every role needs from Tisa (standard packet)
 Address and block/lot; unit and occupancy status; governing plan and magicplan export; photo set; scope and tier; locked selections; schedule; budget; prior permits and known unpermitted work; site access and tenant-notice plan; who signs what.
 
 ## Gaps to watch

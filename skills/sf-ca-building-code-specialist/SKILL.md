@@ -1,6 +1,8 @@
 ---
 name: "sf-ca-building-code-specialist"
 description: "Deep SF/California code analysis for San Francisco residential renovations: existing-building path (CEBC levels), plan-check replies, DBI pre-app meetings, equivalencies, all-electric and rental overlays. For a quick yes/no or permit check, use sf-code-check."
+version: 2026-12-04-r2
+owner: tisa
 ---
 
 
@@ -33,7 +35,7 @@ Record these in Beads before analysis. A wrong answer here makes every later ans
 5. **Local non-building law.** Housing Code (maintenance standards for existing rentals), Rent Ordinance (Admin Code Ch. 37), Planning Code, Fire Code, Health Code.
 6. **Appliance listing and manual.** Where the manual is stricter it governs (CMC/CPC require install per listing).
 
-When two provisions conflict, the more restrictive applies unless one is a specific SF amendment that replaces the general one.
+Applicability first: use `sf-code-check` step 1 (edition keyed to DBI acceptance for plan review, SFBC `101A.4.1`). Within the codes, `101A.7.1` addresses specific versus general provisions and `101A.7.2` conflicts among the codes and regulations it lists ([current publication](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-91624)). A code requirement, a listing/OEM instruction, a proposed QA step, an owner preference and an observed condition answer different questions; there is no single ranking among them. A dated reference is not proof that it applies.
 
 ## 3. Existing-building path (2025 CEBC as amended by SF)
 

@@ -1,6 +1,8 @@
 ---
 name: "trade-demolition-hazmat"
-description: "Use when planning, bidding or checking selective demolition in occupied pre-1979 San Francisco buildings — lead-safe work (EPA RRP, SF rules), asbestos testing and BAAQMD notice, dust control, tenant notice, debris hauling. Not for code text (sf-code-check) or new framing (trade-framing-structural)."
+description: "Use when planning, bidding or checking selective demolition at Tisa's occupied pre-1979 SF buildings — lead-safe work (EPA RRP, SF rules), asbestos testing and BAAQMD notice, dust control, tenant notice, debris hauling. Not for code text (sf-code-check) or new framing (trade-framing-structural)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 
@@ -77,7 +79,7 @@ Must **not** do:
 - Cut or remove wires, gas, water or drain lines; remove any wall before structural review.
 - Haul C&D debris to a landfill or put it in household bins.
 
-Note: helpers paid hourly make the property owner an employer (payroll, workers' comp) — confirm coverage before demo (owner-builder rules; to verify with CSLB/DBI for rentals).
+Note: helpers paid hourly make Tisa an employer (payroll, workers' comp) — confirm coverage before demo (owner-builder rules; to verify with CSLB/DBI for rentals).
 
 ## 9. Debris and recycling (SF C&D ordinance)
 - All construction and demolition debris must go to an **SF-registered facility**; not direct to landfill and not mixed with garbage.

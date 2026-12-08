@@ -1,6 +1,6 @@
 interface:
-  display_name: "SF Code Check"
-  short_description: "Check 2025 California Title 24 and San Francisco Building..."
-  default_prompt: "Use $sf-code-check, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
+  display_name: "SF Code, Waterproofing & Tile Check"
+  short_description: "Practical SF/CA building/MEP code plus wet-area waterproofing and tile checks."
+  default_prompt: "Check applicable 2025 California / San Francisco code rules and wet-area waterproofing/tile standards with primary citations, clearly distinguishing advisory checks from licensed sign-off."
 policy:
-  allow_implicit_invocation: true
+  products: ["CHATGPT", "CODEX"]

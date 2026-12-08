@@ -1,6 +1,8 @@
 ---
 name: "trade-masonry-chimney"
 description: "Use when scoping, bidding or checking brick or stone work, unreinforced chimneys (brace, remove, rebuild, reline), fireplace closure or conversion, BAAQMD wood-burning rules, or lime-mortar repointing for San Francisco residential renovations. Not for gas piping (trade-gas-fitting), roof flashing (trade-roofing-exterior) or code text (sf-code-check)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 

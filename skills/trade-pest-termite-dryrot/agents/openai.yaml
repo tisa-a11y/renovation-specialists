@@ -1,6 +1,0 @@
-interface:
-  display_name: "Trade Pest Termite Dryrot"
-  short_description: "Use when ordering, reading or acting on a..."
-  default_prompt: "Use $trade-pest-termite-dryrot, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
-policy:
-  allow_implicit_invocation: true

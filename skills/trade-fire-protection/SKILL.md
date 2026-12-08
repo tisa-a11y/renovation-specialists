@@ -1,6 +1,8 @@
 ---
 name: "trade-fire-protection"
 description: "Use when scoping, bidding or checking fire separation between units, firestopping, unit and corridor doors, smoke/CO alarms, building fire alarms, sprinklers for added or legalized units, or extinguishers for San Francisco residential renovations. Not for code values (sf-code-check) or general wiring (trade-electrical)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 

@@ -1,6 +1,8 @@
 ---
 name: "trade-low-voltage"
 description: "Use when scoping, bidding or checking low-voltage work for San Francisco residential renovations — data/network cabling, doorbells and intercoms, cameras, thermostat wiring — and deciding if it is C-7, C-10 or C-20 work and needs a permit. Not for line-voltage circuits (trade-electrical)."
+version: 2026-12-03-r2
+owner: tisa
 ---
 
 
@@ -8,7 +10,7 @@ description: "Use when scoping, bidding or checking low-voltage work for San Fra
 
 ## 1. What this trade covers
 In San Francisco multi-unit residential renovations:
-- Data and network: Ethernet runs, structured-media panel, Wi-Fi access points and mesh backhaul, coax, ISP entry (multi-unit property has had failed Ethernet/mesh — see home-connectivity notes).
+- Data and network: Ethernet runs, structured-media panel, Wi-Fi access points and mesh backhaul, coax, ISP entry (Masonic has had failed Ethernet/mesh — see home-connectivity notes).
 - Entry: doorbells, video doorbells, building intercom / door-release (strikes), mailbox/entry panels.
 - Cameras: wired PoE cameras, recorders (NVR), exterior mounting.
 - Thermostat wiring for furnaces and heat pumps (the active project furnace job).

@@ -1,6 +1,8 @@
 ---
 name: "trade-windows-doors"
 description: "Use when deciding window repair vs replacement, scoping or bidding window, door, pocket-door or hardware work, or checking SF Planning window rules for San Francisco residential renovations. Not for code values like egress or U-factor (sf-code-check) or exterior siding/roof work (trade-roofing-exterior)."
+version: 2026-12-03-r2
+owner: tisa
 ---
 
 

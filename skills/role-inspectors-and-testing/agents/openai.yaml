@@ -1,6 +1,0 @@
-interface:
-  display_name: "Role Inspectors And Testing"
-  short_description: "Use when scheduling or preparing for SF DBI inspections..."
-  default_prompt: "Use $role-inspectors-and-testing, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
-policy:
-  allow_implicit_invocation: true

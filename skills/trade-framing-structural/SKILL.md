@@ -1,6 +1,8 @@
 ---
 name: "trade-framing-structural"
 description: "Use when scoping, bidding or checking rough carpentry and structural changes for San Francisco residential renovations — closing doorways, headers, blocking, fire blocking, sistering, pocket/Murphy doors, engineer and soft-story calls. Not for code text (sf-code-check) or demo/hazmat (trade-demolition-hazmat)."
+version: 2026-12-03-r2
+owner: tisa
 ---
 
 
@@ -21,7 +23,7 @@ Hand-offs: demo and hazmat → trade-demolition-hazmat. Wall finish → trade-dr
 - **CSLB C-5** (Framing and Rough Carpentry) covers framing, formwork and rough carpentry for framed structures, and installing or repairing framing parts, subfloors, sheathing and similar. A **B** general contractor may take a framing or carpentry job by itself; framing does not count toward the B's "two unrelated trades" rule for other trades.
 - Unlicensed work is limited to jobs under **USD 1,000** (labor and materials) that need **no permit** and where the person hires **no helpers** (CSLB, from 2025-01-01).
 - **SF permits** (DBI "where to apply" page): interior remodels that change layout or remove walls are **over-the-counter with plans**; remodels that change **gravity load-carrying members** go to **in-house (plan) review**. Voluntary seismic strengthening is OTC with plans. Movable partitions up to 5 ft 9 in high are exempt from permit; full-height walls are not on the exempt list.
-- Owner-builder: the owner is responsible on the permit; hiring non-licensed workers makes the owner an employer (payroll taxes, workers' comp). Whether an owner-builder permit is allowed on these rentals → check with sf-code-check and DBI for each building (multi-unit property two-address status already ruled out an owner electrical permit).
+- Owner-builder: the owner is responsible on the permit; hiring non-licensed workers makes the owner an employer (payroll taxes, workers' comp). Whether an owner-builder permit is allowed on these rentals → check with sf-code-check and DBI for each building (Masonic's two-address status already ruled out an owner electrical permit).
 - Engineer stamps, prescriptive header tables, notching and boring limits, fire-blocking rules → **check with sf-code-check**.
 
 ## 3. When to get an engineer

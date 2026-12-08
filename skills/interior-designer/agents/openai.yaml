@@ -1,6 +1,0 @@
-interface:
-  display_name: "Interior Designer"
-  short_description: "Lead whole-unit renovation design concepts, finish and..."
-  default_prompt: "Use $interior-designer, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
-policy:
-  allow_implicit_invocation: true

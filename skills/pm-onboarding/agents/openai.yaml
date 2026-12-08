@@ -1,6 +1,4 @@
 interface:
-  display_name: "PM Onboarding"
-  short_description: "Quietly verify the current surface, connected MCP tools..."
-  default_prompt: "Use $pm-onboarding, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
-policy:
-  allow_implicit_invocation: true
+  display_name: "Guided Connector Onboarding"
+  short_description: "One-click-at-a-time Google Drive and Todoist setup helper for John."
+  default_prompt: "Quietly check Google Drive and Todoist access for Unit 4 and walk John gently through any missing connection one click at a time in plain English."

@@ -22,7 +22,7 @@ Log permitted mutation intent and readback in the originating intake record, the
 
 ## Materials and purchasing
 
-Use existing materials/procurement, estimate, sourcing and design/trade profiles as needed. Keep required quantity, counted usable stock, allocated stock, incoming quantity, net buy need, quote, order, shipment, site receipt and installation separate. Unknown stock is not zero. Select, verify existing stock/orders, and buy only when specifications and authorization are ready. A profile or an earlier consultation does not prove this session has a live worker or purchasing authority.
+Use existing materials/procurement, estimate, sourcing and design/trade profiles as needed. Keep required quantity, counted usable stock, allocated stock, incoming quantity, net buy need, quote, order, shipment, site receipt and installation separate. Unknown stock is not zero. Select, verify existing stock/orders, and buy only when specifications and authorization are ready. For what is needed, owned, on order, installed and still to buy, and for the maintained shopping view, follow the shared [inventory and shopping](../../renovation-inventory-and-accounting/references/inventory-and-shopping.md) workflow: record reported facts promptly with their source, keep unknowns visible, and offer a small stock check for the next work package rather than a whole-building count. A profile or an earlier consultation does not prove this session has a live worker or purchasing authority.
 
 ## Evidence examples
 

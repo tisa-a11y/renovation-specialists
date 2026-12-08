@@ -2,22 +2,25 @@
 name: architectural-elevation-mockups
 description: >-
   [Renovation] Produce proportional interior design concept mockups and doorway previews from measured specs. Use for concept mood previews only. Do not use AI images for shop drawings, cut maps, wire routes, or crew installation sequences.
-version: 2026-11-29-r2
+version: 2026-12-06-r1
+owner: tisa
 allowed-tools: image_gen
 ---
 # Architectural Elevation Mockups
-Version: 2026-11-29-r2
+Version: 2026-12-06-r1
 
-## Overview (What This Skill Is For)
+**Dimensioned elevations, sheets or PDFs are plans, not concepts:** start at `plan-producer` and the project overlay. Concept images only when the owner asks; open every image yourself before sending.
 
-- **What it is for:** Produce design-intent concept previews (`<room>/owner-endorsed-concepts/` -> `:8791` `renders[]`) when comparing aesthetic options (such as 2-bay vs. 3-bay wainscoting, fixture finishes, or doorway sightlines) before locking a look.
+## For Tisa (What This Skill Is For)
+
+- **What it is for:** Produce design-intent concept previews (`<room>/owner-endorsed-concepts/` -> `:8791` `renders[]`) when Tisa is comparing aesthetic options (such as 2-bay vs. 3-bay wainscoting, fixture finishes, or doorway sightlines) before locking a look.
 - **How it loads:** Loads only for aesthetic concept previews; nothing runs in the background.
-- **Hard Anti-Hallucination Boundary (Locked 2026-11-29):** **NEVER use `image_gen` / AI raster generation for construction sheets (`B-01..B-06`, `E-01..E-06`), dimensional shop elevations, tile course layouts, `24"×48"` slab cut diagrams, `96"` stick cut maps, wire/pipe routes, or multi-stage construction sequences.** Image generators hallucinate double-decker rooms, wrong niche walls, unsummed dimension chains, and blank cut bars. Every technical drawing, crew sheet, and interactive plan diagram MUST be a **100% programmatic `1:1` (`scaleX === scaleY`) SVG** computed from canonical `<room>/*-plan-data.json` + real camera site photos from `<room>/reference-photos/` using `@builder-drawings` and `@the active project-interactive-plan-builder`.
+- **Hard Anti-Hallucination Boundary (Locked 2026-11-29):** **NEVER use `image_gen` / AI raster generation for construction sheets (`B-01..B-06`, `E-01..E-06`), dimensional shop elevations, tile course layouts, `24"×48"` slab cut diagrams, `96"` stick cut maps, wire/pipe routes, or multi-stage construction sequences.** Image generators hallucinate double-decker rooms, wrong niche walls, unsummed dimension chains, and blank cut bars. Every technical drawing, crew sheet, and interactive plan diagram MUST be a **100% programmatic `1:1` (`scaleX === scaleY`) SVG** computed from canonical `<room>/*-plan-data.json` + real camera site photos from `<room>/reference-photos/` using `@builder-drawings` and `@unit4-interactive-plan-builder`.
 
 ## When to Use
 
 - Mocking up aesthetic room design comparisons (paint/wainscot mood, fixture proportions, doorway sightline previews) strictly inside `<room>/owner-endorsed-concepts/` (`renders[]`).
-- **When NOT to use:** Switch immediately to `@builder-drawings` and `@the active project-interactive-plan-builder` (programmatic SVG + HTML-base PDF) whenever producing crew instructions, rough-in/wiring plans, cut lists, or dimensional shop sheets.
+- **When NOT to use:** Switch immediately to `@builder-drawings` and `@unit4-interactive-plan-builder` (programmatic SVG + HTML-base PDF) whenever producing crew instructions, rough-in/wiring plans, cut lists, or dimensional shop sheets.
 
 ## Steps
 
@@ -25,7 +28,7 @@ Version: 2026-11-29-r2
 
 Never prompt an image generator with vague room descriptions. Collect and list the exact inch dimensions from the governing room spec or field measurements first:
 
-- Overall ceiling height and crown height (for example, tall Edwardian in. ceiling with 4 in. crown) so the upper wall band is never squashed to a standard 8-ft ceiling.
+- Overall ceiling height and crown height (for example, 121-1/2 in. ceiling with 4 in. crown) so the upper wall band is never squashed to a standard 8-ft ceiling.
 - Horizontal wall spans and zone splits left-to-right facing each wall (unmirrored interior view, noting doorways, casings, tile stops, and dry spans).
 - Vertical height stack from 0 in. finished floor (AFF): baseboard, panel/stile height, cap/sill height, fixture bottom/top heights, tile stop, and electrical box heights (GFCI, switches, sconce centers).
 - Exact fixture ratios (for example, sconce height as a percentage of mirror height, cabinet width relative to sink/bay width, and clear reveals between edges).

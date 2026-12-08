@@ -297,6 +297,6 @@ All research was read-only. P = primary (official code text, ordinance or agency
 
 ## 5. What changed vs the old skill (for reviewers)
 - The cycle is confirmed (2025, effective 2026-01-01), with SF ordinance numbers and the no-grace-period rule. The CEC basis is corrected: CA Part 3 is NEC 2023 (the old skill said this too; now sourced). The fire code was adopted later (March 2026).
-- Owner-builder: the homeowner trade-permit rules (single-family only, owner-occupied for plumbing, no LLCs, R-2 owners must hire electrical and plumbing) explain the multi-unit property ruling and apply to the project property.
+- Owner-builder: the homeowner trade-permit rules (single-family only, owner-occupied for plumbing, no LLCs, R-2 owners must hire electrical and plumbing) explain the Masonic ruling and apply to 11th Ave.
 - New triggers added: the all-electric Major Renovation rule (July 2026), the M-07 hood table and its gas-conversion ban, PermitSF online routing (Sept 2026), the per-unit shutoff rule on remodel, the smoke-alarm 1,000 USD trigger, and SF property-line vent terminations.
 - Rental facts verified: heat numbers, smoke-alarm duties, passthrough rules, soft-story status, no SF seismic-valve mandate.

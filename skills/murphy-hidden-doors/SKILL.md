@@ -2,13 +2,14 @@
 name: murphy-hidden-doors
 description: >-
   [Renovation] Design and check concealed bookcase, panel-hidden, and access-hatch doors including hinges, blocking, swing arcs, and code holds. Use when specifying hidden doors. Do not conceal required exits, fire doors, or unvented gas closets.
-version: 2026-12-04-r1-public
+version: 2026-12-04-r2
+owner: tisa
 allowed-tools: drive google
 ---
 # Master Concealed Bookcase (Murphy), Panel-Hidden & Access-Hatch Specialist Suite
-Version: 2026-12-04-r1-public
+Version: 2026-12-04-r2
 
-## Overview (What This Skill Is For)
+## For Tisa (What This Skill Is For)
 
 - **Plain-English purpose:** On-demand Concealed Door specialist brain (`carpentry` Suite -> `murphy-hidden-doors`) verifying rotating-bookcase swing-chord geometry, offset floor-pivot ratings, rear lock-stile bevels, wide-appliance pass-through order, and closet makeup-air opening arithmetic against a requirement declared from the selected appliance manual or a confirmed code section.
 - **How it triggers:** Invoke whenever designing, checking, or sequencing a hidden bookcase door, picture-frame concealed door, or flush mechanical access hatch.
@@ -29,3 +30,4 @@ The helper is arithmetic on the numbers you supply, not a field, code or manufac
 2. **Net-Free Makeup Air:** net free area = gross opening area × the grille maker's rated `free_area_ratio` (`~0.48` wood slats and `~0.72` stamped metal are typical examples, not ratings). The required net area and any high/low split come from the selected appliance's installation manual, or a code section (e.g. `CMC §504.4.1`, a candidate) confirmed to apply to this closet, recorded with its source. This skill sets no universal `100 sq in` or high/low rule, and meeting the declared number is an arithmetic result, not site or code approval.
 
 See [references/concealed-door-hinge-swing-and-makeup-air-playbook.md](references/concealed-door-hinge-swing-and-makeup-air-playbook.md) for the complete playbook.
+See [references/hidden-door-weight-hardware-framing-and-mockup.md](references/hidden-door-weight-hardware-framing-and-mockup.md) for loaded weight, hardware selection, framing, seam concealment, the swing mockup and the shop drawing.

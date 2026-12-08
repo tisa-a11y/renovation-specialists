@@ -3,11 +3,12 @@ name: trade-painting-finishes
 description: >-
   [Renovation] Specify substrate primers, stain-blockers, waterborne alkyd trim enamels, sheen ladders, and lead-safe prep across historic woodwork and drywall. Use for interior/exterior painting specs and prep QA. Never apply pure silicone under paint.
 version: 2026-11-30-r2
+owner: tisa
 ---
 # Master Architectural Painting, Woodwork Prep & Coatings Specialist
 Version: 2026-11-30-r2
 
-## Overview (What This Skill Is For)
+## For Tisa (What This Skill Is For)
 
 - **Plain-English purpose:** On-demand C-33 Architectural Coatings specialist (`walls-floors-and-finishes` Suite -> `architectural-paint-and-color`) matching primer chemistry to drywall, tannin-rich redwood/fir, MDF/poplar millwork, and humid bath surfaces.
 - **How it triggers:** Invoke when preparing paint schedules, troubleshooting bleed/peeling/flashing, or auditing prep and caulk chemistry.

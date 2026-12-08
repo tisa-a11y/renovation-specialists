@@ -1,6 +1,0 @@
-interface:
-  display_name: "Builder Drawings"
-  short_description: "Produce 1:1 programmatic SVG and HTML-base PDF plans..."
-  default_prompt: "Use $builder-drawings, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
-policy:
-  allow_implicit_invocation: true

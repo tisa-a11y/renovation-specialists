@@ -1,6 +1,8 @@
 ---
 name: "trade-roofing-exterior"
 description: "Use when scoping, bidding or checking roofing, flashing, roof penetrations, gutters, siding or stucco repair, exterior paint or lightwell drainage for San Francisco residential renovations, or deciding if SF Planning review applies. Not for windows/doors (trade-windows-doors) or code values (sf-code-check)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 

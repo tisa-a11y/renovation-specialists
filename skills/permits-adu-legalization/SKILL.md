@@ -1,6 +1,8 @@
 ---
 name: "permits-adu-legalization"
 description: "Use when planning permit strategy for San Francisco residential renovations — who draws and files, DBI review path, Planning triggers, ADUs, unit legalization, unpermitted work, accessibility, final sign-off. Not for code text (sf-code-check) or packet wording (contractor-permit-writing)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 

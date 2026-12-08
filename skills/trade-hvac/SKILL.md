@@ -1,6 +1,8 @@
 ---
 name: "trade-hvac"
 description: "Use when scoping, bidding, sequencing or checking heating, ventilation or AC work for San Francisco residential renovations (furnaces, heat pumps, ducts, venting, bath/hood/dryer exhaust, makeup air). Not for code lookups (sf-code-check) or comparing quotes (renovation-bid-comparison)."
+version: 2026-12-03-r2
+owner: tisa
 ---
 
 
@@ -18,7 +20,7 @@ Hand-offs: electrician (C-10) for new circuits, disconnects, panel capacity for 
 
 ## 2. License and permit
 - CSLB C-20 covers fabricating, installing, servicing and repairing warm-air heating, heat pumps, ventilation and AC, including ducts, registers, flues, controls and filters. A B (general) contractor may do it only as part of a larger multi-trade job (to verify each case with CSLB rules).
-- SF mechanical permit: DBI says a mechanical permit is pulled by a C-20 (B after scope approval). Owners may pull plumbing/mechanical permits only for a stand-alone single-family (R-3) home. For multi-unit San Francisco buildings, so plan on the licensed contractor pulling the mechanical permit. Plumbing (gas) and mechanical are separate permits.
+- SF mechanical permit: DBI says a mechanical permit is pulled by a C-20 (B after scope approval). Owners may pull plumbing/mechanical permits only for a stand-alone single-family (R-3) home. Both of Tisa's buildings are multi-unit, so plan on the licensed contractor pulling the mechanical permit. Plumbing (gas) and mechanical are separate permits.
 - Electrical for the heat pump is a separate electrical permit by the electrician.
 - Energy code: HVAC alterations usually need a Certificate of Compliance (CF1R) and third-party field verification. The CEC now calls the HERS rater an "ECC-Rater." For single-family alterations, the CEC says that when the system is altered and ducts are kept, ducts are tested and must leak no more than 10% of system airflow, or 7% to outside; if they can't hit that, the rater can accept a smoke test with all accessible leaks sealed. Replacing just the outdoor or indoor unit of a split system triggers this. Her buildings may fall under multifamily rules, and the 2022 multifamily form adds triggers at more than 25 ft of new duct and an asbestos-duct exemption. Exact 2025-cycle multifamily triggers: to verify via sf-code-check.
 - Refrigerant: EPA Section 608 bans venting refrigerant during service or disposal, and only 608-certified technicians (or their employers) may buy refrigerant in cylinders. Ask which certification type the tech holds (Type II or Universal is what technicians normally carry for residential split systems; to verify against EPA's appliance definitions).
@@ -34,7 +36,7 @@ Before asking for bids, record:
 - Electrical: panel photo and amp rating, spare spaces (heat pump needs a 240V circuit).
 - Gas: meter size and other gas loads if keeping or adding gas.
 - Exhaust: each bath fan and hood, duct route to outside, termination photo, hood CFM.
-- Constraints Project owner constraints: budget cap, no roof penetration, outdoor unit location (setbacks, noise, lightwell), tenant occupancy and access windows.
+- Constraints Tisa sets: budget cap, no roof penetration, outdoor unit location (setbacks, noise, lightwell), tenant occupancy and access windows.
 - Program status: is a BayREN or other rebate reserved? (see rebate-reservation-guard before any purchase).
 What the bidder needs: plan with room sizes, photos above, the decision of fuel (gas furnace vs heat pump) or a request to price both, required permits, and the program rules if rebated.
 
@@ -77,7 +79,7 @@ Must not do: any gas, refrigerant, flue, or wiring work; disturbing suspected as
 Note: crew paid by the hour for permit work may change owner-builder status; check with sf-code-check and CSLB.
 
 ## 9. Records
-Beads: scope decision (fuel, equipment selected by the project owner, not the bidder), bid status per contractor (via renovation-bid-comparison), permit numbers, inspection dates and results, ECC test result, rebate reservation status, open items with owner and next action.
+Beads: scope decision (fuel, equipment selected by Tisa, not the bidder), bid status per contractor (via renovation-bid-comparison), permit numbers, inspection dates and results, ECC test result, rebate reservation status, open items with owner and next action.
 Project hub: plan with duct and equipment layout, photos by stage, commissioning sheet, energy forms, manuals and warranty.
 
 ## Sources (checked 2026-10-27)

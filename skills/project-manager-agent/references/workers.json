@@ -7,7 +7,7 @@
   "workers": [
     {
       "id": "minutes-intake",
-      "trigger": "Capture this originating chat’s own identifiable minutes directly in to-triage, or triage another chat’s existing original; do not reconstruct its missing minutes.",
+      "trigger": "Capture this originating chat\u2019s own identifiable minutes directly in to-triage, or triage another chat\u2019s existing original; do not reconstruct its missing minutes.",
       "execution": "native_internal_subtask_of_current_parent_chat",
       "live_binding": "verify_during_onboarding",
       "skills": [
@@ -28,9 +28,10 @@
         "original intake/minutes file ID and relevant entry anchor",
         "originating chat session ID/author/participants and source attribution",
         "Todoist dispatch intent/results when present",
-        "every-action disposition checklist and exact to-triage/_done target ID for minutes",
+        "every-substantive-item disposition checklist and exact to-triage/_done target ID for minutes",
         "relevant actual participant language/detail preference and attribution/privacy constraints; self-identification grants no permission",
         "actual available voice/text source and critical numbers/units/commitments; receipt state and original durable anchor",
+        "the source segment available to this chat and the last segment the saved record already covers",
         "default relevant-document impact scope with accountable owner/source/target/next action for exceptions",
         "actual deliberation stage and conversation-stated rationale/uncertainty; no forced action before thinking is done",
         "full required skill bodies loaded/supplied by parent, plus scoped current document contents and exact source IDs/revisions"
@@ -39,6 +40,8 @@
         "Filed record link and readback",
         "actions/decisions with scope",
         "unresolved attribution",
+        "topic coverage of the available segment: each substantive topic with its source-linked item, no-action/exploration entry or visible capture gap; coverage checked against that segment or partial",
+        "last-covered source boundary recorded in session state",
         "original minutes ID, verified archive parent/readback and still-open task links, or explicit intake exception",
         "actual received/saved/dispatched/verified state, per-target evidence and anchored pending/conflict/uncertain next action",
         "confirmation of actually loaded and missing skills/sources before consequential advice or writes"
@@ -132,7 +135,7 @@
       "skills": [
         "../../renovation-todoist-pm/SKILL.md",
         "../../renovation-governing-docs/SKILL.md",
-        "../../verification-before-completion/SKILL.md"
+        "../../renovation-verification-before-completion/SKILL.md"
       ],
       "logical_capabilities": [
         "todoist_find_tasks",
@@ -214,7 +217,7 @@
       "skills": [
         "../../renovation-documentation/SKILL.md",
         "../../renovation-governing-docs/SKILL.md",
-        "../../verification-before-completion/SKILL.md"
+        "../../renovation-verification-before-completion/SKILL.md"
       ],
       "logical_capabilities": [
         "connected_source_read",
@@ -253,7 +256,7 @@
       "live_binding": "verify_during_onboarding",
       "skills": [
         "../../renovation-governing-docs/SKILL.md",
-        "../../verification-before-completion/SKILL.md"
+        "../../renovation-verification-before-completion/SKILL.md"
       ],
       "logical_capabilities": [
         "connected_project_source_read",
@@ -289,7 +292,7 @@
       "skills": [
         "../../renovation-documentation/SKILL.md",
         "../../renovation-status-rollup/SKILL.md",
-        "../../verification-before-completion/SKILL.md"
+        "../../renovation-verification-before-completion/SKILL.md"
       ],
       "logical_capabilities": [
         "connected_source_read",
@@ -304,7 +307,7 @@
         "deferred/unfinished work",
         "exact verified destination folder/file IDs, current parent/revision, audience and accepted writer",
         "original intake/minutes file ID and relevant entry anchor",
-        "every-action disposition checklist and exact to-triage/_done target ID for minutes",
+        "every-substantive-item disposition checklist and exact to-triage/_done target ID for minutes",
         "relevant actual participant language/detail preference and attribution/privacy constraints; self-identification grants no permission",
         "actual available voice/text source and critical numbers/units/commitments; receipt state and original durable anchor",
         "default relevant-document impact scope with accountable owner/source/target/next action for exceptions",
@@ -330,7 +333,7 @@
       "skills": [
         "../../renovation-governing-docs/SKILL.md",
         "../../renovation-documentation/SKILL.md",
-        "../../verification-before-completion/SKILL.md"
+        "../../renovation-verification-before-completion/SKILL.md"
       ],
       "logical_capabilities": [
         "read_exact_candidate",

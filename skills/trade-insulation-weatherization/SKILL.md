@@ -1,6 +1,8 @@
 ---
 name: "trade-insulation-weatherization"
-description: "Use when scoping, bidding or checking attic, wall or floor insulation and air sealing in historic San Francisco buildings, including knob-and-tube, vermiculite/asbestos and ventilation tradeoffs. Not for code lookups (sf-code-check) or rebate rules (rebate-reservation-guard)."
+description: "Use when scoping, bidding or checking attic, wall or floor insulation and air sealing at Tisa's old SF buildings, including knob-and-tube, vermiculite/asbestos and ventilation tradeoffs. Not for code lookups (sf-code-check) or rebate rules (rebate-reservation-guard)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 

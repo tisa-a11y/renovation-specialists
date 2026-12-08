@@ -1,6 +1,8 @@
 ---
 name: "trade-plumbing"
 description: "Use when scoping, bidding, sequencing or checking water supply, drain/waste/vent, sewer lateral, water heater, fixture, tub or shower work for San Francisco residential renovations. Not for gas piping (trade-gas-fitting) or code sections (sf-code-check)."
+version: 2026-12-04-r1
+owner: tisa
 ---
 
 
@@ -27,7 +29,7 @@ Hand-offs:
 - SF permit: DBI accepts plumbing permit applications from C-36 and C-4 contractors; a B for kitchen/bath scope; C-54 for a shower pan only. Apply through PermitSF; separate plumbing and mechanical permits if both apply.
 - Owner-builder: SF lets owners pull their own plumbing permit only for stand-alone single-family dwellings (R-3). Both buildings are multi-unit, so plan on a licensed plumber pulling the permit. CSLB's owner-builder pamphlet also ties the home-improvement exemption to the owner's own principal residence.
 - Inspection: SF requires inspection after issue and before pipes are covered.
-- Lead paint: in pre-1978 rentals, paid work that disturbs paint above the EPA thresholds (more than 6 sq ft per room inside, 20 sq ft outside) needs an EPA Lead-Safe Certified firm and certified renovator. That applies to plumbers and to the project owner's own paid crew.
+- Lead paint: in pre-1978 rentals, paid work that disturbs paint above the EPA thresholds (more than 6 sq ft per room inside, 20 sq ft outside) needs an EPA Lead-Safe Certified firm and certified renovator. That applies to plumbers and to Tisa's own paid crew.
 - Which fixtures, tests and materials are required → check with sf-code-check. Do not cite code from memory.
 
 ## 3. Scoping it
@@ -77,7 +79,7 @@ Typical order: demo and access → underground/under-floor DWV → rough DWV and
 - Uneven floors: check toilet flanges and tub levels; slope matters for drains.
 
 ## 7. Quality checks
-At each stage, The project manager or owner checks and files photos:
+At each stage, Tisa or an agent checks and files photos:
 - Before: pressure gauge photo, existing conditions, camera video.
 - Rough: every wall photographed with a tape in frame; valve heights and depths match the trim kit; supply test gauge reading with time stamp; DWV test in place; pipe supported and nail plates where pipe passes near stud faces; slopes look right on drains.
 - Inspection: permit card signed for rough; photo of the card.
@@ -86,7 +88,7 @@ At each stage, The project manager or owner checks and files photos:
 
 ## 8. Owner-crew tasks
 Safe for helpers: clearing and protecting work areas, lead-safe containment and cleanup under a certified renovator, opening non-structural plaster where marked, hauling debris, installing blocking where specified, nail plates, patching after inspection, caulking, labeling shutoffs, photographing.
-Not for helpers: any pipe cutting, joining or connection on supply, DWV, water heater or sewer; removing suspected asbestos; trenching deeper than shallow access (SF's permit form flags excavation deeper than 5 ft); working on the water heater or relief valve; shutting off or restoring service to other units without the project owner's sign-off.
+Not for helpers: any pipe cutting, joining or connection on supply, DWV, water heater or sewer; removing suspected asbestos; trenching deeper than shallow access (SF's permit form flags excavation deeper than 5 ft); working on the water heater or relief valve; shutting off or restoring service to other units without Tisa's sign-off.
 
 ## 9. Records
 Beads: objective, unit, scope, bidders and license numbers, chosen bid, permit number, inspection dates and results, open items with owner, decisions (e.g. PEX vs copper, tank vs heat pump), last verified result, next action.

@@ -1,22 +1,24 @@
 ---
 name: "contractor-permit-writing"
-description: "Write or edit professional and technical documents for contractors, electricians, engineers and city plan checkers — permit packets, executive summaries, scopes of work, RFQs, load calculations, submittal letters — in a plain, direct technical register."
+description: "Write or edit professional and technical documents for contractors, electricians, engineers and city plan checkers — permit packets, executive summaries, scopes of work, RFQs, load calculations, submittal letters — in Tisa's plain, direct register."
+version: 2026-12-04-r1
+owner: tisa
 ---
 
 # Contractor and city-planning documents
 
 Use this whenever a document will be read by a tradesperson, contractor, engineer, inspector or city plan checker: permit packets, executive summaries, scopes of work, RFQs/RFPs to bidders, load calculations, submittal and cover letters, change notices, responses to plan-check comments.
 
-The goal for these documents: the reader is impressed enough by the planning to approve the work, and can find what they need at a glance. Owner-prepared, electrician- or city-reviewed.
+Tisa's goal for these documents: the reader is impressed enough by the planning to approve the work, and can find what they need at a glance. Owner-prepared, electrician- or city-reviewed.
 
 ## Before writing
 1. Pull current figures from the project's governing documents (renovation-governing-docs). Field measurements govern; estimates are labeled.
 2. Every appliance number comes from its manual (appliance-install-crosscheck); every code claim from the current adopted text (sf-code-check). Cite the document and section.
 3. Know who will read it: an electrician wants circuits, loads, wire and breaker sizes, box locations; a plan checker wants scope, code basis, load calc, and that nothing is hidden; a bidder wants scope, owner/contractor split, and what to price.
-4. Confirm what is EXTERNAL (what an inspector could see) vs INTERNAL (options, history, other-unit work). Never mix them. Never mention other properties in an external document unless the project owner says so.
+4. Confirm what is EXTERNAL (what an inspector could see) vs INTERNAL (options, history, other-unit work). Never mix them. Never mention other properties in an external document unless Tisa says so.
 
 ## Structure (first page = what they want at a glance)
-1. **Purpose** — one or two sentences: what this document covers and under what project/program (preserve the owner's exact wording when supplied).
+1. **Purpose** — one or two sentences: what this document covers and under what project/program (use Tisa's wording when she gives it).
 2. **Scope of Work required for Permit** — a short numbered list of the permit work items.
 3. **High-Level Overview** — one paragraph per work item: what, where, key sizes/ratings, who does what.
 4. **Key figures table** — counts, calculated load (VA and amps), feeder, panel, equipment, meter/ID numbers, code basis.
@@ -26,14 +28,14 @@ The goal for these documents: the reader is impressed enough by the planning to 
 Then one section per work item, then plans/diagrams last (builder-drawings). Executive summary: portrait, one page.
 
 ## Register and language
-- Plain, complete sentences. Trade words, not jargon dressed up. "Replace the the active project main panel with a 125A-rated panel." Not "The upgrade of the service equipment is contemplated."
+- Plain, complete sentences. Trade words, not jargon dressed up. "Replace the existing main panel with a 125A-rated panel." Not "The upgrade of the service equipment is contemplated."
 - Lead each paragraph with the action. Name the thing, the size/rating, the location, and who is responsible.
 - Numbers with units and the basis: "7,647 VA (31.9 A at 240 V)". Fractions in inches for the field; feet-inches on drawings.
 - State what is known, what is estimated, and what is to be confirmed, each in those words. Never imply a stamp, approval or verification that doesn't exist.
 - Settled decisions stated as decisions, not options. Owner requirements stated as requirements ("100A feeder is a project requirement for future upgrades"), not proposals.
 - Owner deviations from a manufacturer spec are named as such.
 - No hedging filler, no "it should be noted", no apologies, no AI meta-commentary. No marketing adjectives.
-- When the project owner supplies wording, use it verbatim; fix typos only.
+- When Tisa supplies wording, use it verbatim; fix typos only.
 - Bilingual EN/ES only for crew-facing sheets; permit and contractor documents are English.
 - Footer on every page: sheet/doc ID, revision, date, status (DRAFT FOR REVIEW / ISSUED), and "Owner-prepared for review — not stamped or permit-approved" until it is.
 

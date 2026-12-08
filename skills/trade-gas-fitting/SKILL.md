@@ -1,6 +1,8 @@
 ---
 name: "trade-gas-fitting"
 description: "Use when scoping, bidding or checking gas piping, appliance gas connections, shutoffs, pressure tests, seismic gas valves or PG&E meter work for San Francisco residential renovations. Not for water/drain work (trade-plumbing) or code sections (sf-code-check)."
+version: 2026-12-03-r2
+owner: tisa
 ---
 
 
@@ -25,7 +27,7 @@ Hand-offs:
 ## 2. License and permit
 - License: CSLB C-36 Plumbing covers gas piping, gas appliances, flues and connections, piping from the owner's side of the meter, and servicing gas earthquake valves. C-20 covers warm-air units; its scope text does not name gas piping, so get the gas line on a C-36 scope (to verify with CSLB if a C-20 offers it). A B contractor can include gas only as part of a multi-trade contract or by subbing a C-36.
 - SF permit: gas piping is under the plumbing permit; DBI accepts plumbing permits from C-36 and C-4 holders, and a B for kitchen/bath scope.
-- Owner-builder: only for stand-alone single-family dwellings in SF. For multi-unit San Francisco buildings, so a licensed contractor pulls it.
+- Owner-builder: only for stand-alone single-family dwellings in SF. Both of Tisa's buildings are multi-unit, so a licensed contractor pulls it.
 - PG&E: only PG&E or its authorized contractors may disconnect, reconnect or work on PG&E-owned facilities (meter and service). The owner's plumber works only downstream of the meter.
 - Sizing, sediment trap rules, connector types, valve location and test pressure/duration → check with sf-code-check. Do not cite numbers from memory.
 
@@ -89,7 +91,7 @@ Project hub: photos by stage, rating plates, manuals, sizing calc, signed permit
 - Whether C-20 contractors may run the gas line to a furnace they install.
 - Whether DBI forwards gas inspection releases to PG&E automatically.
 - Current BAAQMD Rule 9-6 date after the 2026-11-04 Board hearing.
-- Exact SF all-electric major-renovation trigger as applied to the active project and multi-unit property scopes.
+- Exact SF all-electric major-renovation trigger as applied to the active project and Masonic scopes.
 
 ## Sources (checked 2026-10-27)
 - https://www.cslb.ca.gov/About_us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C36

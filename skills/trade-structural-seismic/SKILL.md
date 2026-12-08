@@ -1,6 +1,8 @@
 ---
 name: "trade-structural-seismic"
 description: "Use when deciding whether to hire a structural engineer, scoping seismic retrofits (bolting, cripple walls, hold-downs, shear walls, soft-story), bearing-wall changes, special inspection, or Brace + Bolt/insurance angles for San Francisco residential renovations. Not for day-to-day framing (trade-framing-structural) or code text (sf-code-check)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 
@@ -43,10 +45,10 @@ Hire before bidding when:
 Covers wood-frame buildings with an original permit applied for before 1978-01-01, **5 or more residential units**, and **2 or more stories over a basement or underfloor area** partly above grade. All tier deadlines have passed; news coverage in October 2025 put compliance near 95%. Check both buildings on DBI's Soft Story properties list (sfdbi.org/soft-story-properties-list) and record the result. If a building is in the program, any new work must not undercut the retrofit, and unit-adding (ADU) permits must reference the soft-story permit. Unit counts for both buildings: to verify.
 
 ## 5. Grants, tax and insurance
-- **Earthquake Brace + Bolt (EBB).** Up to **USD 3,000** toward bolting and bracing; income-eligible households can get up to USD 7,000 more. Eligible: wood-frame houses built before 1980 on a raised perimeter foundation, cripple walls 4 ft or less for the standard plan (taller needs an engineer), **detached building with 1 to 4 dwelling units**, in a listed ZIP code. Check whether the property's ZIP code is on the active EBB ZIP list. Work started before program acceptance is ineligible. Contractor must be an EBB participating B contractor; owner-builders may do it. Bids must include permit cost; a second bid is needed over USD 10,000.
+- **Earthquake Brace + Bolt (EBB).** Up to **USD 3,000** toward bolting and bracing; income-eligible households can get up to USD 7,000 more. Eligible: wood-frame houses built before 1980 on a raised perimeter foundation, cripple walls 4 ft or less for the standard plan (taller needs an engineer), **detached building with 1 to 4 dwelling units**, in a listed ZIP code. **94117 and 94118 are on the EBB ZIP list.** Work started before program acceptance is ineligible. Contractor must be an EBB participating B contractor; owner-builders may do it. Bids must include permit cost; a second bid is needed over USD 10,000.
   - **Rentals: conflicting rules.** The California Department of Insurance said in August 2025 that rentals became eligible; the FEMA-funded 2025 program rules require owner-occupancy. Confirm which funding stream applies before registering.
   - Registration opens once a year (2025 window was Aug 20 – Oct 1). The CRMP page currently shows a notify-me sign-up. 2026 window: to verify.
-  - Chimney work is not covered. multi-unit property as two addresses and the project property's unit count decide eligibility: to verify.
+  - Chimney work is not covered. Masonic as two addresses and 11th Ave's unit count decide eligibility: to verify.
 - **CRMP Earthquake Soft-Story (ESS)** pilot lists 94117 and 94118, but its FAQ says applicants must own and occupy the house. A CRMP multi-unit program (EMR) for 5–10 unit buildings is mentioned on its FAQ: details to verify.
 - **CEA policyholders** can get up to **25% off** the CEA earthquake premium after a verified retrofit of a pre-1979/1980 raised-foundation house; a licensed contractor or engineer signs the Dwelling Retrofit Verification Form. CEA's own Brace + Bolt grant is by invitation only. Whether either applies to her policies: to verify.
 - **Property tax.** Seismic retrofit work may be excluded from reassessment (Rev. & Tax. Code 74.5); file the Assessor's claim form before or within 30 days of completion.
@@ -72,7 +74,7 @@ Keep everything open until inspected and photographed. The owner (or engineer as
 
 ## 9. Old-SF-building issues
 - Brick or weak unreinforced concrete foundations may not hold new bolts; the engineer may call for new footings or a replaced foundation section.
-- Garages under living space (common on the project property-type buildings) are the classic soft story.
+- Garages under living space (common on 11th Ave-type buildings) are the classic soft story.
 - Shared walls and lightwells limit where shear walls can go.
 - Rot and termite damage at mudsills must be repaired first; EBB requires existing damage fixed to code.
 - Liquefaction or landslide zones change the scope: check the state seismic hazard map.
@@ -94,7 +96,7 @@ Project hub: drawings, calcs, special inspection form and reports, engineer lett
 ## To verify
 - Unit counts and soft-story list status of both buildings.
 - DBI Information Sheet S-09 contents.
-- EBB 2026 registration window, rental eligibility under the funding stream in force, supplemental income limit (sources show USD 89,040 and USD 94,480), and whether multi-address parcels count as one building of 1–4 units.
+- EBB 2026 registration window, rental eligibility under the funding stream in force, supplemental income limit (sources show USD 89,040 and USD 94,480), and whether Masonic's two addresses count as one building of 1–4 units.
 - CRMP EMR (5–10 unit) program details.
 - Whether her earthquake insurance is CEA and what discount applies.
 

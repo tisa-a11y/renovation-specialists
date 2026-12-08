@@ -1,6 +1,8 @@
 ---
 name: "trade-waterproofing-moisture-mold"
 description: "Use when tracing a leak or damp wall, scoping waterproofing (lightwells, parapets, decks over living space, windows, below-grade walls) or handling mold assessment, remediation and tenant notice for San Francisco residential renovations. Not for reroofing (trade-roofing-exterior) or code values (sf-code-check)."
+version: 2026-12-03-r2
+owner: tisa
 ---
 
 

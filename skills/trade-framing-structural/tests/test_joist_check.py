@@ -129,7 +129,7 @@ class TestSawnJoistAndStudChecks(unittest.TestCase):
 
 
 class TestAtticWalkwayAndHatchPassThrough(unittest.TestCase):
-    def test_project_context_helper(self) -> None:
+    def test_unit4_reconciled_walkway_15_8ft_and_4_osb_sheets_and_furnace_pass(self) -> None:
         # Hatch East edge (124, 74) -> SW Dining North platform edge (174, 213.5): dx=50, dy=139.5 -> 189.5 in = 15.79 ft
         res = jnb.evaluate_attic_walkway_and_hatch(
             hx_in=124.0,

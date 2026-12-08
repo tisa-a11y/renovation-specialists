@@ -5,7 +5,7 @@
 Checked 2026-10-27/28. P = primary text read; S = secondary; **TV** = to verify. ICC's free CBC/CRC view (codes.iccsafe.org CABC2025P1, CARC2025P1) did not serve body text to automated reads, so CBC/CRC section numbers here come from state rulemaking documents and DBI sheets. Model-code values not yet read in the 2025 CBC are marked TV.
 
 ## Which document applies
-- R-2 (3+ units): 2025 CBC (Part 2) + SF Building Code amendments (Ord. 231-25). R-3 (1–2 units): 2025 CRC (Part 2.5) + SF amendments. DBI sometimes applies CBC to two-family buildings in mixed contexts; confirm for multi-unit property.
+- R-2 (3+ units): 2025 CBC (Part 2) + SF Building Code amendments (Ord. 231-25). R-3 (1–2 units): 2025 CRC (Part 2.5) + SF amendments. DBI sometimes applies CBC to two-family buildings in mixed contexts; confirm for Masonic.
 - **Existing rentals are also held to the SF Housing Code** (maintenance standard). For existing conditions it is often the controlling text and it is readable in full: https://media.api.sf.gov/documents/2025_SF_Housing_Code.pdf (P).
 - SF Building Code amendment PDF is not publicly fetchable at the media.api.sf.gov pattern (403); read SFBC on amlegal in a browser (sf_building 0-0-0-91586) — **TV for every SFBC-specific amendment below.**
 
@@ -64,7 +64,7 @@ Checked 2026-10-27/28. P = primary text read; S = secondary; **TV** = to verify.
 - Doors: hardware 34–48" AFF (CBC 1010.2.3, HCD proposal) for accessible routes; pocket doors are fine within units but not where a door is part of a required egress path with swing requirements (TV per layout).
 
 ## Accessibility trigger
-- R-2 buildings first occupied after 1991-03-13 are "covered multifamily dwellings" (CBC 11A) — post-1991 apartments trigger accessibility on kitchen/bath remodels (DBI kitchen/bath page; IS DA-11, DA-03). Both of the project owner's buildings are older; confirm original occupancy date.
+- R-2 buildings first occupied after 1991-03-13 are "covered multifamily dwellings" (CBC 11A) — post-1991 apartments trigger accessibility on kitchen/bath remodels (DBI kitchen/bath page; IS DA-11, DA-03). Both of Tisa's buildings are older; confirm original occupancy date.
 
 ## Sources
 - SF Housing Code 2025: https://media.api.sf.gov/documents/2025_SF_Housing_Code.pdf (P)

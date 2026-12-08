@@ -1,6 +1,8 @@
 ---
 name: "hvac-venting-flue"
 description: "Use when choosing, bidding or checking the vent or flue for a gas furnace, water heater or dryer for San Francisco residential renovations (B-vent, chimney liner, sidewall, orphaned water heater, combustion air, spillage/CO tests). Not for duct design (trade-hvac) or gas piping (trade-gas-fitting)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 
@@ -137,7 +139,7 @@ CMC 802.5.7 separately requires the chimney check on appliance replacement. I di
   - Lennox treats closets as confined spaces with returns sealed and ending outside (p. 6). A 40,000 Btu/h unit needs 2,000 cu ft (about 250 sq ft at 8 ft, per Trane).
 - Not solely from a bedroom or bathroom (CMC 902.2).
 
-## 6. the active project and multi-unit property field conditions
+## 6. the active project and Masonic field conditions
 
 ### Old galvanized pipes in the the active project kitchen chase
 1. **Identify each pipe** (gas vent, old exhaust, plumbing vent, abandoned): look for a B-vent label, an air gap at a cut end, soot. Test gray wrap or cement pipe for asbestos first (trade-demolition-hazmat).
@@ -147,13 +149,13 @@ CMC 802.5.7 separately requires the chimney check on appliance replacement. I di
 
 ### Her rule: no new penetrations through the old roof
 Routes that respect it:
-1. Use an existing vent chase that reaches roof height, if one is sound and already serves the appliance location. **the old chimney is not part of the HVAC (the project owner, 2026-10-28) — don't propose it.**
+1. Use an existing vent chase that reaches roof height, if one is sound and already serves the appliance location. **the old chimney is not part of the HVAC (Tisa, 2026-10-28) — don't propose it.**
 2. Exit a wall, then run a listed B-vent up the exterior to roof-height termination. This needs bracketing, an eave offset, engineered sizing, the 802.6.1(1)(b) heights, and the SFMC 4 ft rule.
 3. Use a power venter (Trane yes; Lennox to verify).
 4. Switch to a condensing direct-vent furnace or a heat pump.
 
 ### the old chimney is separate from the HVAC
-the project owner confirmed (2026-10-28) the old chimney has nothing to do with the HVAC. Don't plan any furnace, water-heater or dryer venting into the chimney, and don't ask bidders to price chimney work for the active project. Chimney condition itself belongs to trade-masonry-chimney.
+Tisa confirmed (2026-10-28) the old chimney has nothing to do with the HVAC. Don't plan any furnace, water-heater or dryer venting into the chimney, and don't ask bidders to price chimney work for the active project. Chimney condition itself belongs to trade-masonry-chimney.
 
 General rule for other jobs: never connect a gas appliance to a fireplace flue unless the fireplace opening is permanently sealed (802.10.12), and only after a Level 2 inspection and a gas-listed liner.
 
@@ -196,7 +198,7 @@ Same plan and photos to Finest, Galaxy, NEXT, SF Heating (Pablo), Building Effic
 7. Kitchen-chase pipes: identified as what, reused or abandoned, asbestos test.
 8. Combustion-air calculation and opening sizes; closet listing.
 9. Condensate route and neutralizer, if condensing.
-10. Startup spillage, combustion and CO test printouts handed to the project owner.
+10. Startup spillage, combustion and CO test printouts handed to Tisa.
 11. The mechanical permit (C-20) covers venting; inspections included; who handles gas.
 12. Fire-blocking and patching at openings.
 
@@ -236,7 +238,7 @@ Same plan and photos to Finest, Galaxy, NEXT, SF Heating (Pablo), Building Effic
 - CMC wording via epubs.iapmo.org/2025/CMC (all CMC text here is secondary).
 
 
-### Range hood into an existing duct or chase (answered for the project owner 2026-10-28)
+### Range hood into an existing duct or chase (answered for Tisa 2026-10-28)
 The new hood may connect to an existing duct in the range-wall chase only if that duct is: (1) kitchen
 exhaust only — nothing else connected; (2) metal, smooth inside, joints sealed with UL 181 tape or mastic
 (old masonry can't be the duct — run a new metal duct inside it); (3) continuous to outdoors with a cap and

@@ -14,7 +14,7 @@ Required context
 - exact verified destination folder/file IDs, current parent/revision, audience and accepted writer
 - original intake/minutes file ID and relevant entry anchor
 
-- every-action disposition checklist and exact to-triage/_done target ID for minutes
+- every-substantive-item disposition checklist and exact to-triage/_done target ID for minutes
 
 - relevant actual participant language/detail preference and attribution/privacy constraints; self-identification grants no permission
 
@@ -28,7 +28,7 @@ Required result
 - remaining stale or uncertain targets
 - next owner/action
 
-After every action in a minutes record has a recorded verified disposition and actual link, move the original minutes to [to-triage/_done](<configured_source_url>) — `<configured_source_id>`, preserving its provider file identity, name/history and original intake references. Verify the new parent/readback and record the move. Deferred decisions may remain open in Todoist/the briefing after routing is verified. Archive placement means triage routing is complete, not that the decision or construction is complete. Missing owner/labels or any uncertain required write keeps the minutes in intake as an explicit exception. Move the original minutes to to-triage/_done after verified routing; never file new minutes in the frozen historical sessions/ folder or make a second original. Private minutes never enter the shared archive.
+Recording a disposition for every substantive item (applied, routed, no action needed, still exploring, open question or capture gap) is capture accounting, not archive eligibility. The original may move only when every routed action has a verified result and actual link, no capture gap is unresolved, and no proposal or choice in it is still waiting for a human decision; an explicitly deferred decision counts as routed once its question, reason and return condition are recorded in the briefing (and on any matching existing card), unless the project's own rules keep it visible in intake. A purely factual original may move once its truthful visible receipt is available; that receipt's own review state stays separate. When that holds, move the original minutes to [to-triage/_done](<configured_source_url>) — `<configured_source_id>`, preserving its provider file identity, name/history and original intake references. Verify the new parent/readback and record the move. An explicitly deferred decision may stay open in the briefing (and on a matching existing card) after routing is verified. Archive placement means triage routing is complete, not that the decision or construction is complete. Missing owner/labels or any uncertain required write keeps the minutes in intake as an explicit exception. Move the original minutes to to-triage/_done after verified routing; never file new minutes in the frozen historical sessions/ folder or make a second original. Private minutes never enter the shared archive.
 
 - original minutes ID, verified archive parent/readback and still-open task links, or explicit intake exception
 

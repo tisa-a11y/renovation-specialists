@@ -1,6 +1,8 @@
 ---
 name: "lighting-designer"
-description: "Use when planning layered lighting for the project owner's old SF flats — fixture placement against millwork and furniture, color temperature, dimming, period Edwardian fixtures, plaster-ceiling recessed choices, and the lighting plan and schedule for the electrician. Code text goes to sf-code-check."
+description: "Use when planning layered lighting for Tisa's old SF flats — fixture placement against millwork and furniture, color temperature, dimming, period Edwardian fixtures, plaster-ceiling recessed choices, and the lighting plan and schedule for the electrician. Code text goes to sf-code-check."
+version: 2026-12-08-r3
+owner: tisa
 ---
 
 
@@ -28,6 +30,11 @@ Lighting is what makes a finished Edwardian flat read expensive in photos and at
 - Code facts come from sf-code-check. Placement figures below are typical design practice, not requirements.
 - Every fixture position is dimensioned from a named landmark (corner, window centerline, panel center), never "roughly here".
 - Lighting is drawn after furniture and millwork are laid out, never before.
+- Check every fixture and switch spot against the real room: photos, uppers and planned shelves (ask what is planned; records can miss it), window and door casings, door swings. Offer the simplest workable layout first (for example one pendant), and never plan a second switch spot or a remote/hub the room has no good place or need for. Wiring follows `trade-electrical/references/circuit-walkthrough-method.md`.
+- Fit the number of fixtures to the room: a small kitchen gets one or two, not three.
+- Choose the fixture type, its size and how low it hangs together with where it goes. Check the ceiling height, upper cabinet doors and shelves (built or planned), the window, headroom where people walk and stand, and the view across the room.
+- If a size isn't recorded (for example, planned shelves), plan for the largest likely case, say so, and say what changes if it's smaller.
+- Count the wiring each layout needs, and say it when comparing options.
 
 ## 1. The four layers
 - **Ambient:** general light. In tall Edwardian rooms, a central decorative ceiling fixture plus small downlights or a cove; or sconces bouncing light off the ceiling.
@@ -61,7 +68,7 @@ Each room gets at least two layers on separate controls. Luxury rooms get all fo
 - Draw the furniture plan first: bed, sofa, table, desk, TV wall. Then lights and outlets to suit. A pendant over a table that may move should be on a centered box with a swag or adjustable canopy option.
 
 ## 3. Color temperature, CRI, dimming
-- **Color temperature:** 2700K for wood, millwork and warm paint (her locked cabinet color, Urbane Bronze, Pale Oak); 3000K acceptable in baths and kitchens. One CCT per room and ideally per unit; mixed CCTs look cheap in photos.
+- **Color temperature:** 2700K for wood, millwork and warm paint (her Essex Green, Urbane Bronze, Pale Oak); 3000K acceptable in baths and kitchens. One CCT per room and ideally per unit; mixed CCTs look cheap in photos.
 - **Warm-dim** (glows warmer as it dims) suits period rooms and bedrooms; luxury tier.
 - **CRI:** JA8-qualified sources must meet CRI ≥ 90 and R9 ≥ 50 (unless a Title 20 rule governs that lamp), be capable of a CCT of 4000K or less, dim to 10%, and meet flicker and noise limits. Lighting manufacturer guidance favors CRI 90+ for residential and 95 for art.
 - **Dimming:** match dimmer to driver (phase-cut type, minimum load). Ask the electrician to confirm compatibility from the fixture's spec sheet; buzzing and flicker usually come from mismatches. Forward phase-cut LED dimmers must meet NEMA SSL 7A (per a 2025 jurisdiction handout).
@@ -151,6 +158,6 @@ Beads and the hub: lighting plan revision, schedule with status, spec sheets, jo
 
 ## To verify
 - Multifamily dwelling-unit rules under §160.5(a) match the §150.0(k) summary above (dimmers, sensors, recessed, blank boxes) — sf-code-check.
-- Common-area (§160.5(b)) and exterior control rules for the building in the governing project record.
+- Common-area (§160.5(b)) and exterior control rules for the building in the governing project record (e.g. 1231 11th Avenue, Masonic).
 - Whether SF inspectors accept rewired antique fixtures without a UL listing.
 - Exterior lantern size rule is a designer rule of thumb, not a requirement.

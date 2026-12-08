@@ -30,7 +30,7 @@ Use these logical records when assembling work or an outcome; they describe resp
 | Worker handoff | Parent/native job identity, selected profile and skills, scoped source context/authority, acceptance, return evidence and integration state. |
 | Publication/revision set | Governing source revisions, generated EN/ES/doc versions, review state, current pointers, retired copies, audience and actual viewer/readback outcome. |
 
-For field notes and other non-minute intake, the `_done` disposition means the input has a complete routing record. Current chat minutes instead move as originals to the verified to-triage/_done after every action has a verified disposition/link; see [Drive destinations](drive-destinations.md). It does not establish construction completion. If implementation or publication remains pending, retain its durable job, owner, exact target and next action even after a routing-only intake disposition. Never lose open work by clearing the folder.
+For field notes and other non-minute intake, the `_done` disposition means the input has a complete routing record. Current chat minutes instead move as originals to the verified to-triage/_done after every substantive item is accounted for, every routed action has a verified link and no capture gap or pending choice remains; see [Drive destinations](drive-destinations.md). It does not establish construction completion. If implementation or publication remains pending, retain its durable job, owner, exact target and next action even after a routing-only intake disposition. Never lose open work by clearing the folder.
 
 ## Factual changes, decisions and task edits
 

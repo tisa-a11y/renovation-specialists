@@ -1,6 +1,8 @@
 ---
 name: "role-inspectors-and-testing"
 description: "Use when scheduling or preparing for SF DBI inspections, answering a correction notice, hiring special inspectors or testing labs, third-party property inspectors, lead/asbestos assessors, or a land surveyor for San Francisco residential renovations. Not for code text (sf-code-check) or abatement work (trade-demolition-hazmat)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 
@@ -22,7 +24,7 @@ Hand-offs: what code requires → sf-code-check; structural design → trade-str
 - Have ready: permit number, contractor license number (if a contractor schedules), inspection code and type.
 - Extra inspections/reinspections: building via dbi.inspectionservices@sfgov.org or 49 South Van Ness, 4th floor; plumbing/mechanical and electrical via the online Reinspection page. Lead time, cutoffs and fees: not on the page; ask dbicustomerservice@sfgov.org (to verify).
 
-**Who schedules:** on R-2 buildings the electrical and plumbing permits are held by the licensed contractors, so they schedule their own inspections. the project owner or the GC schedules building inspections. Agree in writing who calls for each.
+**Who schedules:** on R-2 buildings the electrical and plumbing permits are held by the licensed contractors, so they schedule their own inspections. Tisa or the GC schedules building inspections. Agree in writing who calls for each.
 
 **Typical inspection points for a gut unit remodel** (the permit card and the inspector set the actual list; confirm via sf-code-check):
 - Building: framing/rough (after structural, fire blocking, rough MEP passed), insulation, drywall nailing where required, final.
@@ -48,14 +50,14 @@ Hand-offs: what code requires → sf-code-check; structural design → trade-str
 
 ## 3. Special inspectors and testing labs (verified 2026-10-28)
 - The **owner, or the engineer/architect of record acting for the owner**, hires the special inspector, not the contractor. Give the special inspector's name to the DBI district inspector before that work starts.
-- The approved plans and the permit's "Special Inspection and Structural Observation" form list what is required. Items relevant to the project owner: concrete placement and sampling, bolts in concrete, bolts installed in existing concrete or masonry (pull or torque tests), shear walls and diaphragms, holdowns, shoring and underpinning, demolition, structural observation of foundations and wood framing.
+- The approved plans and the permit's "Special Inspection and Structural Observation" form list what is required. Items relevant to Tisa: concrete placement and sampling, bolts in concrete, bolts installed in existing concrete or masonry (pull or torque tests), shear walls and diaphragms, holdowns, shoring and underpinning, demolition, structural observation of foundations and wood framing.
 - Use a DBI-recognized agency (DBI publishes a list of recognized structural special inspection and testing agencies).
 - Discrepancy notices are posted with the permit card and must be corrected and inspection-approved before that phase continues.
 - **Before final:** compliance documentation must be submitted to and approved by DBI plan check before the final building inspection is scheduled. Ask the engineer and agency for final letters as soon as the work ends. DBI contact: (628) 652-3407, dbi.specialinspections@sfgov.org.
 - Typical cost: hourly or per visit, often a few hundred dollars per visit plus lab tests and report (typical; get quotes).
 
 ## 4. Third-party property inspectors
-- California home inspectors may not repair for a fee any structure they inspected in the prior 12 months, may not inspect a property they have an interest in, may not pay for referrals, and may not take fees contingent on findings or escrow (B&P 7197). Use that standard for anyone giving the project owner a condition report.
+- California home inspectors may not repair for a fee any structure they inspected in the prior 12 months, may not inspect a property they have an interest in, may not pay for referrals, and may not take fees contingent on findings or escrow (B&P 7197). Use that standard for anyone giving Tisa a condition report.
 - No state license for general home inspectors (to verify); look for an InterNACHI or ASHI membership and SF multifamily experience.
 - Useful before a gut renovation: whole-building condition survey, sewer-lateral camera (C-36 plumbers may do certain repairs after a lateral inspection only with disclosures), roof report, moisture and dry-rot survey (→ trade-pest-termite-dryrot for licensed structural pest work).
 - Typical cost: a few hundred dollars per specialty inspection; a full multi-unit survey more (typical).
@@ -69,7 +71,7 @@ Order these **before** demolition bids:
 
 ## 6. Land surveyor (when it matters in SF)
 - Only a licensed land surveyor (or a civil engineer authorized for surveying) may locate property lines and set or reset monuments (B&P 8726). Contractors, designers and neighbors' fences are not boundary evidence.
-- Get a boundary survey before: building or replacing a fence or gate on the line; any work near the rear or side line (setbacks, decks, stairs → trade-decks-exterior-stairs-fencing); a new exhaust, dryer or flue termination close to a lot line or neighbor's window (clearance rules via sf-code-check); any neighbor dispute over egress, frontage, trees or gates (relevant to the multi-unit property matter); additions or ADUs.
+- Get a boundary survey before: building or replacing a fence or gate on the line; any work near the rear or side line (setbacks, decks, stairs → trade-decks-exterior-stairs-fencing); a new exhaust, dryer or flue termination close to a lot line or neighbor's window (clearance rules via sf-code-check); any neighbor dispute over egress, frontage, trees or gates (relevant to the Masonic matter); additions or ADUs.
 - Ask for: record search, field survey, monuments set or found, a stamped plat; if a corner is set, the surveyor may need to file a record of survey (to verify when required).
 - Verify at BPELSG license lookup. Typical SF boundary survey: often a few thousand dollars and up (typical).
 
