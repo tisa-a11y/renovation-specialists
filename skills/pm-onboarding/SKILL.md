@@ -3,6 +3,7 @@ name: pm-onboarding
 description: >-
   Quietly verify the current surface, connected MCP tools, visible collaborator account, Google Drive, and Todoist access; skip everything working and guide only a genuinely missing connection step one action at a time.
 version: 2026-11-30-r6
+owner: tisa
 ---
 # Surface, MCP, and Connector Readiness Check (`pm-onboarding`)
 

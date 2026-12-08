@@ -4,6 +4,8 @@ description: Plan and review a source-backed project sprint from live backlog, c
 metadata:
   version: "0.2.1"
   edition: "Portable project management / the active project adapter"
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 # Project sprint planning

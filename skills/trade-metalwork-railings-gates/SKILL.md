@@ -1,6 +1,8 @@
 ---
 name: "trade-metalwork-railings-gates"
 description: "Use when scoping, bidding or checking metal guardrails, handrails, fire-escape railings, security gates on egress paths, welding or ornamental iron restoration for San Francisco residential renovations. Not for wood stairs/decks (trade-decks-exterior-stairs-fencing) or code values (sf-code-check)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 
@@ -15,7 +17,7 @@ description: "Use when scoping, bidding or checking metal guardrails, handrails,
 - Rust treatment and coatings on all of the above.
 - Hands off to: carpenter or deck contractor for wood stairs and decks (trade-decks-exterior-stairs-fencing); structural engineer when posts, beams or fire-escape anchors carry load (trade-framing-structural); mason for posts set in brick or concrete; painter for finish coats where the metal shop only primes (trade-painting-finishes); electrician for electric strikes, intercom release or gate operators (trade-electrical, trade-low-voltage).
 
-Why it matters at multi-unit property: the property hosts a public garden and living art installation, and has had gate, egress and frontage disputes. Any gate, lock or railing change on a path people use to exit, or at the property line, can become evidence. Scope it in writing, photograph before and after, and get the code answer from sf-code-check before a gate is installed or a lock is changed.
+Why it matters at Masonic: the property hosts a public garden and living art installation, and has had gate, egress and frontage disputes. Any gate, lock or railing change on a path people use to exit, or at the property line, can become evidence. Scope it in writing, photograph before and after, and get the code answer from sf-code-check before a gate is installed or a lock is changed.
 
 ## 2. License and permit
 CSLB classifications (read on CSLB pages 2026-10-28):
@@ -86,7 +88,7 @@ OK: photographing and measuring; clearing vegetation from railings and gates; wi
 Not OK: welding, cutting with torches, structural anchoring, fire-escape work at height, changing locks or hardware on an egress gate without the code answer, disturbing lead paint without RRP training and SF lead setup.
 
 ## 9. Records
-Beads: objective, each gate's egress status and code answer, lock and key changes with date and who holds keys, bids, permit number, inspection results, Section 604 and SB 721 dates and status, open items. Link any gate or frontage change to the multi-unit property neighbor and egress record. Project hub: photo set (before, during, after), shop drawings, keying schedule, warranties, affidavits.
+Beads: objective, each gate's egress status and code answer, lock and key changes with date and who holds keys, bids, permit number, inspection results, Section 604 and SB 721 dates and status, open items. Link any gate or frontage change to the Masonic neighbor and egress record. Project hub: photo set (before, during, after), shop drawings, keying schedule, warranties, affidavits.
 
 ## To verify
 - Whether a C-60-only license can install a complete railing system.

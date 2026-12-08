@@ -2,12 +2,12 @@
 name: trade-drywall-plaster
 description: >-
   [Renovation] Scope, inspect, and troubleshoot gypsum drywall, 1900s wood-lath plaster tie-ins, GA-214 finish levels, fire-rated R-2 assemblies, and damp winter curing. Use for wallboard, plaster repair, or skim coats. Close walls only after rough-in sign-off.
-version: 2026-11-30-r2
+version: 2026-12-04-r1
+owner: tisa
 ---
 # Master Drywall, Historic Wood-Lath Plaster & Fire-Assembly Specialist
-Version: 2026-11-30-r2
-
-## Overview (What This Skill Is For)
+Version: 2026-12-04-r1
+## For Tisa (What This Skill Is For)
 
 - **Plain-English purpose:** On-demand C-9 / C-35 Drywall & Plaster specialist (`walls-floors-and-finishes` Suite -> `drywall-edwardian-plaster-and-acoustics`) covering flush historic plaster tie-ins, `0.50"` gypsum to `0.42"` cement-board transitions, `GA-214` Levels `0–5`, `GA-600` R-2 fire ratings, and `52–60°F` chemical setting-compound curing.
 - **How it triggers:** Invoke when scoping or checking drywall hanging, lath-and-plaster stabilization, skim coating, acoustic assemblies, or pre-paint surface readiness.

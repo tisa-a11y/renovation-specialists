@@ -18,7 +18,7 @@ Check all affected working documents and issued views; preserve stable IDs and h
 
 Read the existing checkpoint and unfinished jobs before creating state. Preserve original intake anchors and accepted work owners; no duplicate tracker or assumed current filename. Record worker profiles, actual host support, loaded sources, returned work and integrated results separately.
 
-An explicitly deferred decision uses a matching existing task or a newly authorized source-linked task with real owner, labels and supplied return trigger. Exploration needs no invented task or date. Archive the same intake original only after every actual item has a verified routing disposition. Open site work may remain; archive means routing complete.
+An explicitly deferred decision is recorded with its question, source, reason and supplied return trigger; it may update a matching existing task factually. A new card needs a human request or an approved proposal queued in the intake. Exploration needs no invented task or date. Archive the same intake original only after every actual item has a verified routing disposition. Open site work may remain; archive means routing complete.
 
 ## Voice and selected workers
 

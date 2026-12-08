@@ -1,6 +1,8 @@
 ---
 name: "trade-landscape-hardscape"
-description: "Use when scoping, bidding or checking gardens, trees, paving, drainage, irrigation or sidewalk landscaping on San Francisco residential lots and gardens. Not for decks/fences (trade-decks-exterior-stairs-fencing), gates (trade-metalwork-railings-gates) or code values (sf-code-check)."
+description: "Use when scoping, bidding or checking gardens, trees, paving, drainage, irrigation or sidewalk landscaping at Tisa's SF lots, including the Masonic public garden. Not for decks/fences (trade-decks-exterior-stairs-fencing), gates (trade-metalwork-railings-gates) or code values (sf-code-check)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 
@@ -13,7 +15,7 @@ description: "Use when scoping, bidding or checking gardens, trees, paving, drai
 - Drainage: area drains, French drains, downspout dispersal, permeable paving.
 - Irrigation: drip and spray systems, controllers, backflow protection.
 - Sidewalk landscaping (replacing concrete with planting) and sidewalk repair.
-- The shared residential garden and living art installation: maintenance, visitor paths, installations that sit in the garden.
+- The Masonic public garden and living art installation: maintenance, visitor paths, installations that sit in the garden.
 - Hands off to: plumber for the irrigation tap and backflow assembly (trade-plumbing); electrician for lighting and controllers (trade-electrical); fence, deck and stair work (trade-decks-exterior-stairs-fencing); gates and railings (trade-metalwork-railings-gates); engineer for retaining walls that hold a slope or surcharge.
 
 ## 2. License and permit
@@ -84,7 +86,7 @@ OK: weeding, mulching, planting, hand-digging beds away from utilities, laying g
 Not OK: removing or heavily pruning street, significant or landmark trees; connecting irrigation to the water supply; backflow testing; curb or sidewalk work; retaining walls over 4 ft or holding a slope; anything placed in an exit path.
 
 ## 9. Records
-Beads: objective, tree classifications and permit status, backflow test due date, sidewalk notices, exit-path decisions and why, bids, inspections, open items. Link garden, gate and frontage changes at multi-unit property to the existing neighbor and egress record. Project hub: site plan, photo set from fixed points, permits, test reports, irrigation map, plant list.
+Beads: objective, tree classifications and permit status, backflow test due date, sidewalk notices, exit-path decisions and why, bids, inspections, open items. Link garden, gate and frontage changes at Masonic to the existing neighbor and egress record. Project hub: site plan, photo set from fixed points, permits, test reports, irrigation map, plant list.
 
 ## To verify
 - Verify the selected tree contractor’s active C-49 or retained pre-2024 C-61/D-49 classification and job-specific scope; the classification transition is resolved above.

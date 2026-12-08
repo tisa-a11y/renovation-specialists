@@ -1,6 +1,8 @@
 ---
 name: "trade-concrete-foundation"
 description: "Use when assessing, scoping, bidding or checking foundation, footing, underpinning, garage-slab, flatwork or foundation-drainage work for San Francisco residential renovations. Not for seismic design or engineer selection (trade-structural-seismic), chimneys (trade-masonry-chimney) or code text (sf-code-check)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 

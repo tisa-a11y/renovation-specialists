@@ -99,7 +99,7 @@ class TestPlumbingRoughinAndSlopeCheck(unittest.TestCase):
             self.assertFalse(res["passes"])
             self.assertTrue(any("SFPC_901_1_AAV_BANNED" in v for v in res["violations"]))
 
-    def test_06_valve_depth_project_context_helper(self) -> None:
+    def test_06_valve_depth_unit4_stack_computes_exact_stringer_setback_window(self) -> None:
         # the project wet wall: 0.42" HardieBacker + 0.03" membrane + 0.125" thinset + 0.3125" AO 3x6 tile = 0.8875"
         res = check_mixing_valve_depth(
             backer_in=0.42,

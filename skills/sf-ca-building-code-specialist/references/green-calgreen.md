@@ -9,7 +9,7 @@ Checked 2026-10-27/28. P = primary; S = secondary; **TV** = to verify.
 |---|---|---|
 | SF Green Building Code = 2025 CALGreen + SF amendments (Ord. 229-25, operative 2026-01-01). Ordinance includes a finding that SF's stricter local energy standards are cost-effective. | Ord. 229-25 | P |
 | All buildings must include CALGreen **mandatory** measures. SF's *additional* requirements apply only to: new Group R buildings; new B/M/A/I ≥25,000 gsf; first-time commercial interiors ≥25,000 gsf; and **major alterations ≥25,000 gsf** in B, M or R buildings where interior finishes are removed and structural and MEP systems are significantly upgraded. | SFGBC 301.1; 202 "Major Alterations" | P |
-| the project owner's unit-scale remodels are far below 25,000 gsf → **only CALGreen mandatory measures apply; no LEED/GreenPoint rating is required.** | same | P (reading) |
+| Tisa's unit-scale remodels are far below 25,000 gsf → **only CALGreen mandatory measures apply; no LEED/GreenPoint rating is required.** | same | P (reading) |
 | Major alterations of existing R (≥25,000 gsf): LEED Silver or GreenPoint Rated (75 points; 49 points on the Existing Multifamily checklist if under 80% of floor area) and low-emitting materials. | SFGBC 4.103.3 | P |
 | Historic resources (as determined by Planning): alterations must retain historic features listed in Table 4.104A (rehabilitation/repair counts as retention). | SFGBC 4.104 | P |
 | 303.1.1.1: green features required by a prior permit must be maintained through later alterations unless replaced with equivalent or stricter. | SFGBC 303.1.1.1 | P |

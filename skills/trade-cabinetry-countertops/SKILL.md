@@ -1,6 +1,8 @@
 ---
 name: "trade-cabinetry-countertops"
 description: "Use when scoping, bidding, sequencing or checking cabinet install, countertop templating/fabrication (stone, quartz, butcher block), sink cutouts, overhang support, or built-in restoration for San Francisco residential renovations. Not for the cabinet layout itself (cabinet-schedule) or code questions (sf-code-check)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 

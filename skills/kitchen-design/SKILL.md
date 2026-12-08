@@ -1,6 +1,8 @@
 ---
 name: "kitchen-design"
 description: "Use when planning, comparing or reviewing a kitchen layout for San Francisco residential renovations (zones, clearances, sizes, lighting, finishes); cabinet schedules, rough-in, appliance manuals and code each go to their own skill."
+version: 2026-12-04-r1
+owner: tisa
 ---
 
 
@@ -23,7 +25,7 @@ For small Edwardian-era San Francisco rental kitchens: chases, lightwells, one w
 - **Field measurements govern.** Every number is either measured, from a manual, or marked "to measure".
 - **Guidelines are not code.** NKBA figures below are recommended planning guidelines. Anything that sounds like a legal requirement says "check with sf-code-check".
 - **Typical is not specified.** "Typical" sizes are common stock values; the cabinet line's catalog and the appliance manual govern.
-- **Her taste:** exact dimensions, strict proportions and symmetry, darker cabinet colors (e.g. locked cabinet color), durable rental-grade choices, simple options rather than many.
+- **Her taste:** exact dimensions, strict proportions and symmetry, darker cabinet colors (e.g. Essex Green), durable rental-grade choices, simple options rather than many.
 
 ## 1. Layout logic
 
@@ -46,7 +48,7 @@ For small Edwardian-era San Francisco rental kitchens: chases, lightwells, one w
 
 **Doors:** no entry door, cabinet door or appliance door may block another. Check DW door vs. range door vs. fridge door vs. the room door, open at the same time. Fridge hinge side next to a wall typically needs several inches so the door opens 90° and the bins come out (one Samsung counter-depth sheet asks for 3¾"); take the model's figure.
 
-**Corners:** NKBA asks for at least one corner with a functional storage device. Options: lazy susan (needs a 33"–36" corner base), blind corner with pull-out, or dead corner closed off. Add fillers so drawers and handles on the two returns clear each other (often 1½"–3"; verify against hardware projection).
+**Corners:** NKBA asks for at least one corner with a functional storage device. Options: lazy susan (needs a 33"–36" corner base; e.g. Unit 4's plan has a 36"), blind corner with pull-out, or dead corner closed off. Add fillers so drawers and handles on the two returns clear each other (often 1½"–3"; verify against hardware projection).
 
 **Range placement:** not under an operable window (NKBA guideline). A range in an alcove or beside a tall wall needs the manual's side clearance to combustibles: one Viking 30" guide asks for 6" to tall combustible surfaces and limits uppers in that zone. Check the actual model.
 
@@ -197,10 +199,10 @@ For each line output PASS / FAIL / UNKNOWN, the measured or planned figure, the 
 End with a one-line verdict: READY TO LOCK / NEEDS HER DECISION (list) / BLOCKED (list, with owner). Record the result in Beads.
 
 ## Project direction comes from the governing record
-Before reviewing or drawing a kitchen, read that project's locked direction from its governing record: the kitchen SPEC, the owner's rulings and the accepted plan data (renovation-governing-docs). Nothing in this skill selects a layout, color or model for a project. Where the record leaves something open, mark it open; do not fill it from the example below.
+Before reviewing or drawing a kitchen, read that project's locked direction from its governing record: the kitchen SPEC, Tisa's rulings and the accepted plan data (renovation-governing-docs). Nothing in this skill selects a layout, color or model for a project. Where the record leaves something open, mark it open; do not fill it from the example below.
 
-### Example of a recorded direction (illustrative only)
-- Cabinet color direction locked (exact paint line and sheen pending).
+### Example: Unit 4, 1231 11th Avenue (as recorded in October 2026; Unit 4's kitchen SPEC governs)
+- Essex Green cabinet direction (exact paint line and sheen pending).
 - 30" Viking gas range in a 42" alcove with pilasters; 30" Zephyr chimney hood.
 - Window wall: 12" trash pull-out, 30" sink base under the window at the existing stubs, 24" DW.
 - 36" corner lazy susan.
@@ -210,7 +212,7 @@ Before reviewing or drawing a kitchen, read that project's locked direction from
 - Models still TBD for the range, hood, fridge and DW. Every figure is an estimate until field-measured.
 
 
-### Range hood into an existing duct or chase (answered for the project owner 2026-10-28)
+### Range hood into an existing duct or chase (answered for Tisa 2026-10-28)
 The new hood may connect to an existing duct in the range-wall chase only if that duct is: (1) kitchen
 exhaust only — nothing else connected; (2) metal, smooth inside, joints sealed with UL 181 tape or mastic
 (old masonry can't be the duct — run a new metal duct inside it); (3) continuous to outdoors with a cap and
@@ -221,7 +223,7 @@ DBI IS M-07. First identify each pipe (labels, soot, camera or smoke test, asbes
 inspect for grease and rust. A replacement hood on existing ducts doesn't need ECC field verification;
 all-new ducts do (Energy Code 150.2(b)1). Makeup air: no numeric trigger in California; CMC 701.3
 requires it where exhaust interferes with fuel-burning appliances — plan for it when a natural-draft
-gas appliance is in the unit. Where an old chimney is not part of the HVAC, whether its chase pipe is a
+gas appliance is in the unit. In Unit 4 the old chimney is not part of the HVAC; whether its chase pipe is a
 dedicated old kitchen exhaust, and its size vs the selected hood model, is to verify.
 
 ## Sources (checked 2026-10-27)

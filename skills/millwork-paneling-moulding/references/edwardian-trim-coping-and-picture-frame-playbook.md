@@ -1,7 +1,7 @@
 # Master Finish Carpentry, SF Edwardian Trim, Coping & Symmetric Panel-Grid Playbook
 
 ## 1. Out-of-Level Floors & Plumb Walls in 1900s SF Buildings
-- Set eye-level wainscot caps, chair rails, and picture-frame horizontal rails to the **alignment datum the governing room drawing and recorded choice name**. Where that choice is level, run them dead-laser-level and absorb `3/8"–1"` floor slope in scribed base shoe/skirting; where it aligns to existing mouldings as they sit, check with a level and record the deviation, and do not fight the existing slope without the owner's decision. Use the laser as the survey/measurement datum either way.
+- Set eye-level wainscot caps, chair rails, and picture-frame horizontal rails to the **alignment datum the governing room drawing and recorded choice name**. Where that choice is level, run them dead-laser-level and absorb `3/8"–1"` floor slope in scribed base shoe/skirting; where it aligns to existing mouldings as they sit (e.g. Unit 4), check with a level and record the deviation, and do not fight the existing slope without the owner's decision. Use the laser as the survey/measurement datum either way.
 - **Cope** all inside `90°` running-trim corners (`zero inside miters`); glue + spline/clamp outside `45.5°` miters on the bench.
 
 ## 2. Symmetric Bay Closure & Stick Bin-Packing (`scripts/stick_yield_and_bay_solver.py`)

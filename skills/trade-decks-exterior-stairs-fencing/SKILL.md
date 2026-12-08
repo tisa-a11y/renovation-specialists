@@ -1,6 +1,8 @@
 ---
 name: "trade-decks-exterior-stairs-fencing"
 description: "Use when scoping, bidding or checking decks, wood exterior stairs, landings or fences for San Francisco residential renovations, including Planning height and rear-yard rules and neighbor fences. Not for metal railings/gates (trade-metalwork-railings-gates) or code values (sf-code-check)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 

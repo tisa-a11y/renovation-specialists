@@ -1,6 +1,8 @@
 ---
 name: "trade-flooring"
 description: "Use when scoping, bidding, sequencing or checking flooring for San Francisco residential renovations - LVP, hardwood refinish or install, subfloor leveling, sound between stacked units, transitions, moisture. Not for tile (trade-tile) or code citations (sf-code-check)."
+version: 2026-12-03-r2
+owner: tisa
 ---
 
 
@@ -21,7 +23,7 @@ Hand-offs:
 - **Unlicensed limit**: since Jan 1, 2025, under USD 1,000 total, no permit needed, and no hired helpers. Most unit floors exceed this.
 - **Permits in SF**: sf.gov lists replacing floor coverings outside bathrooms as permit-exempt, unless required existing flooring is removed. Structural subfloor/joist work, or work bundled into a permitted remodel, may need a permit; ask sf-code-check.
 - **Owner-builder:** Do not infer eligibility or exclusion from rental status alone. CSLB lists several licensing-exemption pathways; the principal-residence prior-sale conditions are not the whole rule. Have the responsible professional/DBI verify ownership, work arrangement, intended sale, employee duties and trade-specific permit eligibility before assignment. Licensing exemption does not itself authorize permit issuance or regulated work. See [owner-builder scope](../renovation-governing-docs/references/recovery-release-gates.md#owner-builder-scope).
-- **Sound rules**: SF DBI Administrative Bulletin AB-026 enforces state noise insulation for **new** residential buildings: floor-ceilings between units need IIC 50 and STC 50 (or 45 field-tested). It applies to permits after Aug 22, 1974 and does not discuss replacing floor coverings in older buildings. The buildings here are older, so the code rating may not attach to a covering swap, but lease terms, HOA/condo rules (if the project property converts) and tenant complaints still matter. Confirm with sf-code-check.
+- **Sound rules**: SF DBI Administrative Bulletin AB-026 enforces state noise insulation for **new** residential buildings: floor-ceilings between units need IIC 50 and STC 50 (or 45 field-tested). It applies to permits after Aug 22, 1974 and does not discuss replacing floor coverings in older buildings. The buildings here are older, so the code rating may not attach to a covering swap, but lease terms, HOA/condo rules (if 11th Ave converts) and tenant complaints still matter. Confirm with sf-code-check.
 
 ## 3. Scoping it
 Measure and photograph before bids:
@@ -85,7 +87,7 @@ Safe and legal for paid helpers (as employees, with workers' comp):
 - Move furniture, protect adjacent rooms, pull base and shoe for reuse (label pieces), carpet and pad removal.
 - Subfloor screwing for squeaks, cleaning, vacuuming, photo documentation, flatness and moisture readings.
 - Base shoe install and painting after the floor is down.
-- Simple floating LVP in a non-permit room only if the project owner accepts the warranty risk; otherwise leave to the licensed installer.
+- Simple floating LVP in a non-permit room only if Tisa accepts the warranty risk; otherwise leave to the licensed installer.
 
 Must not do: remove suspect sheet vinyl, 9x9 tile or mastic before lab results clear it; sand painted floor areas in pre-1979 rentals without lead-safe setup and an RRP-certified renovator; structural joist repairs; drum sanding without training (gouges are permanent on thin wear layers).
 

@@ -1,6 +1,0 @@
-interface:
-  display_name: "Murphy Hidden Doors"
-  short_description: "Design and check concealed bookcase, panel-hidden, and..."
-  default_prompt: "Use $murphy-hidden-doors, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
-policy:
-  allow_implicit_invocation: true

@@ -1,6 +1,8 @@
 ---
 name: "trade-acoustic-soundproofing"
-description: "Use when scoping, bidding or checking sound control between units in historic San Francisco flats — floor/ceilings, party walls, doors, plumbing and HVAC noise — and choosing budget vs luxury assemblies. Not for code values (sf-code-check) or fire ratings (trade-fire-protection)."
+description: "Use when scoping, bidding or checking sound control between units in Tisa's old SF flats — floor/ceilings, party walls, doors, plumbing and HVAC noise — and choosing budget vs luxury assemblies. Not for code values (sf-code-check) or fire ratings (trade-fire-protection)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 

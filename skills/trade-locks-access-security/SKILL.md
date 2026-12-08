@@ -1,6 +1,8 @@
 ---
 name: "trade-locks-access-security"
 description: "Use when choosing, scoping, bidding or checking locks, keys, rekeying, master-key systems, antique mortise lock restoration, entry hardware, cameras or tenant lock-change requests for San Francisco residential renovations. Not for intercom/camera wiring (trade-low-voltage) or code text (sf-code-check)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 

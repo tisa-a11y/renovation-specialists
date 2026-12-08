@@ -1,6 +1,8 @@
 ---
 name: "role-leasing-launch"
-description: "the project: Use when a renovated unit at the project owner's SF buildings is getting ready to rent — staging, architectural photography, floor plans and 3D tours from magicplan, listing copy, pricing from comps, and move-in condition documentation (CA photo rules). Not for tenant law advice (role-owner-side-advisors)."
+description: "Unit 4: Use when a renovated unit at Tisa's SF buildings is getting ready to rent — staging, architectural photography, floor plans and 3D tours from magicplan, listing copy, pricing from comps, and move-in condition documentation (CA photo rules). Not for tenant law advice (role-owner-side-advisors)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 
@@ -10,10 +12,10 @@ description: "the project: Use when a renovated unit at the project owner's SF b
 The last phase: turning a finished unit into a signed lease at the right rent, with a condition record that protects the deposit. People involved:
 - **Stager** (furniture and styling, or virtual staging).
 - **Architectural / real-estate photographer.**
-- **Floor-plan and 3D-tour maker** (the project owner can do much of this herself with magicplan).
-- **Listing writer** (the project owner, an agent, or a leasing agent).
-- **Pricing**: comps research by the project owner or a licensed agent.
-- **Move-in inspector**: the project owner or the property manager, with the tenant.
+- **Floor-plan and 3D-tour maker** (Tisa can do much of this herself with magicplan).
+- **Listing writer** (Tisa, an agent, or a leasing agent).
+- **Pricing**: comps research by Tisa or a licensed agent.
+- **Move-in inspector**: Tisa or the property manager, with the tenant.
 
 Hand-offs: leasing agents and property managers (license rules) → role-owner-side-advisors; final clean and protection removal → role-suppliers-and-logistics; finish names and design story → design-color-cohesion, design-tier-overlays, millwork-paneling-moulding; plans → magicplan-web-editing, magicplan-photo-review; records → renovation-documentation.
 
@@ -25,16 +27,16 @@ Do not photograph or list until:
 - Appliance manuals and warranties filed; tenant manual drafted.
 
 ## 3. Staging
-- **When:** luxury units (the project) and any unit where the layout is unusual (merged rooms, alcoves, Murphy doors that need explaining). Budget units can use light styling: a few pieces, towels, plants, lamps.
+- **When:** luxury units (Unit 4) and any unit where the layout is unusual (merged rooms, alcoves, Murphy doors that need explaining). Budget units can use light styling: a few pieces, towels, plants, lamps.
 - **Options (typical costs, to verify with quotes):** full staging in SF commonly runs a few thousand dollars for a month for a one- or two-bedroom; partial styling less; virtual staging often tens of dollars per photo.
 - **Virtual staging** must be disclosed in the listing and paired with an unstaged photo of the same view (good practice; check listing-platform rules). Never virtually remove defects.
-- Staging should show the design direction: collected antiques, picture-frame paneling, Edwardian details. the project owner's own salvaged pieces can stage the unit and then move to the next project (→ custom-collected-sourcing).
+- Staging should show the design direction: collected antiques, picture-frame paneling, Edwardian details. Tisa's own salvaged pieces can stage the unit and then move to the next project (→ custom-collected-sourcing).
 - Stairs and narrow halls: stager must protect finished floors and walls; get proof of insurance.
 
 ## 4. Architectural photography
 - Hire for luxury units; a skilled phone photo session can do for budget units.
 - Brief: list of rooms and details (millwork, hardware, lighting, views, light from lightwells), time of day with best light, twilight exterior only if the façade is attractive.
-- Ask for: wide but not distorted (vertical lines straight), true color (locked cabinet color, Urbane Bronze, Pale Oak, Chantilly Lace must read as themselves), detail shots, and usage rights for listings and the project owner's own portfolio and future marketing.
+- Ask for: wide but not distorted (vertical lines straight), true color (Essex Green, Urbane Bronze, Pale Oak, Chantilly Lace must read as themselves), detail shots, and usage rights for listings and Tisa's own portfolio and future marketing.
 - Typical cost: a few hundred to over a thousand dollars per unit depending on shot count and twilight (typical).
 - Red flags: heavy HDR halos, warped verticals, edited-out defects, rights limited to one listing.
 
@@ -52,7 +54,7 @@ Do not photograph or list until:
 - Plain language; no "luxury" claim on a budget unit.
 
 ## 7. Pricing from comps
-- Pull comparable listings and recent leases: same neighborhood (Inner Richmond for the project property; Haight/NoPa/Lone Mountain area for multi-unit property — confirm neighborhoods), same bedroom count, similar size, finish level, parking, laundry, outdoor space.
+- Pull comparable listings and recent leases: same neighborhood (Inner Richmond for 11th Ave; Haight/NoPa/Lone Mountain area for Masonic — confirm neighborhoods), same bedroom count, similar size, finish level, parking, laundry, outdoor space.
 - Adjust for differences in a simple table: bedrooms, baths, size, laundry, parking, finish tier, outdoor space, floor/stairs, light.
 - Set an asking rent and a floor; plan to review after 7–10 days based on inquiries and showings.
 - Sources: listing sites, local leasing agents' rent surveys. A licensed agent can provide a broker's price opinion on rent.
@@ -61,7 +63,7 @@ Do not photograph or list until:
 ## 8. Move-in condition documentation (verified 2026-10-28)
 California's AB 2801 amended Civil Code 1950.5:
 - For tenancies starting **on or after 2025-07-01**, the landlord must photograph the unit immediately before or at the start of the tenancy.
-- From **2025-04-01**, at move-out the landlord must photograph the unit within a reasonable time before repairs or cleaning to be charged against the deposit, and again after them. Photos go with the itemized statement (mail, email, flash drive or link). Not required if total repair and cleaning deductions are 125 USD or less, unless the tenant asks within 14 days.
+- From **2025-04-01**, at move-out the landlord must photograph the unit within a reasonable time before repairs or cleaning to be charged against the deposit, and again after them. Photos go with the itemized statement (mail, email, flash drive or link). Not required if total repair and cleaning deductions are $125 or less, unless the tenant asks within 14 days.
 - No deductions for ordinary wear and tear, pre-existing damage or cumulative wear from prior tenancies. Professional cleaning can be charged only if needed to restore move-in condition.
 - The itemized statement and refund are due within 21 days after the tenant vacates. Bad faith can cost up to twice the deposit plus actual damages. A deposit can't be labeled nonrefundable.
 
@@ -76,7 +78,7 @@ California's AB 2801 amended Civil Code 1950.5:
 - Stager and photographer: portfolio of SF rentals, insurance, rights terms, turnaround.
 - Leasing agent: DRE license (→ role-owner-side-advisors), fee, screening process, fair-housing practices.
 
-## 10. What they need from the project owner
+## 10. What they need from Tisa
 - Finish list and design story, floor plan export, photos of details, available date, rent target, lease terms, pet and utility policy, access for shoots.
 
 ## 11. Records

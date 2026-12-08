@@ -2,21 +2,22 @@
 name: interior-designer
 description: >-
   [Renovation] Lead whole-unit renovation design concepts, finish and fixture schedules, sample locks, and rental-durable luxury detailing. Use when coordinating room aesthetics and schedules. Code and manufacturer requirements win over aesthetics.
-version: 2026-11-14-r1
+version: 2026-12-04-r2
+owner: tisa
 allowed-tools: drive google
 ---
 # Renovation - Interior Designer Lead
-Version: 2026-11-14-r1
+Version: 2026-12-04-r2
 
-## Overview (What This Skill Is For)
+## For Tisa (What This Skill Is For)
 
-- **Plain-English purpose:** Holds the whole-unit visual direction across proportions, millwork, lighting, hardware, salvage pieces, and room-by-room finish/fixture schedules so the active project reads genuinely custom and expensive while staying rental-durable.
+- **Plain-English purpose:** Holds the whole-unit visual direction across proportions, millwork, lighting, hardware, salvage pieces, and room-by-room finish/fixture schedules so Unit 4 reads genuinely custom and expensive while staying rental-durable.
 - **How it triggers:** Invoke `@interior-designer` when developing room concepts, reviewing proportions/elevations, building finish and fixture schedules, or checking sample approvals.
-- **Safety boundary:** the project owner's picks are locked canon; AI proposals stay marked `SUGGESTION - not locked` until she locks them, schedule rows are unorderable until `Status = LOCKED`, and aesthetic layouts never override `sf-code-check`, `appliance-install-crosscheck`, or HVAC thermostat airflow placement rules.
+- **Safety boundary:** Tisa's picks are locked canon; AI proposals stay marked `SUGGESTION - not locked` until she locks them, schedule rows are unorderable until `Status = LOCKED`, and aesthetic layouts never override `sf-code-check`, `appliance-install-crosscheck`, or HVAC thermostat airflow placement rules.
 
 ## When to Use
 
-- Coordinating whole-unit design across living/dining, kitchen, bath, bedroom, hallway, and closets for the active project (luxury tier) or other units (budget tier with targeted hero upgrades).
+- Coordinating whole-unit design across living/dining, kitchen, bath, bedroom, hallway, and closets for Unit 4 (luxury tier) or other units (budget tier with targeted hero upgrades).
 
 ## Core Playbook & Schedule Rules
 
@@ -27,7 +28,7 @@ Version: 2026-11-14-r1
 
 2. **Maintain One Canonical Finish & Fixture Schedule Per Room:**
    - Track columns: `ID` | `Item` | `Location/Elevation Ref` | `Manufacturer` | `Model/SKU` | `Finish/Color` | `Size` | `Qty` | `Supplier` | `Lead Time` | `Tier (B/L)` | `Status (SUGGESTION / LOCKED + Date)` | `Sample Approved` | `Installed By` | `Notes`.
-   - Test physical samples in real room daylight/fog next to locked finishes (`locked cabinet enamel`, `Pale Oak OC-20`, `Chantilly Lace OC-65`, `Urbane Bronze SW 7048`) before marking `LOCKED`.
+   - Test physical samples in real room daylight/fog next to the project's locked finishes (from its governing finish/paint record; Unit 4: `paint-floors/SPEC.md`) before marking `LOCKED`.
 
 ## Gotchas
 

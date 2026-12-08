@@ -1,6 +1,8 @@
 ---
 name: "trade-solar-ev-battery"
-description: "Use when weighing, scoping, bidding or checking rooftop solar, batteries or EV chargers in San Francisco multi-unit rentals — tariff (virtual net billing), SF solar permit path, panel capacity, tenant EV requests, incentives. Not for roofing (trade-roofing-exterior) or code text (sf-code-check)."
+description: "Use when weighing, scoping, bidding or checking rooftop solar, batteries or EV chargers at Tisa's SF multi-unit rentals — tariff (virtual net billing), SF solar permit path, panel capacity, tenant EV requests, incentives. Not for roofing (trade-roofing-exterior) or code text (sf-code-check)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 

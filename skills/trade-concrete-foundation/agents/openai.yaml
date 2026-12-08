@@ -1,6 +1,0 @@
-interface:
-  display_name: "Trade Concrete Foundation"
-  short_description: "Use when assessing, scoping, bidding or checking foundation..."
-  default_prompt: "Use $trade-concrete-foundation, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
-policy:
-  allow_implicit_invocation: true

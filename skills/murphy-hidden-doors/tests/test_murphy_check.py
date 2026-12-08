@@ -196,7 +196,7 @@ class TestMurphySwingAndLouverCheck(unittest.TestCase):
         self.assertIsNone(air["passes_cmc_100_sq_in"])
 
     def test_cli_area_only_scenario_keeps_net_area_without_placement(self) -> None:
-        # Existing consumer row (plugin e2e): 200 x 0.6 = 120.
+        # Existing consumer row (Unit 4 ChatGPT plugin e2e): 200 x 0.6 = 120.
         payload = json.loads(self._cli("--jamb-width", "36", "--case-width", "34", "--case-depth", "8",
                                        "--gross-cutout-sq-in", "200", "--louver-ratio", "0.6").stdout)
         air = payload["makeup_air"]

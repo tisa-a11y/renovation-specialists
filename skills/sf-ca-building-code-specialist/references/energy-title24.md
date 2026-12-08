@@ -7,7 +7,7 @@ Checked 2026-10-28 against the final 2025 Standards PDF, **CEC-400-2025-010-F**:
 ## Which subchapter
 
 - **Multifamily** buildings (any R-2, including low-rise, which the 2022+ standards moved here): Subchapter 10 holds the mandatory rules (160.x), Subchapter 11 the new-construction rules (170.x), and **Subchapter 12, §180.0–180.4, the additions, alterations and repairs**. This covers the active project building.
-- **Single-family**, which includes one- and two-family dwellings and townhouses: §150.0 mandatory and **§150.2 alterations**. multi-unit property counts as single-family only if DBI treats it as a two-family R-3 (confirm).
+- **Single-family**, which includes one- and two-family dwellings and townhouses: §150.0 mandatory and **§150.2 alterations**. Masonic counts as single-family only if DBI treats it as a two-family R-3 (confirm).
 - §180.0: alterations must meet the applicable mandatory sections plus either the prescriptive path (180.2(b)) or the performance path (180.2(c), an energy budget in long-term system cost). If an alteration changes occupancy to multifamily, 180.2 applies to the new occupancy. §180.3: repairs may not increase pre-existing energy use. §180.4: you may instead show whole-building compliance.
 
 ## Multifamily alterations: §180.2 (the parts that matter for unit remodels)
@@ -87,7 +87,7 @@ Checked 2026-10-28 against the final 2025 Standards PDF, **CEC-400-2025-010-F**:
 
 **(b)4Bvii Electrical distribution.** Metering and circuit separation apply only to entirely new or replaced distribution systems. Voltage drop applies when both feeders and branch circuits are altered.
 
-## Single-family alterations: §150.2 (if multi-unit property is treated as two-family R-3)
+## Single-family alterations: §150.2 (if Masonic is treated as two-family R-3)
 - Equipment change-out duct sealing (150.2(b)1E): **≤10% total, ≤7% to outside, or smoke test**. Same exceptions (previously sealed, under 40 ft, asbestos).
 - A new or replacement duct system (150.2(b)1Diia): **≤5% total**.
 - Extensions over 25 ft (1Diib): **≤10% total or ≤7% to outside**.

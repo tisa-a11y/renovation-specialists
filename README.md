@@ -8,6 +8,10 @@ A **100% project-agnostic, zero-MCP-required** residential renovation specialist
 
 Works standalone for **any user on any renovation project** with zero private server or MCP connection required. To attach project-specific specs, mount a separate `project-context/` overlay (or connect Google Drive / Todoist in ChatGPT).
 
+## Where the skills come from
+
+The working source for these skills is `tisa-a11y/master-library` (owner's choice, 2026-12-08, "for now"). This repository is a derived, project-neutral copy refreshed from it. Skills whose master copy still carries project-specific details are held at their last neutral version here until a neutral copy exists: renovation-todoist-pm, renovation-inventory-and-accounting, renovation-governing-docs, renovation-production, specialist-consultation, appliance-install-crosscheck, construction-estimating, field-tool-kits, general-contractor, magicplan-live-plan-setup, renovation-documentation, renovation-status-rollup, scan-to-plan-merge, trade-tile. Edit skills in master-library, not here.
+
 ## Quick Install Across Surfaces
 
 ### 1. ChatGPT (`chatgpt.com` Web, iOS, or Desktop — No MCP Required)

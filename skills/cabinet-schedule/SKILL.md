@@ -2,13 +2,14 @@
 name: cabinet-schedule
 description: >-
   [Renovation] Author wall-by-wall kitchen and built-in cabinetry layouts left-to-right from named landmarks with verified dimensional closure. Use when laying out or revising cabinetry runs. List every wall left to right and close each wall total.
-version: 2026-11-30-r2
+version: 2026-12-04-r1
+owner: tisa
 allowed-tools: drive google
 ---
 # Master Cabinetry Layout, Scribe Filler & Wall-Closure Specialist
-Version: 2026-11-30-r2
+Version: 2026-12-04-r1
 
-## Overview (What This Skill Is For)
+## For Tisa (What This Skill Is For)
 
 - **Plain-English purpose:** Authors and audits left-to-right cabinetry elevations (`carpentry` Suite -> `cabinetry-and-countertops`) with mathematical wall closure, Edwardian out-of-plumb scribe fillers, floor high-point benchmarks, and backside panel screw guards.
 - **How it triggers:** Invoke whenever laying out, revising, or checking kitchen, bath, or built-in cabinet runs and countertop overhangs.

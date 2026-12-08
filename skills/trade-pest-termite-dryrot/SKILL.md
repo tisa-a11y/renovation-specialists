@@ -1,6 +1,8 @@
 ---
 name: "trade-pest-termite-dryrot"
 description: "Use when ordering, reading or acting on a termite/wood-destroying-organism report, fumigation, or dry rot repair for San Francisco residential renovations, including tenant notices. Not for general framing (trade-framing-structural), trim repair (trade-carpentry) or code values (sf-code-check)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 

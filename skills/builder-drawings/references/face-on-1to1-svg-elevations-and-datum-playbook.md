@@ -1,5 +1,9 @@
 # Face-On 1:1 Programmatic SVG Wall Elevations, Compass Datums & Crew Sheet Playbook
 
+> **Terminology (2026-12-04):** "1:1" in this file means equal X and Y scale in the digital drawing (`scaleX === scaleY`, true geometry). It does not mean a sheet prints life-size; state the plotting scale and print setting where it matters, and calibrate full-size templates separately (`builder-drawings` section 3).
+
+> Never print "1:1" on a sheet unless it is a real full-size template; on sheets say "equal horizontal and vertical scale" with the print ratio (SKILL §3.5).
+
 ## 1. Purpose (Generalist-to-Master Bridge)
 Field mistakes happen when drawings force installers to do fraction subtraction in their heads or guess whether "Left" means plan-west or viewer-left. Every shop/site elevation must be drawn **1:1 proportional**, **standing inside the room facing that single wall**, with one unmistakable `0-in` corner tape datum.
 

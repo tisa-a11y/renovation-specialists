@@ -1,6 +1,8 @@
 ---
 name: "role-suppliers-and-logistics"
-description: "Use when ordering, tracking, delivering, storing or protecting materials for the project owner's SF renovations — showrooms and trade accounts, lumber/millwork yards, appliance dealers, lead times, SF street-space and debris-box permits, C&D hauling, storage, protection and final cleaning."
+description: "Use when ordering, tracking, delivering, storing or protecting materials for Tisa's SF renovations — showrooms and trade accounts, lumber/millwork yards, appliance dealers, lead times, SF street-space and debris-box permits, C&D hauling, storage, protection and final cleaning."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 
@@ -14,7 +16,7 @@ Everything between "we chose it" and "it's installed and clean":
 Hand-offs: choosing products → kitchen-design, interior-designer, lighting-designer, design-tier-overlays; salvage and antiques → custom-collected-sourcing; millwork profiles → millwork-paneling-moulding; appliance install requirements → appliance-install-crosscheck; quantities → construction-estimating; demolition and hazardous debris → trade-demolition-hazmat; schedule → general-contractor. Past order history: appliance-orders notes in memory.
 
 ## 2. Showrooms and trade accounts
-- Open trade accounts in the project owner's business name (sole proprietorship/DBA; seller's permit and resale certificate apply only to goods she resells, not to materials consumed in her rentals — CPA to confirm).
+- Open trade accounts in Tisa's business name (sole proprietorship/DBA; seller's permit and resale certificate apply only to goods she resells, not to materials consumed in her rentals — CPA to confirm).
 - Ask each: trade discount, net terms, returns and restocking fee, special-order cancellation rules, will-call vs delivery, who handles freight damage claims.
 - Ask for **submittal packages**: cut sheets, rough-in sheets, finish samples, warranty. File before ordering (→ appliance-install-crosscheck for appliances, trade-plumbing for valves).
 - Plumbing: buy the **rough valve** and trim of the same brand and series; confirm valve body depth against wall build-up (tile, plaster).
@@ -88,7 +90,7 @@ Keep one table (Beads or project hub sheet): item, supplier, order number, date 
 - Delivery left on the sidewalk unattended.
 - Materials stored in an unconditioned or damp space.
 
-## 13. What they need from the project owner
+## 13. What they need from Tisa
 - Locked selections with model numbers and finishes; delivery address, floor, access photos; site contact; schedule dates; tax and account info.
 
 ## 14. Records
@@ -103,7 +105,7 @@ Keep one table (Beads or project hub sheet): item, supplier, order number, date 
 
 ## To verify
 - Street Space Permit (longer duration) requirements and fees.
-- Whether each of the project owner's permits is a covered project for the C&D recovery plan.
+- Whether each of Tisa's permits is a covered project for the C&D recovery plan.
 - Current list of SF-registered C&D facilities.
 - Mobile Storage Container Permit details.
 - Sales-tax treatment of materials purchased for her rentals (CPA).

@@ -1,6 +1,8 @@
 ---
 name: "trade-glass-glazing"
 description: "Use when scoping, bidding or checking shower doors and enclosures, mirrors, glass shelves, or new safety glass in salvaged doors, transoms and built-ins for San Francisco residential renovations. Not for window repair/replacement (trade-windows-doors) or which locations need safety glass (sf-code-check)."
+version: 2026-12-03-r1
+owner: tisa
 ---
 
 

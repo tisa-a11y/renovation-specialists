@@ -57,7 +57,7 @@ SFEC 110.26(A)(3) reprints the height rule (6½ ft or equipment height; associat
 - Extending old ungrounded circuits: 210.12(E) AFCI and 250.130/406.4(D) replacement rules (TV on NFPA view).
 
 ## Still to look up per job (TV)
-- 210.11(C) small-appliance, laundry, bathroom circuits; 210.70 lighting outlets; 422.16 / 422.31 appliance disconnects (dishwasher/disposal cord-and-plug and disconnect means); 680 tub/shower zone rules for luminaires/fans; 230.85 emergency disconnect (NEC 2023 applies to one- and two-family dwellings — TV whether it affects multi-unit property); 220.83/220.87 load calc for existing dwellings (needed for electrification).
+- 210.11(C) small-appliance, laundry, bathroom circuits; 210.70 lighting outlets; 422.16 / 422.31 appliance disconnects (dishwasher/disposal cord-and-plug and disconnect means); 680 tub/shower zone rules for luminaires/fans; 230.85 emergency disconnect (NEC 2023 applies to one- and two-family dwellings — TV whether it affects Masonic); 220.83/220.87 load calc for existing dwellings (needed for electrification).
 
 ## Sources
 - HCD 01/23 Initial Express Terms (Part 3): https://www.dgs.ca.gov/-/media/Divisions/BSC/03-Rulemaking/2024-Triennial-Cycle/CAC/2024-03-25-PEME/HCD-01-23-IET-PT3.docx (P)

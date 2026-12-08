@@ -1,6 +1,0 @@
-interface:
-  display_name: "Project Manager Agent"
-  short_description: "Bootstrap or resume a standalone Project Manager Agent, lead..."
-  default_prompt: "Use $project-manager-agent, read its bundled references/ playbooks and research JSON, and run its bundled Python stdlib scripts/*.py calculators with --json to verify dimensions and code rules."
-policy:
-  allow_implicit_invocation: true
